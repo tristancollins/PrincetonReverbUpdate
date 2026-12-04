@@ -20672,12 +20672,13 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "100k"
 			(at 201.93 55.8718 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "STIX Two Math")
 					(size 1.016 1.016)
 					(thickness 0.2032)
 					(bold yes)
@@ -30010,7 +30011,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "100k"
 			(at 201.93 29.2182 90)
 			(show_name no)
 			(do_not_autoplace no)
