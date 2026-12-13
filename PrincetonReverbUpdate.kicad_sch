@@ -7884,6 +7884,9 @@
 			(embedded_fonts no)
 		)
 		(symbol "R_compact_1"
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
 				(offset 0)
 			)
@@ -8449,6 +8452,9 @@
 			(embedded_fonts no)
 		)
 		(symbol "R_compact_4"
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
 				(offset 0)
 			)
@@ -8730,6 +8736,9 @@
 			(embedded_fonts no)
 		)
 		(symbol "R_compact_6"
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
 				(offset 0)
 			)
@@ -21682,7 +21691,7 @@
 	)
 	(symbol
 		(lib_id "DevicesTC:C_compact")
-		(at 147.32 57.15 180)
+		(at 147.32 57.15 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21700,7 +21709,7 @@
 				(font
 					(size 1.016 1.016)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Value" "22u 50V"
@@ -21711,7 +21720,7 @@
 				(font
 					(size 1.016 1.016)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
