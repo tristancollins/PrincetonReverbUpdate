@@ -7884,6 +7884,9 @@
 			(embedded_fonts no)
 		)
 		(symbol "R_compact_1"
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
 				(offset 0)
 			)
@@ -8449,6 +8452,9 @@
 			(embedded_fonts no)
 		)
 		(symbol "R_compact_4"
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
 				(offset 0)
 			)
@@ -8730,6 +8736,9 @@
 			(embedded_fonts no)
 		)
 		(symbol "R_compact_6"
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
 				(offset 0)
 			)
