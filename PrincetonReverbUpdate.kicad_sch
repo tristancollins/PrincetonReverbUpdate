@@ -3589,6 +3589,457 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "DevicesTC:TerminalBlock_1x02_TC"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "W"
+				(at 0 1.016 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 0.508 0.508)
+					)
+				)
+			)
+			(property "Value" "MKDS 1,5/2-5,08"
+				(at 0 2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.phoenixcontact.com/en-gb/products/pcb-terminal-block-mkds-15-2-508-"
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Phoenix MKDS 1,5 screw terminal block, 2 positions, 5.08 mm pitch, one unit per position"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "screw terminal block phoenix mkds off-board wire"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TerminalBlock*Phoenix*MKDS*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TerminalBlock_1x02_TC_0_1"
+					(circle
+						(center 0 0)
+						(radius 0.508)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+			)
+			(symbol "TerminalBlock_1x02_TC_1_1"
+					(pin passive line
+						(at 0 0 90)
+						(length 0)
+						(name "1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+			)
+			(symbol "TerminalBlock_1x02_TC_2_1"
+					(pin passive line
+						(at 0 0 90)
+						(length 0)
+						(name "2"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "2"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "DevicesTC:TerminalBlock_1x03_TC"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "W"
+				(at 0 1.016 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 0.508 0.508)
+					)
+				)
+			)
+			(property "Value" "MKDS 1,5/3-5,08"
+				(at 0 2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal"
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.phoenixcontact.com/en-gb/products/pcb-terminal-block-mkds-15-3-508-"
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Phoenix MKDS 1,5 screw terminal block, 3 positions, 5.08 mm pitch, one unit per position"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "screw terminal block phoenix mkds off-board wire"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TerminalBlock*Phoenix*MKDS*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TerminalBlock_1x03_TC_0_1"
+					(circle
+						(center 0 0)
+						(radius 0.508)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+			)
+			(symbol "TerminalBlock_1x03_TC_1_1"
+					(pin passive line
+						(at 0 0 90)
+						(length 0)
+						(name "1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+			)
+			(symbol "TerminalBlock_1x03_TC_2_1"
+					(pin passive line
+						(at 0 0 90)
+						(length 0)
+						(name "2"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "2"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+			)
+			(symbol "TerminalBlock_1x03_TC_3_1"
+					(pin passive line
+						(at 0 0 90)
+						(length 0)
+						(name "3"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "3"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "DevicesTC:TerminalBlock_1x02_NC_TC"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "W"
+				(at 0 1.016 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 0.508 0.508)
+					)
+				)
+			)
+			(property "Value" "MKDS 1,5/2-5,08"
+				(at 0 2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.phoenixcontact.com/en-gb/products/pcb-terminal-block-mkds-15-2-508-"
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Phoenix MKDS 1,5 screw terminal block, 2 positions, 5.08 mm pitch, position 2 not connected"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "screw terminal block phoenix mkds off-board wire"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TerminalBlock*Phoenix*MKDS*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TerminalBlock_1x02_NC_TC_0_1"
+					(circle
+						(center 0 0)
+						(radius 0.508)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+			)
+			(symbol "TerminalBlock_1x02_NC_TC_1_1"
+					(pin passive line
+						(at 0 0 90)
+						(length 0)
+						(name "1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin no_connect line
+						(at 0.127 0.127 90)
+						(length 0)
+						(hide yes)
+						(name "2"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "2"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "DevicesTC:TestPoint_Small_TC"
 			(pin_numbers
 				(hide yes)
@@ -14075,6 +14526,228 @@
 	)
 	(wire
 		(pts
+			(xy 30.48 107.95) (xy 35.56 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a32f213-24a4-40b2-8a38-4f962e0ea0d6")
+	)
+	(junction
+		(at 30.48 107.95)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "98257a80-a225-4936-abc4-0e98ec9bcb39")
+	)
+	(wire
+		(pts
+			(xy 25.4 127) (xy 30.48 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "472f2e6e-edb9-4050-b28d-226e24ab55c2")
+	)
+	(junction
+		(at 30.48 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0093cbd7-a25c-4df8-8f64-a05758a8e4c6")
+	)
+	(symbol
+		(lib_id "DevicesTC:TerminalBlock_1x02_TC")
+		(at 35.56 107.95 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "87f8ffbd-42ae-4c5b-b185-bf55635a7cf8")
+		(property "Reference" "W4"
+			(at 36.322 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.508 0.508)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MKDS 1,5/2-5,08"
+			(at 35.56 105.918 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
+			(at 40.64 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 40.64 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Phoenix MKDS 1,5 screw terminal block, 5.08 mm pitch"
+			(at 35.56 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "1 DwellTop, 2 DwellGND"
+			(at 35.56 105.918 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9ebc75e5-3a3a-4344-8a0f-4d2dcac8f515")
+		)
+		(instances
+			(project "PrincetonReverbUpdate"
+				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
+					(reference "W4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DevicesTC:TerminalBlock_1x02_TC")
+		(at 25.4 127 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1fda6f12-0172-44bd-b910-0fdc4cce24dc")
+		(property "Reference" "W4"
+			(at 23.368 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.508 0.508)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MKDS 1,5/2-5,08"
+			(at 25.4 124.968 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
+			(at 30.479999999999997 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 30.479999999999997 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Phoenix MKDS 1,5 screw terminal block, 5.08 mm pitch"
+			(at 25.4 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "1 DwellTop, 2 DwellGND"
+			(at 25.4 124.968 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "8d9839bd-110d-4226-82c9-803210fbbe74")
+		)
+		(instances
+			(project "PrincetonReverbUpdate"
+				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
+					(reference "W4")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(text "Dwell option:\nomit R6 and leave\nW5B (2-2) unwired.\n1M log pot:\ntop to W4A DwellTop,\nbottom to W4B DwellGND,\nwiper to V2 pin 2\n(via R47)."
+		(exclude_from_sim no)
+		(at 3.81 116.205 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+				(italic yes)
+			)
+			(justify left)
+		)
+		(uuid "1a7c0b9c-e8fc-4823-ba74-d65b739fd82b")
+	)
+	(wire
+		(pts
 			(xy 130.81 185.42) (xy 135.89 185.42)
 		)
 		(stroke
@@ -16845,13 +17518,23 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 104.14) (xy 30.48 111.76)
+			(xy 30.48 104.14) (xy 30.48 107.95)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d46337c9-47a7-457f-8dd1-67247c095dba")
+		(uuid "ae22e60c-36d7-4b44-b67c-f6a43c67f618")
+	)
+	(wire
+		(pts
+			(xy 30.48 107.95) (xy 30.48 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d98a4f7a-7945-4410-acee-5ef82569c72e")
 	)
 	(wire
 		(pts
@@ -19825,17 +20508,17 @@
 		)
 	)
 	(symbol
-		(lib_id "DevicesTC:TestPoint_Small_TC")
+		(lib_id "DevicesTC:TerminalBlock_1x02_TC")
 		(at 144.78 143.51 90)
-		(unit 1)
+		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1ec62cb3-ef2d-4b42-b69c-22bf9cd85edd")
-		(property "Reference" "W46"
+		(property "Reference" "W13"
 			(at 144.78 141.986 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19845,7 +20528,7 @@
 				)
 			)
 		)
-		(property "Value" "VibPedSig"
+		(property "Value" "MKDS 1,5/2-5,08"
 			(at 142.748 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -19856,7 +20539,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Library:SolderWire_TC"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
 			(at 144.78 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -19878,7 +20561,7 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Phoenix MKDS 1,5 screw terminal block, 5.08 mm pitch"
 			(at 144.78 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -19889,14 +20572,25 @@
 				)
 			)
 		)
-		(pin "1"
+		(property "Function" "1 VibPedGND, 2 VibPedSig"
+			(at 142.748 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
 			(uuid "885ca86c-b1ce-4417-94ed-1dd37436f852")
 		)
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
-					(reference "W46")
-					(unit 1)
+					(reference "W13")
+					(unit 2)
 				)
 			)
 		)
@@ -20333,12 +21027,12 @@
 		)
 	)
 	(symbol
-		(lib_id "DevicesTC:TestPoint_Small_TC")
+		(lib_id "DevicesTC:TerminalBlock_1x02_TC")
 		(at 210.82 41.91 0)
-		(unit 1)
+		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -20355,7 +21049,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "6V6Cathode"
+		(property "Value" "MKDS 1,5/2-5,08"
 			(at 210.82 39.878 0)
 			(hide yes)
 			(show_name no)
@@ -20366,7 +21060,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Library:SolderWire_TC"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
 			(at 215.9 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -20388,7 +21082,7 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Phoenix MKDS 1,5 screw terminal block, 5.08 mm pitch"
 			(at 210.82 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -20399,14 +21093,25 @@
 				)
 			)
 		)
-		(pin "1"
+		(property "Function" "1 ACBiasIn, 2 6V6Cathode"
+			(at 210.82 39.878 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
 			(uuid "86bb2606-7281-4fb0-a5e3-86b6b340d0d0")
 		)
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
 					(reference "W10")
-					(unit 1)
+					(unit 2)
 				)
 			)
 		)
@@ -21273,17 +21978,17 @@
 		)
 	)
 	(symbol
-		(lib_id "DevicesTC:TestPoint_Small_TC")
+		(lib_id "DevicesTC:TerminalBlock_1x03_TC")
 		(at 72.39 144.78 270)
-		(unit 1)
+		(unit 3)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3557014a-9681-466c-b4e9-2b60bc9319a5")
-		(property "Reference" "W40"
+		(property "Reference" "W11"
 			(at 72.39 146.05 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21293,7 +21998,7 @@
 				)
 			)
 		)
-		(property "Value" "BToCapCanB"
+		(property "Value" "MKDS 1,5/3-5,08"
 			(at 72.39 146.812 90)
 			(hide yes)
 			(show_name no)
@@ -21304,7 +22009,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Library:SolderWire_TC"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal"
 			(at 72.39 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -21326,7 +22031,7 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Phoenix MKDS 1,5 screw terminal block, 5.08 mm pitch"
 			(at 72.39 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -21337,14 +22042,25 @@
 				)
 			)
 		)
-		(pin "1"
+		(property "Function" "1 AToCapCanA, 2 A'ToCapCanC, 3 BToCapCanB"
+			(at 72.39 146.812 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
 			(uuid "1e379459-39d8-4d7f-b044-67268c012e31")
 		)
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
-					(reference "W40")
-					(unit 1)
+					(reference "W11")
+					(unit 3)
 				)
 			)
 		)
@@ -21534,17 +22250,17 @@
 		)
 	)
 	(symbol
-		(lib_id "DevicesTC:TestPoint_Small_TC")
+		(lib_id "DevicesTC:TerminalBlock_1x02_TC")
 		(at 30.48 104.14 0)
-		(unit 1)
+		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3a5b81eb-aee9-4b41-b7ce-16c220e020ab")
-		(property "Reference" "W28"
+		(property "Reference" "W5"
 			(at 28.448 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21555,7 +22271,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2-2"
+		(property "Value" "MKDS 1,5/2-5,08"
 			(at 30.48 102.108 0)
 			(hide yes)
 			(show_name no)
@@ -21566,7 +22282,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Library:SolderWire_TC"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
 			(at 35.56 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -21588,7 +22304,7 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Phoenix MKDS 1,5 screw terminal block, 5.08 mm pitch"
 			(at 30.48 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -21599,14 +22315,25 @@
 				)
 			)
 		)
-		(pin "1"
+		(property "Function" "1 2-8, 2 2-2"
+			(at 30.48 102.108 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
 			(uuid "70df7525-9af5-4390-85ca-7faadaf36e98")
 		)
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
-					(reference "W28")
-					(unit 1)
+					(reference "W5")
+					(unit 2)
 				)
 			)
 		)
@@ -21772,17 +22499,17 @@
 		)
 	)
 	(symbol
-		(lib_id "DevicesTC:TestPoint_Small_TC")
+		(lib_id "DevicesTC:TerminalBlock_1x02_TC")
 		(at 167.64 109.22 0)
-		(unit 1)
+		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3b67329b-3b9e-4a56-b5f5-22b4fa23e651")
-		(property "Reference" "W31"
+		(property "Reference" "W3"
 			(at 166.878 108.204 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21793,7 +22520,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SpeedPotTop"
+		(property "Value" "MKDS 1,5/2-5,08"
 			(at 167.64 107.188 0)
 			(hide yes)
 			(show_name no)
@@ -21804,7 +22531,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Library:SolderWire_TC"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
 			(at 172.72 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -21826,7 +22553,7 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Phoenix MKDS 1,5 screw terminal block, 5.08 mm pitch"
 			(at 167.64 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -21837,14 +22564,25 @@
 				)
 			)
 		)
-		(pin "1"
+		(property "Function" "1 SpeedPotBot, 2 SpeedPotTop"
+			(at 167.64 107.188 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
 			(uuid "a7f46d1f-b1db-4c9a-b657-98fcaf2f80a3")
 		)
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
-					(reference "W31")
-					(unit 1)
+					(reference "W3")
+					(unit 2)
 				)
 			)
 		)
@@ -22497,17 +23235,17 @@
 		)
 	)
 	(symbol
-		(lib_id "DevicesTC:TestPoint_Small_TC")
+		(lib_id "DevicesTC:TerminalBlock_1x02_NC_TC")
 		(at 72.39 157.48 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "464c836a-b863-4d1f-b989-616baf6bc0db")
-		(property "Reference" "W44"
+		(property "Reference" "W1"
 			(at 72.39 158.75 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22517,7 +23255,7 @@
 				)
 			)
 		)
-		(property "Value" "GNDToCapCan"
+		(property "Value" "MKDS 1,5/2-5,08"
 			(at 72.39 156.464 90)
 			(hide yes)
 			(show_name no)
@@ -22528,7 +23266,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Library:SolderWire_TC"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
 			(at 72.39 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -22550,8 +23288,19 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Phoenix MKDS 1,5 screw terminal block, 5.08 mm pitch"
 			(at 72.39 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "1 GNDToCapCan, 2 NC"
+			(at 72.39 156.464 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22567,7 +23316,7 @@
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
-					(reference "W44")
+					(reference "W1")
 					(unit 1)
 				)
 			)
@@ -22734,17 +23483,17 @@
 		)
 	)
 	(symbol
-		(lib_id "DevicesTC:TestPoint_Small_TC")
+		(lib_id "DevicesTC:TerminalBlock_1x02_TC")
 		(at 96.52 53.34 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "487a1743-57ef-47d9-a011-9a5258eb59a1")
-		(property "Reference" "W15"
+		(property "Reference" "W22"
 			(at 97.028 52.578 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22755,7 +23504,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1-8"
+		(property "Value" "MKDS 1,5/2-5,08"
 			(at 96.52 55.372 0)
 			(hide yes)
 			(show_name no)
@@ -22766,7 +23515,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Library:SolderWire_TC"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
 			(at 91.44 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -22788,8 +23537,19 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Phoenix MKDS 1,5 screw terminal block, 5.08 mm pitch"
 			(at 96.52 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "1 1-8, 2 1-6"
+			(at 96.52 55.372 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22805,7 +23565,7 @@
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
-					(reference "W15")
+					(reference "W22")
 					(unit 1)
 				)
 			)
@@ -23050,17 +23810,17 @@
 		)
 	)
 	(symbol
-		(lib_id "DevicesTC:TestPoint_Small_TC")
+		(lib_id "DevicesTC:TerminalBlock_1x03_TC")
 		(at 104.14 118.11 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4dee3f4d-17bd-4afc-930c-b34e23588d22")
-		(property "Reference" "W35"
+		(property "Reference" "W17"
 			(at 104.902 117.348 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23071,7 +23831,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "3-8"
+		(property "Value" "MKDS 1,5/3-5,08"
 			(at 104.14 120.142 0)
 			(hide yes)
 			(show_name no)
@@ -23082,7 +23842,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Library:SolderWire_TC"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal"
 			(at 99.06 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -23104,8 +23864,19 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Phoenix MKDS 1,5 screw terminal block, 5.08 mm pitch"
 			(at 104.14 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "1 3-8, 2 3-7, 3 3-6"
+			(at 104.14 120.142 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23121,25 +23892,25 @@
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
-					(reference "W35")
+					(reference "W17")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "DevicesTC:TestPoint_Small_TC")
+		(lib_id "DevicesTC:TerminalBlock_1x03_TC")
 		(at 121.92 118.11 0)
-		(unit 1)
+		(unit 3)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4f396900-a5ad-46b4-b120-25e077e992e2")
-		(property "Reference" "W36"
+		(property "Reference" "W6"
 			(at 123.19 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23150,7 +23921,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "RevPotBot"
+		(property "Value" "MKDS 1,5/3-5,08"
 			(at 121.92 116.078 0)
 			(hide yes)
 			(show_name no)
@@ -23161,7 +23932,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Library:SolderWire_TC"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal"
 			(at 127 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -23183,7 +23954,7 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Phoenix MKDS 1,5 screw terminal block, 5.08 mm pitch"
 			(at 121.92 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -23194,14 +23965,25 @@
 				)
 			)
 		)
-		(pin "1"
+		(property "Function" "1 RevPotWiper, 2 RevPotTop, 3 RevPotBot"
+			(at 121.92 116.078 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
 			(uuid "292175aa-bcd0-4965-9ae1-93cc19fc8051")
 		)
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
-					(reference "W36")
-					(unit 1)
+					(reference "W6")
+					(unit 3)
 				)
 			)
 		)
@@ -23393,18 +24175,18 @@
 		)
 	)
 	(symbol
-		(lib_id "DevicesTC:TestPoint_Small_TC")
+		(lib_id "DevicesTC:TerminalBlock_1x02_NC_TC")
 		(at 55.88 80.01 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "528c7faf-7d47-4fef-86c6-6780a76e98b2")
-		(property "Reference" "W21"
+		(property "Reference" "W16"
 			(at 57.15 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23415,7 +24197,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "ToRevTX"
+		(property "Value" "MKDS 1,5/2-5,08"
 			(at 55.88 77.978 0)
 			(hide yes)
 			(show_name no)
@@ -23426,7 +24208,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Library:SolderWire_TC"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
 			(at 60.96 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -23448,8 +24230,19 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Phoenix MKDS 1,5 screw terminal block, 5.08 mm pitch"
 			(at 55.88 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "1 ToRevTX, 2 NC"
+			(at 55.88 77.978 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23465,7 +24258,7 @@
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
-					(reference "W21")
+					(reference "W16")
 					(unit 1)
 				)
 			)
@@ -23878,17 +24671,17 @@
 		)
 	)
 	(symbol
-		(lib_id "DevicesTC:TestPoint_Small_TC")
+		(lib_id "DevicesTC:TerminalBlock_1x03_TC")
 		(at 81.28 31.75 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5ee77431-941d-42fa-bf04-1bdc168a4664")
-		(property "Reference" "W3"
+		(property "Reference" "W7"
 			(at 82.042 31.496 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23899,7 +24692,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TrebTop"
+		(property "Value" "MKDS 1,5/3-5,08"
 			(at 81.28 29.718 0)
 			(hide yes)
 			(show_name no)
@@ -23910,7 +24703,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Library:SolderWire_TC"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal"
 			(at 86.36 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -23932,8 +24725,19 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Phoenix MKDS 1,5 screw terminal block, 5.08 mm pitch"
 			(at 81.28 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "1 TrebTop, 2 BassTop, 3 BassBot"
+			(at 81.28 29.718 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23949,7 +24753,7 @@
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
-					(reference "W3")
+					(reference "W7")
 					(unit 1)
 				)
 			)
@@ -24034,17 +24838,17 @@
 		)
 	)
 	(symbol
-		(lib_id "DevicesTC:TestPoint_Small_TC")
+		(lib_id "DevicesTC:TerminalBlock_1x03_TC")
 		(at 130.81 111.76 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "60512c45-16ee-46ab-8d2a-52a8813d431f")
-		(property "Reference" "W33"
+		(property "Reference" "W6"
 			(at 131.572 112.776 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24055,7 +24859,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "RevPotWiper"
+		(property "Value" "MKDS 1,5/3-5,08"
 			(at 130.81 109.728 0)
 			(hide yes)
 			(show_name no)
@@ -24066,7 +24870,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Library:SolderWire_TC"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal"
 			(at 135.89 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -24088,8 +24892,19 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Phoenix MKDS 1,5 screw terminal block, 5.08 mm pitch"
 			(at 130.81 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "1 RevPotWiper, 2 RevPotTop, 3 RevPotBot"
+			(at 130.81 109.728 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24105,7 +24920,7 @@
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
-					(reference "W33")
+					(reference "W6")
 					(unit 1)
 				)
 			)
@@ -24194,17 +25009,17 @@
 		)
 	)
 	(symbol
-		(lib_id "DevicesTC:TestPoint_Small_TC")
+		(lib_id "DevicesTC:TerminalBlock_1x03_TC")
 		(at 106.68 95.25 180)
-		(unit 1)
+		(unit 3)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "65d96d7d-32b4-4a88-b85b-6e4c6c682913")
-		(property "Reference" "W24"
+		(property "Reference" "W17"
 			(at 107.188 94.488 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24215,7 +25030,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "3-6"
+		(property "Value" "MKDS 1,5/3-5,08"
 			(at 106.68 97.282 0)
 			(hide yes)
 			(show_name no)
@@ -24226,7 +25041,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Library:SolderWire_TC"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal"
 			(at 101.6 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -24248,7 +25063,7 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Phoenix MKDS 1,5 screw terminal block, 5.08 mm pitch"
 			(at 106.68 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -24259,14 +25074,25 @@
 				)
 			)
 		)
-		(pin "1"
+		(property "Function" "1 3-8, 2 3-7, 3 3-6"
+			(at 106.68 97.282 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
 			(uuid "0afe8f64-ba54-4859-92af-f9952a238023")
 		)
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
-					(reference "W24")
-					(unit 1)
+					(reference "W17")
+					(unit 3)
 				)
 			)
 		)
@@ -24532,17 +25358,17 @@
 		)
 	)
 	(symbol
-		(lib_id "DevicesTC:TestPoint_Small_TC")
+		(lib_id "DevicesTC:TerminalBlock_1x02_TC")
 		(at 195.58 53.34 90)
-		(unit 1)
+		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6c29e3db-4442-4244-85ac-27f64e365b09")
-		(property "Reference" "W18"
+		(property "Reference" "W14"
 			(at 195.6168 54.61 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24552,7 +25378,7 @@
 				)
 			)
 		)
-		(property "Value" "6V6B"
+		(property "Value" "MKDS 1,5/2-5,08"
 			(at 193.548 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -24563,7 +25389,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Library:SolderWire_TC"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
 			(at 195.58 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -24585,7 +25411,7 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Phoenix MKDS 1,5 screw terminal block, 5.08 mm pitch"
 			(at 195.58 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -24596,14 +25422,25 @@
 				)
 			)
 		)
-		(pin "1"
+		(property "Function" "1 6V6A, 2 6V6B"
+			(at 193.548 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
 			(uuid "16327100-9e25-4bb6-a1ac-8c4b67ac1740")
 		)
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
-					(reference "W18")
-					(unit 1)
+					(reference "W14")
+					(unit 2)
 				)
 			)
 		)
@@ -24853,17 +25690,17 @@
 		)
 	)
 	(symbol
-		(lib_id "DevicesTC:TestPoint_Small_TC")
+		(lib_id "DevicesTC:TerminalBlock_1x02_TC")
 		(at 265.43 129.54 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "71bbf731-775d-42c9-bc96-abc25c635552")
-		(property "Reference" "W39"
+		(property "Reference" "W10"
 			(at 266.7 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24874,7 +25711,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "ACBiasIn"
+		(property "Value" "MKDS 1,5/2-5,08"
 			(at 264.668 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -24886,7 +25723,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Library:SolderWire_TC"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
 			(at 270.51 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -24908,8 +25745,19 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Phoenix MKDS 1,5 screw terminal block, 5.08 mm pitch"
 			(at 265.43 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "1 ACBiasIn, 2 6V6Cathode"
+			(at 264.668 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24925,7 +25773,7 @@
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
-					(reference "W39")
+					(reference "W10")
 					(unit 1)
 				)
 			)
@@ -25281,17 +26129,17 @@
 		)
 	)
 	(symbol
-		(lib_id "DevicesTC:TestPoint_Small_TC")
+		(lib_id "DevicesTC:TerminalBlock_1x03_TC")
 		(at 196.85 97.79 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "78aaa023-47bb-4319-b8d1-4cc6ba29f894")
-		(property "Reference" "W25"
+		(property "Reference" "W12"
 			(at 195.58 97.028 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25301,7 +26149,7 @@
 				)
 			)
 		)
-		(property "Value" "4-6"
+		(property "Value" "MKDS 1,5/3-5,08"
 			(at 194.818 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -25312,7 +26160,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Library:SolderWire_TC"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal"
 			(at 196.85 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -25334,8 +26182,19 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Phoenix MKDS 1,5 screw terminal block, 5.08 mm pitch"
 			(at 196.85 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "1 4-6, 2 4-7, 3 4-8"
+			(at 194.818 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25351,7 +26210,7 @@
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
-					(reference "W25")
+					(reference "W12")
 					(unit 1)
 				)
 			)
@@ -26422,17 +27281,17 @@
 		)
 	)
 	(symbol
-		(lib_id "DevicesTC:TestPoint_Small_TC")
+		(lib_id "DevicesTC:TerminalBlock_1x02_NC_TC")
 		(at 34.29 30.48 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "84a7c10e-7cc6-4b23-9f99-9aa2ffb43a71")
-		(property "Reference" "W1"
+		(property "Reference" "W8"
 			(at 34.29 31.75 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26442,7 +27301,7 @@
 				)
 			)
 		)
-		(property "Value" "FETB+"
+		(property "Value" "MKDS 1,5/2-5,08"
 			(at 32.258 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -26453,7 +27312,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Library:SolderWire_TC"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
 			(at 34.29 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -26475,8 +27334,19 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Phoenix MKDS 1,5 screw terminal block, 5.08 mm pitch"
 			(at 34.29 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "1 FETB+, 2 NC"
+			(at 32.258 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26492,24 +27362,24 @@
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
-					(reference "W1")
+					(reference "W8")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "DevicesTC:TestPoint_Small_TC")
+		(lib_id "DevicesTC:TerminalBlock_1x03_TC")
 		(at 81.28 53.34 0)
-		(unit 1)
+		(unit 3)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "85325a52-9ef3-4173-adef-eb73dcb804e1")
-		(property "Reference" "W14"
+		(property "Reference" "W7"
 			(at 82.042 52.578 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26520,7 +27390,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BassBot"
+		(property "Value" "MKDS 1,5/3-5,08"
 			(at 81.28 51.308 0)
 			(hide yes)
 			(show_name no)
@@ -26531,7 +27401,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Library:SolderWire_TC"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal"
 			(at 86.36 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -26553,7 +27423,7 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Phoenix MKDS 1,5 screw terminal block, 5.08 mm pitch"
 			(at 81.28 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -26564,14 +27434,25 @@
 				)
 			)
 		)
-		(pin "1"
+		(property "Function" "1 TrebTop, 2 BassTop, 3 BassBot"
+			(at 81.28 51.308 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
 			(uuid "69969638-a824-434c-9091-85ae6d4749e7")
 		)
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
-					(reference "W14")
-					(unit 1)
+					(reference "W7")
+					(unit 3)
 				)
 			)
 		)
@@ -27188,17 +28069,17 @@
 		)
 	)
 	(symbol
-		(lib_id "DevicesTC:TestPoint_Small_TC")
+		(lib_id "DevicesTC:TerminalBlock_1x02_TC")
 		(at 62.23 114.3 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "90434c79-09fd-420a-a1bb-59fed2351c18")
-		(property "Reference" "W34"
+		(property "Reference" "W5"
 			(at 63.5 115.316 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27208,7 +28089,7 @@
 				)
 			)
 		)
-		(property "Value" "2-8"
+		(property "Value" "MKDS 1,5/2-5,08"
 			(at 60.198 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -27219,7 +28100,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Library:SolderWire_TC"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
 			(at 62.23 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -27241,8 +28122,19 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Phoenix MKDS 1,5 screw terminal block, 5.08 mm pitch"
 			(at 62.23 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "1 2-8, 2 2-2"
+			(at 60.198 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27258,7 +28150,7 @@
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
-					(reference "W34")
+					(reference "W5")
 					(unit 1)
 				)
 			)
@@ -27626,17 +28518,17 @@
 		)
 	)
 	(symbol
-		(lib_id "DevicesTC:TestPoint_Small_TC")
+		(lib_id "DevicesTC:TerminalBlock_1x03_TC")
 		(at 138.43 53.34 180)
-		(unit 1)
+		(unit 3)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "941859e7-0a90-4bbc-bc39-2a48b7773ce1")
-		(property "Reference" "W16"
+		(property "Reference" "W20"
 			(at 138.938 52.578 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27647,7 +28539,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "3-3"
+		(property "Value" "MKDS 1,5/3-5,08"
 			(at 138.43 55.372 0)
 			(hide yes)
 			(show_name no)
@@ -27658,7 +28550,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Library:SolderWire_TC"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal"
 			(at 133.35 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -27680,7 +28572,7 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Phoenix MKDS 1,5 screw terminal block, 5.08 mm pitch"
 			(at 138.43 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -27691,14 +28583,25 @@
 				)
 			)
 		)
-		(pin "1"
+		(property "Function" "1 3-1, 2 3-2, 3 3-3"
+			(at 138.43 55.372 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
 			(uuid "d3f9ee32-d1e7-40aa-9ac1-2f34679ec98d")
 		)
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
-					(reference "W16")
-					(unit 1)
+					(reference "W20")
+					(unit 3)
 				)
 			)
 		)
@@ -27789,18 +28692,18 @@
 		)
 	)
 	(symbol
-		(lib_id "DevicesTC:TestPoint_Small_TC")
+		(lib_id "DevicesTC:TerminalBlock_1x02_TC")
 		(at 139.7 149.86 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "97f15e42-99fc-4e0a-bcb7-8ff330f7be5c")
-		(property "Reference" "W42"
+		(property "Reference" "W13"
 			(at 140.97 149.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27811,7 +28714,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "VibPedGND"
+		(property "Value" "MKDS 1,5/2-5,08"
 			(at 139.7 147.828 0)
 			(hide yes)
 			(show_name no)
@@ -27822,7 +28725,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Library:SolderWire_TC"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
 			(at 144.78 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -27844,8 +28747,19 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Phoenix MKDS 1,5 screw terminal block, 5.08 mm pitch"
 			(at 139.7 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "1 VibPedGND, 2 VibPedSig"
+			(at 139.7 147.828 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27861,7 +28775,7 @@
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
-					(reference "W42")
+					(reference "W13")
 					(unit 1)
 				)
 			)
@@ -27954,18 +28868,18 @@
 		)
 	)
 	(symbol
-		(lib_id "DevicesTC:TestPoint_Small_TC")
+		(lib_id "DevicesTC:TerminalBlock_1x02_TC")
 		(at 162.56 149.86 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9aca8cd1-fa81-4fd7-96ff-4fe52e318193")
-		(property "Reference" "W43"
+		(property "Reference" "W19"
 			(at 163.83 149.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27976,7 +28890,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "RevPedalGND"
+		(property "Value" "MKDS 1,5/2-5,08"
 			(at 162.56 147.828 0)
 			(hide yes)
 			(show_name no)
@@ -27987,7 +28901,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Library:SolderWire_TC"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
 			(at 167.64 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -28009,8 +28923,19 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Phoenix MKDS 1,5 screw terminal block, 5.08 mm pitch"
 			(at 162.56 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "1 RevPedalGND, 2 RevProtectorGND"
+			(at 162.56 147.828 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28026,24 +28951,24 @@
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
-					(reference "W43")
+					(reference "W19")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "DevicesTC:TestPoint_Small_TC")
+		(lib_id "DevicesTC:TerminalBlock_1x03_TC")
 		(at 140.97 31.75 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9b09e7d3-8d74-4494-90e6-b170eb0e2ef8")
-		(property "Reference" "W5"
+		(property "Reference" "W20"
 			(at 138.938 31.75 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28054,7 +28979,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "3-1"
+		(property "Value" "MKDS 1,5/3-5,08"
 			(at 140.97 33.782 0)
 			(hide yes)
 			(show_name no)
@@ -28065,7 +28990,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Library:SolderWire_TC"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal"
 			(at 135.89 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -28087,8 +29012,19 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Phoenix MKDS 1,5 screw terminal block, 5.08 mm pitch"
 			(at 140.97 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "1 3-1, 2 3-2, 3 3-3"
+			(at 140.97 33.782 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28104,7 +29040,7 @@
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
-					(reference "W5")
+					(reference "W20")
 					(unit 1)
 				)
 			)
@@ -28196,17 +29132,17 @@
 		)
 	)
 	(symbol
-		(lib_id "DevicesTC:TestPoint_Small_TC")
+		(lib_id "DevicesTC:TerminalBlock_1x02_TC")
 		(at 167.64 119.38 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9b613e68-1548-4918-a3a7-aecfdd7bcc0b")
-		(property "Reference" "W37"
+		(property "Reference" "W3"
 			(at 165.354 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28217,7 +29153,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SpeedPotBot"
+		(property "Value" "MKDS 1,5/2-5,08"
 			(at 167.64 117.348 0)
 			(hide yes)
 			(show_name no)
@@ -28228,7 +29164,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Library:SolderWire_TC"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
 			(at 172.72 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -28250,8 +29186,19 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Phoenix MKDS 1,5 screw terminal block, 5.08 mm pitch"
 			(at 167.64 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "1 SpeedPotBot, 2 SpeedPotTop"
+			(at 167.64 117.348 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28267,7 +29214,7 @@
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
-					(reference "W37")
+					(reference "W3")
 					(unit 1)
 				)
 			)
@@ -28883,17 +29830,17 @@
 		)
 	)
 	(symbol
-		(lib_id "DevicesTC:TestPoint_Small_TC")
+		(lib_id "DevicesTC:TerminalBlock_1x02_TC")
 		(at 127 62.23 90)
-		(unit 1)
+		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a1023ebf-7926-4dd2-945c-4c79de69bec9")
-		(property "Reference" "W19"
+		(property "Reference" "W21"
 			(at 127 60.96 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28903,7 +29850,7 @@
 				)
 			)
 		)
-		(property "Value" "NFBin"
+		(property "Value" "MKDS 1,5/2-5,08"
 			(at 124.968 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -28914,7 +29861,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Library:SolderWire_TC"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
 			(at 127 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -28936,7 +29883,7 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Phoenix MKDS 1,5 screw terminal block, 5.08 mm pitch"
 			(at 127 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -28947,14 +29894,25 @@
 				)
 			)
 		)
-		(pin "1"
+		(property "Function" "1 Spk GND, 2 NFBin"
+			(at 124.968 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
 			(uuid "e4588627-c10e-42dd-acc4-3441b2a1814b")
 		)
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
-					(reference "W19")
-					(unit 1)
+					(reference "W21")
+					(unit 2)
 				)
 			)
 		)
@@ -29369,17 +30327,17 @@
 		)
 	)
 	(symbol
-		(lib_id "DevicesTC:TestPoint_Small_TC")
+		(lib_id "DevicesTC:TerminalBlock_1x02_NC_TC")
 		(at 158.75 41.91 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "aaaf5fbc-81c9-4f85-bf52-f997533d1e1d")
-		(property "Reference" "W9"
+		(property "Reference" "W18"
 			(at 156.464 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29390,7 +30348,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "4-2stop"
+		(property "Value" "MKDS 1,5/2-5,08"
 			(at 158.75 43.942 0)
 			(hide yes)
 			(show_name no)
@@ -29401,7 +30359,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Library:SolderWire_TC"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
 			(at 153.67 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -29423,8 +30381,19 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Phoenix MKDS 1,5 screw terminal block, 5.08 mm pitch"
 			(at 158.75 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "1 4-2stop, 2 NC"
+			(at 158.75 43.942 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29440,7 +30409,7 @@
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
-					(reference "W9")
+					(reference "W18")
 					(unit 1)
 				)
 			)
@@ -29603,17 +30572,17 @@
 		)
 	)
 	(symbol
-		(lib_id "DevicesTC:TestPoint_Small_TC")
+		(lib_id "DevicesTC:TerminalBlock_1x03_TC")
 		(at 187.96 109.22 0)
-		(unit 1)
+		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ad277568-72c7-40f5-889c-6cd9da07ac62")
-		(property "Reference" "W32"
+		(property "Reference" "W12"
 			(at 185.928 108.204 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29624,7 +30593,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4-7"
+		(property "Value" "MKDS 1,5/3-5,08"
 			(at 187.96 107.188 0)
 			(hide yes)
 			(show_name no)
@@ -29635,7 +30604,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Library:SolderWire_TC"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal"
 			(at 193.04 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -29657,7 +30626,7 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Phoenix MKDS 1,5 screw terminal block, 5.08 mm pitch"
 			(at 187.96 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -29668,14 +30637,25 @@
 				)
 			)
 		)
-		(pin "1"
+		(property "Function" "1 4-6, 2 4-7, 3 4-8"
+			(at 187.96 107.188 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
 			(uuid "eec034c3-41fc-4a16-a86e-fb6eba2d3571")
 		)
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
-					(reference "W32")
-					(unit 1)
+					(reference "W12")
+					(unit 2)
 				)
 			)
 		)
@@ -29760,17 +30740,17 @@
 		)
 	)
 	(symbol
-		(lib_id "DevicesTC:TestPoint_Small_TC")
+		(lib_id "DevicesTC:TerminalBlock_1x02_TC")
 		(at 195.58 31.75 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b0c3772a-372f-4bdc-9f27-edcb141c35ec")
-		(property "Reference" "W7"
+		(property "Reference" "W14"
 			(at 195.58 30.734 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29780,7 +30760,7 @@
 				)
 			)
 		)
-		(property "Value" "6V6A"
+		(property "Value" "MKDS 1,5/2-5,08"
 			(at 193.548 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -29791,7 +30771,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Library:SolderWire_TC"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
 			(at 195.58 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -29813,8 +30793,19 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Phoenix MKDS 1,5 screw terminal block, 5.08 mm pitch"
 			(at 195.58 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "1 6V6A, 2 6V6B"
+			(at 193.548 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29830,7 +30821,7 @@
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
-					(reference "W7")
+					(reference "W14")
 					(unit 1)
 				)
 			)
@@ -29919,17 +30910,17 @@
 		)
 	)
 	(symbol
-		(lib_id "DevicesTC:TestPoint_Small_TC")
+		(lib_id "DevicesTC:TerminalBlock_1x03_TC")
 		(at 240.03 97.79 180)
-		(unit 1)
+		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b1c35018-34af-4599-84a3-f2350a26fbc3")
-		(property "Reference" "W27"
+		(property "Reference" "W2"
 			(at 240.03 96.774 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29939,7 +30930,7 @@
 				)
 			)
 		)
-		(property "Value" "IntBot"
+		(property "Value" "MKDS 1,5/3-5,08"
 			(at 240.03 99.822 0)
 			(hide yes)
 			(show_name no)
@@ -29950,7 +30941,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Library:SolderWire_TC"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal"
 			(at 234.95 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -29972,7 +30963,7 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Phoenix MKDS 1,5 screw terminal block, 5.08 mm pitch"
 			(at 240.03 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -29983,14 +30974,25 @@
 				)
 			)
 		)
-		(pin "1"
+		(property "Function" "1 IntWiper, 2 IntBot, 3 IntTop"
+			(at 240.03 99.822 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
 			(uuid "8f029642-02f1-4fc0-b5be-283548518c53")
 		)
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
-					(reference "W27")
-					(unit 1)
+					(reference "W2")
+					(unit 2)
 				)
 			)
 		)
@@ -30407,17 +31409,17 @@
 		)
 	)
 	(symbol
-		(lib_id "DevicesTC:TestPoint_Small_TC")
+		(lib_id "DevicesTC:TerminalBlock_1x03_TC")
 		(at 81.28 43.18 0)
-		(unit 1)
+		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b83eb228-aefe-48cc-afa4-c2106a1e054f")
-		(property "Reference" "W11"
+		(property "Reference" "W7"
 			(at 82.042 42.418 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30428,7 +31430,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BassTop"
+		(property "Value" "MKDS 1,5/3-5,08"
 			(at 81.28 41.148 0)
 			(hide yes)
 			(show_name no)
@@ -30439,7 +31441,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Library:SolderWire_TC"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal"
 			(at 86.36 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -30461,7 +31463,7 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Phoenix MKDS 1,5 screw terminal block, 5.08 mm pitch"
 			(at 81.28 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -30472,14 +31474,25 @@
 				)
 			)
 		)
-		(pin "1"
+		(property "Function" "1 TrebTop, 2 BassTop, 3 BassBot"
+			(at 81.28 41.148 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
 			(uuid "7006368a-aac6-4c9b-ab85-e67a40102567")
 		)
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
-					(reference "W11")
-					(unit 1)
+					(reference "W7")
+					(unit 2)
 				)
 			)
 		)
@@ -30736,17 +31749,17 @@
 		)
 	)
 	(symbol
-		(lib_id "DevicesTC:TestPoint_Small_TC")
+		(lib_id "DevicesTC:TerminalBlock_1x02_NC_TC")
 		(at 36.83 67.31 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "be9c2dfe-7b64-4bcc-998e-c5f1cf3c2832")
-		(property "Reference" "W20"
+		(property "Reference" "W9"
 			(at 35.306 67.31 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30756,7 +31769,7 @@
 				)
 			)
 		)
-		(property "Value" "GNDFromInputJack"
+		(property "Value" "MKDS 1,5/2-5,08"
 			(at 34.798 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -30767,7 +31780,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Library:SolderWire_TC"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
 			(at 36.83 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -30789,8 +31802,19 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Phoenix MKDS 1,5 screw terminal block, 5.08 mm pitch"
 			(at 36.83 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "1 GNDFromInputJack, 2 NC"
+			(at 34.798 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30806,25 +31830,25 @@
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
-					(reference "W20")
+					(reference "W9")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "DevicesTC:TestPoint_Small_TC")
+		(lib_id "DevicesTC:TerminalBlock_1x03_TC")
 		(at 121.92 106.68 0)
-		(unit 1)
+		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bf987760-8542-45dd-bd6f-5c231f1dd150")
-		(property "Reference" "W30"
+		(property "Reference" "W6"
 			(at 123.19 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30835,7 +31859,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "RevPotTop"
+		(property "Value" "MKDS 1,5/3-5,08"
 			(at 121.92 104.648 0)
 			(hide yes)
 			(show_name no)
@@ -30846,7 +31870,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Library:SolderWire_TC"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal"
 			(at 127 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -30868,7 +31892,7 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Phoenix MKDS 1,5 screw terminal block, 5.08 mm pitch"
 			(at 121.92 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -30879,14 +31903,25 @@
 				)
 			)
 		)
-		(pin "1"
+		(property "Function" "1 RevPotWiper, 2 RevPotTop, 3 RevPotBot"
+			(at 121.92 104.648 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
 			(uuid "d13b4e1c-36b2-4161-bd3b-e2729e54ae13")
 		)
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
-					(reference "W30")
-					(unit 1)
+					(reference "W6")
+					(unit 2)
 				)
 			)
 		)
@@ -31076,17 +32111,17 @@
 		)
 	)
 	(symbol
-		(lib_id "DevicesTC:TestPoint_Small_TC")
+		(lib_id "DevicesTC:TerminalBlock_1x02_TC")
 		(at 49.53 53.34 0)
-		(unit 1)
+		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c4445140-17ea-4033-89b1-9c0f66a3e97e")
-		(property "Reference" "W13"
+		(property "Reference" "W23"
 			(at 50.292 52.578 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31097,7 +32132,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1-3"
+		(property "Value" "MKDS 1,5/2-5,08"
 			(at 49.53 51.308 0)
 			(hide yes)
 			(show_name no)
@@ -31108,7 +32143,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Library:SolderWire_TC"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
 			(at 54.61 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -31130,7 +32165,7 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Phoenix MKDS 1,5 screw terminal block, 5.08 mm pitch"
 			(at 49.53 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -31141,14 +32176,25 @@
 				)
 			)
 		)
-		(pin "1"
+		(property "Function" "1 1-1, 2 1-3"
+			(at 49.53 51.308 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
 			(uuid "5abc2504-b937-4455-94b2-1aa6a6d510a6")
 		)
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
-					(reference "W13")
-					(unit 1)
+					(reference "W23")
+					(unit 2)
 				)
 			)
 		)
@@ -32150,17 +33196,17 @@
 		)
 	)
 	(symbol
-		(lib_id "DevicesTC:TestPoint_Small_TC")
+		(lib_id "DevicesTC:TerminalBlock_1x03_TC")
 		(at 194.31 120.65 90)
-		(unit 1)
+		(unit 3)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d2b4064c-a850-402f-adaa-6a0c7caa1c17")
-		(property "Reference" "W38"
+		(property "Reference" "W12"
 			(at 195.58 119.888 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32170,7 +33216,7 @@
 				)
 			)
 		)
-		(property "Value" "4-8"
+		(property "Value" "MKDS 1,5/3-5,08"
 			(at 192.278 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -32181,7 +33227,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Library:SolderWire_TC"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal"
 			(at 194.31 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -32203,7 +33249,7 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Phoenix MKDS 1,5 screw terminal block, 5.08 mm pitch"
 			(at 194.31 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -32214,14 +33260,25 @@
 				)
 			)
 		)
-		(pin "1"
+		(property "Function" "1 4-6, 2 4-7, 3 4-8"
+			(at 192.278 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
 			(uuid "ffded895-ff43-4bbf-aee3-f578f83392ae")
 		)
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
-					(reference "W38")
-					(unit 1)
+					(reference "W12")
+					(unit 3)
 				)
 			)
 		)
@@ -32309,17 +33366,17 @@
 		)
 	)
 	(symbol
-		(lib_id "DevicesTC:TestPoint_Small_TC")
+		(lib_id "DevicesTC:TerminalBlock_1x02_TC")
 		(at 99.06 31.75 180)
-		(unit 1)
+		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d56f3245-9198-42a0-a4ed-a1e8b0a50b0e")
-		(property "Reference" "W4"
+		(property "Reference" "W22"
 			(at 99.568 30.988 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32330,7 +33387,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1-6"
+		(property "Value" "MKDS 1,5/2-5,08"
 			(at 99.06 33.782 0)
 			(hide yes)
 			(show_name no)
@@ -32341,7 +33398,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Library:SolderWire_TC"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
 			(at 93.98 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -32363,7 +33420,7 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Phoenix MKDS 1,5 screw terminal block, 5.08 mm pitch"
 			(at 99.06 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -32374,14 +33431,25 @@
 				)
 			)
 		)
-		(pin "1"
+		(property "Function" "1 1-8, 2 1-6"
+			(at 99.06 33.782 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
 			(uuid "57fbb637-a5d8-480a-b858-05b08fb401d0")
 		)
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
-					(reference "W4")
-					(unit 1)
+					(reference "W22")
+					(unit 2)
 				)
 			)
 		)
@@ -33049,17 +34117,17 @@
 		)
 	)
 	(symbol
-		(lib_id "DevicesTC:TestPoint_Small_TC")
+		(lib_id "DevicesTC:TerminalBlock_1x02_TC")
 		(at 173.99 31.75 0)
-		(unit 1)
+		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dd8e24c3-849f-4378-85e9-d4517a30a711")
-		(property "Reference" "W6"
+		(property "Reference" "W15"
 			(at 171.45 31.75 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33070,7 +34138,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4-1"
+		(property "Value" "MKDS 1,5/2-5,08"
 			(at 173.99 29.718 0)
 			(hide yes)
 			(show_name no)
@@ -33081,7 +34149,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Library:SolderWire_TC"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
 			(at 179.07 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -33103,7 +34171,7 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Phoenix MKDS 1,5 screw terminal block, 5.08 mm pitch"
 			(at 173.99 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -33114,30 +34182,41 @@
 				)
 			)
 		)
-		(pin "1"
+		(property "Function" "1 4-3, 2 4-1"
+			(at 173.99 29.718 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
 			(uuid "ecd6f084-8e58-47b9-aacb-0c5acb08dcd7")
 		)
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
-					(reference "W6")
-					(unit 1)
+					(reference "W15")
+					(unit 2)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "DevicesTC:TestPoint_Small_TC")
+		(lib_id "DevicesTC:TerminalBlock_1x02_TC")
 		(at 259.08 48.26 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "de156537-cc75-4bd7-863c-e8619d20e4b7")
-		(property "Reference" "W12"
+		(property "Reference" "W21"
 			(at 259.334 49.276 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33148,7 +34227,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Spk GND"
+		(property "Value" "MKDS 1,5/2-5,08"
 			(at 258.572 49.276 0)
 			(hide yes)
 			(show_name no)
@@ -33160,7 +34239,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Library:SolderWire_TC"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
 			(at 264.16 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -33182,8 +34261,19 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Phoenix MKDS 1,5 screw terminal block, 5.08 mm pitch"
 			(at 259.08 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "1 Spk GND, 2 NFBin"
+			(at 258.572 49.276 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33199,7 +34289,7 @@
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
-					(reference "W12")
+					(reference "W21")
 					(unit 1)
 				)
 			)
@@ -33375,17 +34465,17 @@
 		)
 	)
 	(symbol
-		(lib_id "DevicesTC:TestPoint_Small_TC")
+		(lib_id "DevicesTC:TerminalBlock_1x02_TC")
 		(at 72.39 87.63 0)
-		(unit 1)
+		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e3d50397-50dc-46aa-a14a-f4ceb6118667")
-		(property "Reference" "W22"
+		(property "Reference" "W19"
 			(at 71.628 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33396,7 +34486,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "RevProtectorGND"
+		(property "Value" "MKDS 1,5/2-5,08"
 			(at 72.39 85.598 0)
 			(hide yes)
 			(show_name no)
@@ -33407,7 +34497,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Library:SolderWire_TC"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
 			(at 77.47 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -33429,7 +34519,7 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Phoenix MKDS 1,5 screw terminal block, 5.08 mm pitch"
 			(at 72.39 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -33440,30 +34530,41 @@
 				)
 			)
 		)
-		(pin "1"
+		(property "Function" "1 RevPedalGND, 2 RevProtectorGND"
+			(at 72.39 85.598 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
 			(uuid "fcc88d41-22a9-4f9e-b35c-d5ca1b136d9e")
 		)
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
-					(reference "W22")
-					(unit 1)
+					(reference "W19")
+					(unit 2)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "DevicesTC:TestPoint_Small_TC")
+		(lib_id "DevicesTC:TerminalBlock_1x03_TC")
 		(at 133.35 31.75 180)
-		(unit 1)
+		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e4d5c301-ada6-45e7-985d-8b7602d2df02")
-		(property "Reference" "W8"
+		(property "Reference" "W20"
 			(at 131.318 30.988 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33474,7 +34575,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "3-2"
+		(property "Value" "MKDS 1,5/3-5,08"
 			(at 133.35 33.782 0)
 			(hide yes)
 			(show_name no)
@@ -33485,7 +34586,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Library:SolderWire_TC"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal"
 			(at 128.27 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -33507,7 +34608,7 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Phoenix MKDS 1,5 screw terminal block, 5.08 mm pitch"
 			(at 133.35 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -33518,14 +34619,25 @@
 				)
 			)
 		)
-		(pin "1"
+		(property "Function" "1 3-1, 2 3-2, 3 3-3"
+			(at 133.35 33.782 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
 			(uuid "20740cf3-49cd-4103-80f4-1cd4c22e1c90")
 		)
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
-					(reference "W8")
-					(unit 1)
+					(reference "W20")
+					(unit 2)
 				)
 			)
 		)
@@ -33616,17 +34728,17 @@
 		)
 	)
 	(symbol
-		(lib_id "DevicesTC:TestPoint_Small_TC")
+		(lib_id "DevicesTC:TerminalBlock_1x03_TC")
 		(at 93.98 106.68 0)
-		(unit 1)
+		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e9ba5cfc-b6c9-4c74-9497-7b20c7ef07cf")
-		(property "Reference" "W29"
+		(property "Reference" "W17"
 			(at 94.742 107.696 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33637,7 +34749,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "3-7"
+		(property "Value" "MKDS 1,5/3-5,08"
 			(at 93.98 104.648 0)
 			(hide yes)
 			(show_name no)
@@ -33648,7 +34760,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Library:SolderWire_TC"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal"
 			(at 99.06 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -33670,7 +34782,7 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Phoenix MKDS 1,5 screw terminal block, 5.08 mm pitch"
 			(at 93.98 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -33681,14 +34793,25 @@
 				)
 			)
 		)
-		(pin "1"
+		(property "Function" "1 3-8, 2 3-7, 3 3-6"
+			(at 93.98 104.648 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
 			(uuid "b89ba0e2-0e06-43d4-a896-c414cffcdcad")
 		)
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
-					(reference "W29")
-					(unit 1)
+					(reference "W17")
+					(unit 2)
 				)
 			)
 		)
@@ -33861,17 +34984,17 @@
 		)
 	)
 	(symbol
-		(lib_id "DevicesTC:TestPoint_Small_TC")
+		(lib_id "DevicesTC:TerminalBlock_1x03_TC")
 		(at 227.33 97.79 90)
-		(unit 1)
+		(unit 3)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "eb253926-934a-452f-9179-8200ad02869c")
-		(property "Reference" "W26"
+		(property "Reference" "W2"
 			(at 227.33 96.774 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33881,7 +35004,7 @@
 				)
 			)
 		)
-		(property "Value" "IntTop"
+		(property "Value" "MKDS 1,5/3-5,08"
 			(at 225.298 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -33892,7 +35015,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Library:SolderWire_TC"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal"
 			(at 227.33 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -33914,7 +35037,7 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Phoenix MKDS 1,5 screw terminal block, 5.08 mm pitch"
 			(at 227.33 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -33925,14 +35048,25 @@
 				)
 			)
 		)
-		(pin "1"
+		(property "Function" "1 IntWiper, 2 IntBot, 3 IntTop"
+			(at 225.298 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
 			(uuid "8344a2bc-6d93-4d0e-b660-e1450343f2d7")
 		)
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
-					(reference "W26")
-					(unit 1)
+					(reference "W2")
+					(unit 3)
 				)
 			)
 		)
@@ -34109,17 +35243,17 @@
 		)
 	)
 	(symbol
-		(lib_id "DevicesTC:TestPoint_Small_TC")
+		(lib_id "DevicesTC:TerminalBlock_1x03_TC")
 		(at 196.85 86.36 90)
-		(unit 1)
+		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ed5148e9-2b52-4c04-9f57-392dd6c8bcde")
-		(property "Reference" "W45"
+		(property "Reference" "W11"
 			(at 198.12 87.63 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34129,7 +35263,7 @@
 				)
 			)
 		)
-		(property "Value" "A'ToCapCanC"
+		(property "Value" "MKDS 1,5/3-5,08"
 			(at 197.358 88.392 90)
 			(hide yes)
 			(show_name no)
@@ -34141,7 +35275,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Library:SolderWire_TC"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal"
 			(at 196.85 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -34163,7 +35297,7 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Phoenix MKDS 1,5 screw terminal block, 5.08 mm pitch"
 			(at 196.85 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -34174,30 +35308,41 @@
 				)
 			)
 		)
-		(pin "1"
+		(property "Function" "1 AToCapCanA, 2 A'ToCapCanC, 3 BToCapCanB"
+			(at 197.358 88.392 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
 			(uuid "dbb6c64a-637e-44e7-9d6d-d72a5a494792")
 		)
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
-					(reference "W45")
-					(unit 1)
+					(reference "W11")
+					(unit 2)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "DevicesTC:TestPoint_Small_TC")
+		(lib_id "DevicesTC:TerminalBlock_1x02_TC")
 		(at 52.07 31.75 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ede7d9c0-d1ba-42f9-b54c-2d4cc056588f")
-		(property "Reference" "W2"
+		(property "Reference" "W23"
 			(at 52.832 30.988 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34208,7 +35353,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1-1"
+		(property "Value" "MKDS 1,5/2-5,08"
 			(at 52.07 29.718 0)
 			(hide yes)
 			(show_name no)
@@ -34219,7 +35364,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Library:SolderWire_TC"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
 			(at 57.15 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -34241,8 +35386,19 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Phoenix MKDS 1,5 screw terminal block, 5.08 mm pitch"
 			(at 52.07 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "1 1-1, 2 1-3"
+			(at 52.07 29.718 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34258,7 +35414,7 @@
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
-					(reference "W2")
+					(reference "W23")
 					(unit 1)
 				)
 			)
@@ -34352,17 +35508,17 @@
 		)
 	)
 	(symbol
-		(lib_id "DevicesTC:TestPoint_Small_TC")
+		(lib_id "DevicesTC:TerminalBlock_1x03_TC")
 		(at 87.63 144.78 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f127422b-93e9-44fb-ad86-24783911e208")
-		(property "Reference" "W41"
+		(property "Reference" "W11"
 			(at 88.9 146.05 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34372,7 +35528,7 @@
 				)
 			)
 		)
-		(property "Value" "AToCapCanA"
+		(property "Value" "MKDS 1,5/3-5,08"
 			(at 88.138 146.812 90)
 			(hide yes)
 			(show_name no)
@@ -34384,7 +35540,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Library:SolderWire_TC"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal"
 			(at 87.63 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -34406,8 +35562,19 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Phoenix MKDS 1,5 screw terminal block, 5.08 mm pitch"
 			(at 87.63 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "1 AToCapCanA, 2 A'ToCapCanC, 3 BToCapCanB"
+			(at 88.138 146.812 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34423,7 +35590,7 @@
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
-					(reference "W41")
+					(reference "W11")
 					(unit 1)
 				)
 			)
@@ -34672,17 +35839,17 @@
 		)
 	)
 	(symbol
-		(lib_id "DevicesTC:TestPoint_Small_TC")
+		(lib_id "DevicesTC:TerminalBlock_1x02_TC")
 		(at 171.45 53.34 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f89b5f6c-776c-43ca-9a8f-93c6cf8813a1")
-		(property "Reference" "W17"
+		(property "Reference" "W15"
 			(at 172.212 52.324 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34693,7 +35860,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "4-3"
+		(property "Value" "MKDS 1,5/2-5,08"
 			(at 171.45 55.372 0)
 			(hide yes)
 			(show_name no)
@@ -34704,7 +35871,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Library:SolderWire_TC"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
 			(at 166.37 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -34726,8 +35893,19 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Phoenix MKDS 1,5 screw terminal block, 5.08 mm pitch"
 			(at 171.45 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "1 4-3, 2 4-1"
+			(at 171.45 55.372 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34743,7 +35921,7 @@
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
-					(reference "W17")
+					(reference "W15")
 					(unit 1)
 				)
 			)
@@ -35153,17 +36331,17 @@
 		)
 	)
 	(symbol
-		(lib_id "DevicesTC:TestPoint_Small_TC")
+		(lib_id "DevicesTC:TerminalBlock_1x03_TC")
 		(at 232.41 92.71 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ff4ea63f-8cf9-4ef8-bb2a-21b3ff09382c")
-		(property "Reference" "W23"
+		(property "Reference" "W2"
 			(at 233.934 92.71 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35173,7 +36351,7 @@
 				)
 			)
 		)
-		(property "Value" "IntWiper"
+		(property "Value" "MKDS 1,5/3-5,08"
 			(at 230.378 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -35184,7 +36362,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Library:SolderWire_TC"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal"
 			(at 232.41 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -35206,8 +36384,19 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Phoenix MKDS 1,5 screw terminal block, 5.08 mm pitch"
 			(at 232.41 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "1 IntWiper, 2 IntBot, 3 IntTop"
+			(at 230.378 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35223,7 +36412,7 @@
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
-					(reference "W23")
+					(reference "W2")
 					(unit 1)
 				)
 			)

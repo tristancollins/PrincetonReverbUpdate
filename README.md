@@ -17,6 +17,8 @@ Things I've done:
 - a single earth <-> signal ground connection near the input
 - tried to make the off-board connections short
 - it's all on one board! No need for a bias board.
+- off-board wires land on Phoenix MKDS 1,5 screw terminals (5.08 mm pitch), grouped as before, W1–W23. The board grew 3.25 mm on each long edge to make room
+- optional dwell control: fit R6 for stock, or omit R6, leave W5B (2-2) unwired and wire a 1M log pot top to W4A (DwellTop), bottom to W4B (DwellGND) and wiper to V2 pin 2
 
 ## Things that could do with improving
 
