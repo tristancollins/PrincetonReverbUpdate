@@ -9,6 +9,11 @@ on:
       - fab_updates
       - updates
   pull_request:
+# A PR from a listed branch triggers both a push run and a PR run on the
+# same commit; let only the newest one commit outputs.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.head_ref || github.ref_name }}
+  cancel-in-progress: true
 jobs:
   generate-schematic-pdf:
     runs-on: ubuntu-latest
@@ -17,7 +22,11 @@ jobs:
       contents: write
     steps:
       - name: Checkout repo
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
+        with:
+          # On a PR, check out the PR branch itself (not GitHub's temporary
+          # merge ref) so the outputs can be committed back to it.
+          ref: ${{ github.head_ref || github.ref_name }}
       - name: Run KiCad actions (KiCad 10)
         uses: actions-for-kicad/kicad-actions@v2.0-k10.0
         with:
@@ -38,6 +47,8 @@ jobs:
           mv PrincetonReverbUpdate.pdf schematic/PrincetonReverbUpdate.pdf
           mv PrincetonReverbUpdate-render.png pcb/PrincetonReverbUpdate-render.png
       - name: Commit and push outputs
+        # GITHUB_TOKEN can't push to a fork's branch
+        if: github.event_name == 'push' || github.event.pull_request.head.repo.full_name == github.repository
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
@@ -49,4 +60,4 @@ jobs:
             exit 0
           fi
           git commit -m "Update schematic PDF and PCB render [skip ci]"
-          git push origin HEAD:${{ github.ref_name }}
+          git push origin HEAD:refs/heads/${{ github.head_ref || github.ref_name }}
