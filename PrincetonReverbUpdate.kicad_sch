@@ -3589,6 +3589,149 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "DevicesTC:TerminalBlock_1x02_NC_TC"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "W"
+				(at 0 1.016 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 0.508 0.508)
+					)
+				)
+			)
+			(property "Value" "MKDS 1,5/2-5,08"
+				(at 0 2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.phoenixcontact.com/en-gb/products/pcb-terminal-block-mkds-15-2-508-"
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Phoenix MKDS 1,5 screw terminal block, 2 positions, 5.08 mm pitch, position 2 not connected"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "screw terminal block phoenix mkds off-board wire"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TerminalBlock*Phoenix*MKDS*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TerminalBlock_1x02_NC_TC_0_1"
+				(circle
+					(center 0 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TerminalBlock_1x02_NC_TC_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 0)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 0.127 0.127 90)
+					(length 0)
+					(hide yes)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "DevicesTC:TerminalBlock_1x02_TC"
 			(pin_numbers
 				(hide yes)
@@ -3679,57 +3822,57 @@
 				)
 			)
 			(symbol "TerminalBlock_1x02_TC_0_1"
-					(circle
-						(center 0 0)
-						(radius 0.508)
-						(stroke
-							(width 0)
-							(type default)
-						)
-						(fill
-							(type none)
-						)
+				(circle
+					(center 0 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
 					)
+					(fill
+						(type none)
+					)
+				)
 			)
 			(symbol "TerminalBlock_1x02_TC_1_1"
-					(pin passive line
-						(at 0 0 90)
-						(length 0)
-						(name "1"
-							(effects
-								(font
-									(size 1.27 1.27)
-								)
-							)
-						)
-						(number "1"
-							(effects
-								(font
-									(size 1.27 1.27)
-								)
+				(pin passive line
+					(at 0 0 90)
+					(length 0)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
 							)
 						)
 					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
 			)
 			(symbol "TerminalBlock_1x02_TC_2_1"
-					(pin passive line
-						(at 0 0 90)
-						(length 0)
-						(name "2"
-							(effects
-								(font
-									(size 1.27 1.27)
-								)
-							)
-						)
-						(number "2"
-							(effects
-								(font
-									(size 1.27 1.27)
-								)
+				(pin passive line
+					(at 0 0 90)
+					(length 0)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
 							)
 						)
 					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
 			)
 			(embedded_fonts no)
 		)
@@ -3823,220 +3966,77 @@
 				)
 			)
 			(symbol "TerminalBlock_1x03_TC_0_1"
-					(circle
-						(center 0 0)
-						(radius 0.508)
-						(stroke
-							(width 0)
-							(type default)
-						)
-						(fill
-							(type none)
-						)
+				(circle
+					(center 0 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
 					)
+					(fill
+						(type none)
+					)
+				)
 			)
 			(symbol "TerminalBlock_1x03_TC_1_1"
-					(pin passive line
-						(at 0 0 90)
-						(length 0)
-						(name "1"
-							(effects
-								(font
-									(size 1.27 1.27)
-								)
-							)
-						)
-						(number "1"
-							(effects
-								(font
-									(size 1.27 1.27)
-								)
+				(pin passive line
+					(at 0 0 90)
+					(length 0)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
 							)
 						)
 					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
 			)
 			(symbol "TerminalBlock_1x03_TC_2_1"
-					(pin passive line
-						(at 0 0 90)
-						(length 0)
-						(name "2"
-							(effects
-								(font
-									(size 1.27 1.27)
-								)
-							)
-						)
-						(number "2"
-							(effects
-								(font
-									(size 1.27 1.27)
-								)
+				(pin passive line
+					(at 0 0 90)
+					(length 0)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
 							)
 						)
 					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
 			)
 			(symbol "TerminalBlock_1x03_TC_3_1"
-					(pin passive line
-						(at 0 0 90)
-						(length 0)
-						(name "3"
-							(effects
-								(font
-									(size 1.27 1.27)
-								)
-							)
-						)
-						(number "3"
-							(effects
-								(font
-									(size 1.27 1.27)
-								)
+				(pin passive line
+					(at 0 0 90)
+					(length 0)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
 							)
 						)
 					)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "DevicesTC:TerminalBlock_1x02_NC_TC"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.762)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "W"
-				(at 0 1.016 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 0.508 0.508)
-					)
-				)
-			)
-			(property "Value" "MKDS 1,5/2-5,08"
-				(at 0 2.032 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.phoenixcontact.com/en-gb/products/pcb-terminal-block-mkds-15-2-508-"
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Phoenix MKDS 1,5 screw terminal block, 2 positions, 5.08 mm pitch, position 2 not connected"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "screw terminal block phoenix mkds off-board wire"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "TerminalBlock*Phoenix*MKDS*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "TerminalBlock_1x02_NC_TC_0_1"
-					(circle
-						(center 0 0)
-						(radius 0.508)
-						(stroke
-							(width 0)
-							(type default)
-						)
-						(fill
-							(type none)
-						)
-					)
-			)
-			(symbol "TerminalBlock_1x02_NC_TC_1_1"
-					(pin passive line
-						(at 0 0 90)
-						(length 0)
-						(name "1"
-							(effects
-								(font
-									(size 1.27 1.27)
-								)
-							)
-						)
-						(number "1"
-							(effects
-								(font
-									(size 1.27 1.27)
-								)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
 							)
 						)
 					)
-					(pin no_connect line
-						(at 0.127 0.127 90)
-						(length 0)
-						(hide yes)
-						(name "2"
-							(effects
-								(font
-									(size 1.27 1.27)
-								)
-							)
-						)
-						(number "2"
-							(effects
-								(font
-									(size 1.27 1.27)
-								)
-							)
-						)
-					)
+				)
 			)
 			(embedded_fonts no)
 		)
@@ -13140,6 +13140,18 @@
 		)
 		(uuid "1953b3a5-8705-4a07-976c-ececc7ba7822")
 	)
+	(text "Dwell option:\nomit R6 and leave\nW5B (2-2) unwired.\n1M log pot:\ntop to W4A DwellTop,\nbottom to W4B DwellGND,\nwiper to V2 pin 2\n(via R47)."
+		(exclude_from_sim no)
+		(at 13.208 117.094 0)
+		(effects
+			(font
+				(size 0.762 0.762)
+				(italic yes)
+			)
+			(justify left)
+		)
+		(uuid "1a7c0b9c-e8fc-4823-ba74-d65b739fd82b")
+	)
 	(text "In reality the mains is hard-wired.\n• Strain relief on chassis\n• L: Brown, N: Blue, PE: Green/Yellow (per IEC)\n• Ensure PE wire is longer than L and N"
 		(exclude_from_sim no)
 		(at 185.42 160.528 0)
@@ -13817,6 +13829,12 @@
 		(uuid "fbf03792-d0aa-42a8-8d8c-80215d1cc11a")
 	)
 	(junction
+		(at 30.48 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0093cbd7-a25c-4df8-8f64-a05758a8e4c6")
+	)
+	(junction
 		(at 96.52 53.34)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -14195,6 +14213,12 @@
 		(uuid "9752791f-e3fa-44a6-b47e-589040b5d765")
 	)
 	(junction
+		(at 30.48 107.95)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "98257a80-a225-4936-abc4-0e98ec9bcb39")
+	)
+	(junction
 		(at 52.07 31.75)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -14523,228 +14547,6 @@
 	(no_connect
 		(at 27.94 64.77)
 		(uuid "bfa1321b-953a-416f-b095-a3d76e8601d1")
-	)
-	(wire
-		(pts
-			(xy 30.48 107.95) (xy 35.56 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2a32f213-24a4-40b2-8a38-4f962e0ea0d6")
-	)
-	(junction
-		(at 30.48 107.95)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "98257a80-a225-4936-abc4-0e98ec9bcb39")
-	)
-	(wire
-		(pts
-			(xy 25.4 127) (xy 30.48 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "472f2e6e-edb9-4050-b28d-226e24ab55c2")
-	)
-	(junction
-		(at 30.48 127)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0093cbd7-a25c-4df8-8f64-a05758a8e4c6")
-	)
-	(symbol
-		(lib_id "DevicesTC:TerminalBlock_1x02_TC")
-		(at 35.56 107.95 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "87f8ffbd-42ae-4c5b-b185-bf55635a7cf8")
-		(property "Reference" "W4"
-			(at 36.322 109.22 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.508 0.508)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "MKDS 1,5/2-5,08"
-			(at 35.56 105.918 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
-			(at 40.64 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 40.64 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Phoenix MKDS 1,5 screw terminal block, 5.08 mm pitch"
-			(at 35.56 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Function" "1 DwellTop, 2 DwellGND"
-			(at 35.56 105.918 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9ebc75e5-3a3a-4344-8a0f-4d2dcac8f515")
-		)
-		(instances
-			(project "PrincetonReverbUpdate"
-				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
-					(reference "W4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "DevicesTC:TerminalBlock_1x02_TC")
-		(at 25.4 127 0)
-		(unit 2)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1fda6f12-0172-44bd-b910-0fdc4cce24dc")
-		(property "Reference" "W4"
-			(at 23.368 128.27 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.508 0.508)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "MKDS 1,5/2-5,08"
-			(at 25.4 124.968 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
-			(at 30.479999999999997 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 30.479999999999997 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Phoenix MKDS 1,5 screw terminal block, 5.08 mm pitch"
-			(at 25.4 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Function" "1 DwellTop, 2 DwellGND"
-			(at 25.4 124.968 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "8d9839bd-110d-4226-82c9-803210fbbe74")
-		)
-		(instances
-			(project "PrincetonReverbUpdate"
-				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
-					(reference "W4")
-					(unit 2)
-				)
-			)
-		)
-	)
-	(text "Dwell option:\nomit R6 and leave\nW5B (2-2) unwired.\n1M log pot:\ntop to W4A DwellTop,\nbottom to W4B DwellGND,\nwiper to V2 pin 2\n(via R47)."
-		(exclude_from_sim no)
-		(at 3.81 116.205 0)
-		(effects
-			(font
-				(size 1.016 1.016)
-				(italic yes)
-			)
-			(justify left)
-		)
-		(uuid "1a7c0b9c-e8fc-4823-ba74-d65b739fd82b")
 	)
 	(wire
 		(pts
@@ -15338,6 +15140,16 @@
 	)
 	(wire
 		(pts
+			(xy 30.48 107.95) (xy 35.56 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a32f213-24a4-40b2-8a38-4f962e0ea0d6")
+	)
+	(wire
+		(pts
 			(xy 232.41 92.71) (xy 232.41 93.98)
 		)
 		(stroke
@@ -15735,6 +15547,16 @@
 			(type default)
 		)
 		(uuid "46dc6923-d53a-4f27-b3f6-e54c48202eb7")
+	)
+	(wire
+		(pts
+			(xy 25.4 127) (xy 30.48 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "472f2e6e-edb9-4050-b28d-226e24ab55c2")
 	)
 	(wire
 		(pts
@@ -16958,6 +16780,16 @@
 	)
 	(wire
 		(pts
+			(xy 30.48 104.14) (xy 30.48 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae22e60c-36d7-4b44-b67c-f6a43c67f618")
+	)
+	(wire
+		(pts
 			(xy 50.8 88.9) (xy 55.88 88.9)
 		)
 		(stroke
@@ -17518,26 +17350,6 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 104.14) (xy 30.48 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ae22e60c-36d7-4b44-b67c-f6a43c67f618")
-	)
-	(wire
-		(pts
-			(xy 30.48 107.95) (xy 30.48 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d98a4f7a-7945-4410-acee-5ef82569c72e")
-	)
-	(wire
-		(pts
 			(xy 158.75 41.91) (xy 158.75 46.355)
 		)
 		(stroke
@@ -17615,6 +17427,16 @@
 			(type default)
 		)
 		(uuid "d90742ba-5e3a-4dfc-8dd5-f5befc8276db")
+	)
+	(wire
+		(pts
+			(xy 30.48 107.95) (xy 30.48 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d98a4f7a-7945-4410-acee-5ef82569c72e")
 	)
 	(wire
 		(pts
@@ -20586,10 +20408,105 @@
 		(pin "2"
 			(uuid "885ca86c-b1ce-4417-94ed-1dd37436f852")
 		)
+		(pin "1"
+			(uuid "1205ea06-d18f-4448-86c9-2745e96dd908")
+		)
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
 					(reference "W13")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DevicesTC:TerminalBlock_1x02_TC")
+		(at 25.4 127 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1fda6f12-0172-44bd-b910-0fdc4cce24dc")
+		(property "Reference" "W4"
+			(at 23.368 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.508 0.508)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MKDS 1,5/2-5,08"
+			(at 25.4 124.968 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
+			(at 30.48 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 30.48 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Phoenix MKDS 1,5 screw terminal block, 5.08 mm pitch"
+			(at 25.4 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "1 DwellTop, 2 DwellGND"
+			(at 25.4 124.968 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "8d9839bd-110d-4226-82c9-803210fbbe74")
+		)
+		(pin "1"
+			(uuid "0255e335-44bb-45c6-b404-3a235ee1acdd")
+		)
+		(instances
+			(project "PrincetonReverbUpdate"
+				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
+					(reference "W4")
 					(unit 2)
 				)
 			)
@@ -21107,6 +21024,9 @@
 		(pin "2"
 			(uuid "86bb2606-7281-4fb0-a5e3-86b6b340d0d0")
 		)
+		(pin "1"
+			(uuid "182c074a-6e13-4aa1-a6cc-dc9f253c0844")
+		)
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
@@ -21392,7 +21312,6 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(face "STIX Two Math")
 					(size 1.016 1.016)
 					(thickness 0.2032)
 					(bold yes)
@@ -22056,6 +21975,12 @@
 		(pin "3"
 			(uuid "1e379459-39d8-4d7f-b044-67268c012e31")
 		)
+		(pin "1"
+			(uuid "acc28727-a937-46ca-a8ca-f0350913dd21")
+		)
+		(pin "2"
+			(uuid "b1f76ca7-804b-4f1c-a39d-ac922cba748a")
+		)
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
@@ -22329,6 +22254,9 @@
 		(pin "2"
 			(uuid "70df7525-9af5-4390-85ca-7faadaf36e98")
 		)
+		(pin "1"
+			(uuid "6ed4875c-5028-4539-98d1-bc985b8245f0")
+		)
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
@@ -22577,6 +22505,9 @@
 		)
 		(pin "2"
 			(uuid "a7f46d1f-b1db-4c9a-b657-98fcaf2f80a3")
+		)
+		(pin "1"
+			(uuid "f6600b72-b7d2-4377-b695-b82528559522")
 		)
 		(instances
 			(project "PrincetonReverbUpdate"
@@ -23313,6 +23244,9 @@
 		(pin "1"
 			(uuid "5d5a2a47-6940-4469-a933-f0d00ca99a94")
 		)
+		(pin "2"
+			(uuid "a5f9f564-0311-4752-9d34-8d500e6d43cd")
+		)
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
@@ -23561,6 +23495,9 @@
 		)
 		(pin "1"
 			(uuid "349e9d94-d85f-440f-b9af-f3c9dd32e0a9")
+		)
+		(pin "2"
+			(uuid "542f4680-1157-457e-bba4-cb2f162390b5")
 		)
 		(instances
 			(project "PrincetonReverbUpdate"
@@ -23889,6 +23826,12 @@
 		(pin "1"
 			(uuid "de883692-98c1-43af-bd6f-b81992abcfd2")
 		)
+		(pin "2"
+			(uuid "64ad2cf0-6b97-45ab-8a33-3f60f4f4d218")
+		)
+		(pin "3"
+			(uuid "ff4fc90d-1e4e-4f00-a8e0-4c2f3eec0b2e")
+		)
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
@@ -23978,6 +23921,12 @@
 		)
 		(pin "3"
 			(uuid "292175aa-bcd0-4965-9ae1-93cc19fc8051")
+		)
+		(pin "1"
+			(uuid "de4ddc57-ac1f-4a16-b7fc-f770f9795583")
+		)
+		(pin "2"
+			(uuid "daaede31-cb1f-4dbd-ad9b-a07a3915c9dd")
 		)
 		(instances
 			(project "PrincetonReverbUpdate"
@@ -24254,6 +24203,9 @@
 		)
 		(pin "1"
 			(uuid "185f95ce-c154-4d8b-a784-5988b195fb61")
+		)
+		(pin "2"
+			(uuid "b78be480-e5d1-4336-b1b6-6fab424f4f08")
 		)
 		(instances
 			(project "PrincetonReverbUpdate"
@@ -24750,6 +24702,12 @@
 		(pin "1"
 			(uuid "652410b1-b1f5-48bf-b890-ab25ad107dd6")
 		)
+		(pin "2"
+			(uuid "e497b7cc-0a2d-45cc-9b8b-153360eede5a")
+		)
+		(pin "3"
+			(uuid "e3c9e55f-5afc-4d3e-9ff6-61b739882c1a")
+		)
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
@@ -24916,6 +24874,12 @@
 		)
 		(pin "1"
 			(uuid "2cc3d8b7-5295-4b81-b76b-b4492fc822cc")
+		)
+		(pin "2"
+			(uuid "0d91d65b-dfec-4101-8b4d-9c2a875a7386")
+		)
+		(pin "3"
+			(uuid "7f4b517d-3ef5-4568-b069-7ad3a89c983f")
 		)
 		(instances
 			(project "PrincetonReverbUpdate"
@@ -25087,6 +25051,12 @@
 		)
 		(pin "3"
 			(uuid "0afe8f64-ba54-4859-92af-f9952a238023")
+		)
+		(pin "1"
+			(uuid "8de4f63b-7749-4507-9b48-751945dc2574")
+		)
+		(pin "2"
+			(uuid "261dcb84-f0c0-4907-a3fd-e51dec2082c1")
 		)
 		(instances
 			(project "PrincetonReverbUpdate"
@@ -25436,6 +25406,9 @@
 		(pin "2"
 			(uuid "16327100-9e25-4bb6-a1ac-8c4b67ac1740")
 		)
+		(pin "1"
+			(uuid "7b1207c8-38c4-4d66-aaf9-af0baa533343")
+		)
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
@@ -25769,6 +25742,9 @@
 		)
 		(pin "1"
 			(uuid "f60627fe-7c84-4e39-8498-4f48653bb45b")
+		)
+		(pin "2"
+			(uuid "50062795-9706-430b-b79f-37829e459e66")
 		)
 		(instances
 			(project "PrincetonReverbUpdate"
@@ -26206,6 +26182,12 @@
 		)
 		(pin "1"
 			(uuid "f63241dc-a5ed-4277-9fa3-bd9b642335a4")
+		)
+		(pin "2"
+			(uuid "2cf1ecb5-9c2f-45bb-ae32-130dfe8f4563")
+		)
+		(pin "3"
+			(uuid "dbc388a5-40df-4fa9-bf01-26a34ddad9fa")
 		)
 		(instances
 			(project "PrincetonReverbUpdate"
@@ -27359,6 +27341,9 @@
 		(pin "1"
 			(uuid "dae1a48c-4b36-433f-b156-9e9c551a22a9")
 		)
+		(pin "2"
+			(uuid "d545e01a-a5b6-499f-8e05-3b56f20b25cf")
+		)
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
@@ -27447,6 +27432,12 @@
 		)
 		(pin "3"
 			(uuid "69969638-a824-434c-9091-85ae6d4749e7")
+		)
+		(pin "1"
+			(uuid "65b318c4-fd2c-46e9-8923-cdabaf2a0328")
+		)
+		(pin "2"
+			(uuid "3aa61c8d-60de-44d5-ab6d-ab0012c5f6bf")
 		)
 		(instances
 			(project "PrincetonReverbUpdate"
@@ -27725,6 +27716,98 @@
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
 					(reference "U3")
 					(unit 3)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DevicesTC:TerminalBlock_1x02_TC")
+		(at 35.56 107.95 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "87f8ffbd-42ae-4c5b-b185-bf55635a7cf8")
+		(property "Reference" "W4"
+			(at 36.322 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.508 0.508)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MKDS 1,5/2-5,08"
+			(at 35.56 105.918 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
+			(at 40.64 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 40.64 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Phoenix MKDS 1,5 screw terminal block, 5.08 mm pitch"
+			(at 35.56 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "1 DwellTop, 2 DwellGND"
+			(at 35.56 105.918 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9ebc75e5-3a3a-4344-8a0f-4d2dcac8f515")
+		)
+		(pin "2"
+			(uuid "38386646-6ed9-440e-9bfc-e8f7a077f5ff")
+		)
+		(instances
+			(project "PrincetonReverbUpdate"
+				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
+					(reference "W4")
+					(unit 1)
 				)
 			)
 		)
@@ -28146,6 +28229,9 @@
 		)
 		(pin "1"
 			(uuid "5455c222-6206-4840-a9a0-d8c04b43d7c0")
+		)
+		(pin "2"
+			(uuid "c7cdaa8e-4060-4900-8021-b0d1cb54f208")
 		)
 		(instances
 			(project "PrincetonReverbUpdate"
@@ -28597,6 +28683,12 @@
 		(pin "3"
 			(uuid "d3f9ee32-d1e7-40aa-9ac1-2f34679ec98d")
 		)
+		(pin "1"
+			(uuid "6342890b-af35-4ea3-90ac-90d3b34d966d")
+		)
+		(pin "2"
+			(uuid "fbd7f469-f4cc-477e-b3a5-1de53ac88522")
+		)
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
@@ -28771,6 +28863,9 @@
 		)
 		(pin "1"
 			(uuid "3ffeef2e-dcd7-4bd5-90ef-7a58fb9a4219")
+		)
+		(pin "2"
+			(uuid "a6877b0f-45ae-4cbb-ab0a-618833dffe8a")
 		)
 		(instances
 			(project "PrincetonReverbUpdate"
@@ -28948,6 +29043,9 @@
 		(pin "1"
 			(uuid "ddd3b82a-9388-4fac-ba3a-205898bba92f")
 		)
+		(pin "2"
+			(uuid "a252379e-20ea-482e-9cdb-27ed47f119dc")
+		)
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
@@ -29036,6 +29134,12 @@
 		)
 		(pin "1"
 			(uuid "29f3d021-f790-4265-82d6-96f00a495099")
+		)
+		(pin "2"
+			(uuid "0cf16ddc-5357-4b9e-ad35-d9b66c5cea46")
+		)
+		(pin "3"
+			(uuid "749f6dec-f406-419d-bd49-aa9166409dce")
 		)
 		(instances
 			(project "PrincetonReverbUpdate"
@@ -29210,6 +29314,9 @@
 		)
 		(pin "1"
 			(uuid "d50813a6-4126-4784-b7b4-13f453662ae8")
+		)
+		(pin "2"
+			(uuid "64ea74d2-9618-4c61-ae27-09b083a9748d")
 		)
 		(instances
 			(project "PrincetonReverbUpdate"
@@ -29908,6 +30015,9 @@
 		(pin "2"
 			(uuid "e4588627-c10e-42dd-acc4-3441b2a1814b")
 		)
+		(pin "1"
+			(uuid "8310dd4d-f086-40a4-8562-53fe6fd35ae5")
+		)
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
@@ -30406,6 +30516,9 @@
 		(pin "1"
 			(uuid "2afe3bcf-49f8-4509-8879-19045564ce97")
 		)
+		(pin "2"
+			(uuid "4af591eb-7e44-4cc2-9278-2264aa5e5d63")
+		)
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
@@ -30651,6 +30764,12 @@
 		(pin "2"
 			(uuid "eec034c3-41fc-4a16-a86e-fb6eba2d3571")
 		)
+		(pin "1"
+			(uuid "324ca593-7c28-43a3-a1c7-38d275ef4c03")
+		)
+		(pin "3"
+			(uuid "8106101b-c100-4ffe-bf55-28d42bbe8935")
+		)
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
@@ -30817,6 +30936,9 @@
 		)
 		(pin "1"
 			(uuid "ad7ebed8-bf85-4df6-8be5-631c856be721")
+		)
+		(pin "2"
+			(uuid "baa374e4-c5fa-4906-b4f7-bd90f2597a6d")
 		)
 		(instances
 			(project "PrincetonReverbUpdate"
@@ -30987,6 +31109,12 @@
 		)
 		(pin "2"
 			(uuid "8f029642-02f1-4fc0-b5be-283548518c53")
+		)
+		(pin "1"
+			(uuid "1a85418b-3307-4017-b564-59230a88ece3")
+		)
+		(pin "3"
+			(uuid "2172745e-8acf-449f-b377-754f4b13b852")
 		)
 		(instances
 			(project "PrincetonReverbUpdate"
@@ -31488,6 +31616,12 @@
 		(pin "2"
 			(uuid "7006368a-aac6-4c9b-ab85-e67a40102567")
 		)
+		(pin "1"
+			(uuid "889a94d8-cb32-4800-b38b-2bb3899a1542")
+		)
+		(pin "3"
+			(uuid "02b0abad-f6aa-4bd9-b888-ea89b7695d92")
+		)
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
@@ -31827,6 +31961,9 @@
 		(pin "1"
 			(uuid "c666b713-571d-4f49-9674-10ecda9e784b")
 		)
+		(pin "2"
+			(uuid "96803eb4-b46b-4b97-94c2-915db16f0515")
+		)
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
@@ -31916,6 +32053,12 @@
 		)
 		(pin "2"
 			(uuid "d13b4e1c-36b2-4161-bd3b-e2729e54ae13")
+		)
+		(pin "1"
+			(uuid "5d11c2ca-46e6-483d-b528-0defaf490dca")
+		)
+		(pin "3"
+			(uuid "bcad980b-a7a1-43f7-a3be-aea799e8f8d7")
 		)
 		(instances
 			(project "PrincetonReverbUpdate"
@@ -32189,6 +32332,9 @@
 		)
 		(pin "2"
 			(uuid "5abc2504-b937-4455-94b2-1aa6a6d510a6")
+		)
+		(pin "1"
+			(uuid "789d6572-4931-4dc3-b930-5ef8e057c7c6")
 		)
 		(instances
 			(project "PrincetonReverbUpdate"
@@ -33274,6 +33420,12 @@
 		(pin "3"
 			(uuid "ffded895-ff43-4bbf-aee3-f578f83392ae")
 		)
+		(pin "1"
+			(uuid "bb5e198a-abaa-4d4b-ae00-96bf5c639a95")
+		)
+		(pin "2"
+			(uuid "b2466410-9d04-4d71-8bb6-73c15f7db2f8")
+		)
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
@@ -33444,6 +33596,9 @@
 		)
 		(pin "2"
 			(uuid "57fbb637-a5d8-480a-b858-05b08fb401d0")
+		)
+		(pin "1"
+			(uuid "c3a8b714-4064-4c7c-9b72-843b68eb79c3")
 		)
 		(instances
 			(project "PrincetonReverbUpdate"
@@ -34196,6 +34351,9 @@
 		(pin "2"
 			(uuid "ecd6f084-8e58-47b9-aacb-0c5acb08dcd7")
 		)
+		(pin "1"
+			(uuid "60e746a7-cf9a-44dc-b25b-f30454cc9d03")
+		)
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
@@ -34285,6 +34443,9 @@
 		)
 		(pin "1"
 			(uuid "8354ed4d-c079-4647-8fe4-9ab6c21d4f79")
+		)
+		(pin "2"
+			(uuid "4f31c3c3-9415-41fe-810c-254f78c73417")
 		)
 		(instances
 			(project "PrincetonReverbUpdate"
@@ -34544,6 +34705,9 @@
 		(pin "2"
 			(uuid "fcc88d41-22a9-4f9e-b35c-d5ca1b136d9e")
 		)
+		(pin "1"
+			(uuid "7d3edecd-b246-46ae-b323-156458a82579")
+		)
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
@@ -34632,6 +34796,12 @@
 		)
 		(pin "2"
 			(uuid "20740cf3-49cd-4103-80f4-1cd4c22e1c90")
+		)
+		(pin "1"
+			(uuid "6319ff82-364a-4f79-b9ee-2f1a5d05137d")
+		)
+		(pin "3"
+			(uuid "77480225-7f69-412f-8b51-7316317f731e")
 		)
 		(instances
 			(project "PrincetonReverbUpdate"
@@ -34806,6 +34976,12 @@
 		)
 		(pin "2"
 			(uuid "b89ba0e2-0e06-43d4-a896-c414cffcdcad")
+		)
+		(pin "1"
+			(uuid "5502b1f5-02e3-42a1-9f67-ed5f098e22c8")
+		)
+		(pin "3"
+			(uuid "4c24e508-fa6b-43f8-a2e2-574285a3e0d3")
 		)
 		(instances
 			(project "PrincetonReverbUpdate"
@@ -35061,6 +35237,12 @@
 		)
 		(pin "3"
 			(uuid "8344a2bc-6d93-4d0e-b660-e1450343f2d7")
+		)
+		(pin "1"
+			(uuid "57749b91-a27a-4fad-9b3c-7912ecc52d31")
+		)
+		(pin "2"
+			(uuid "a5e5e3b5-d2c5-419a-b428-819b9c028def")
 		)
 		(instances
 			(project "PrincetonReverbUpdate"
@@ -35322,6 +35504,12 @@
 		(pin "2"
 			(uuid "dbb6c64a-637e-44e7-9d6d-d72a5a494792")
 		)
+		(pin "1"
+			(uuid "1ee7c9f8-370f-49be-99ba-e2c56322f09d")
+		)
+		(pin "3"
+			(uuid "79efaa77-59a1-4ee3-afab-ab630a5bf2ba")
+		)
 		(instances
 			(project "PrincetonReverbUpdate"
 				(path "/c97fe961-eaac-4315-a6d8-42e040059404"
@@ -35410,6 +35598,9 @@
 		)
 		(pin "1"
 			(uuid "202f2ac1-4891-41eb-8cb9-f96a37f7b4ed")
+		)
+		(pin "2"
+			(uuid "520c2458-d33a-4f70-ad7d-dfe50188e7e9")
 		)
 		(instances
 			(project "PrincetonReverbUpdate"
@@ -35586,6 +35777,12 @@
 		)
 		(pin "1"
 			(uuid "f63de7fe-1d96-4821-9a34-7c4dbeb8a55a")
+		)
+		(pin "2"
+			(uuid "fb86c546-c73c-475d-a338-143ff3933c7a")
+		)
+		(pin "3"
+			(uuid "9cd1e7b8-b5b6-4672-9135-03e36bb900b6")
 		)
 		(instances
 			(project "PrincetonReverbUpdate"
@@ -35917,6 +36114,9 @@
 		)
 		(pin "1"
 			(uuid "d57da318-b674-46e1-bf70-323c96bbe1ef")
+		)
+		(pin "2"
+			(uuid "8e055c33-3e2d-4cf1-8fb5-7281c2084c49")
 		)
 		(instances
 			(project "PrincetonReverbUpdate"
@@ -36408,6 +36608,12 @@
 		)
 		(pin "1"
 			(uuid "5e676911-8e4c-47eb-a8c1-b21d2ac60abf")
+		)
+		(pin "2"
+			(uuid "f8e6c45e-e9be-4c0c-ae59-20252b648107")
+		)
+		(pin "3"
+			(uuid "f28483f9-d79a-4fcf-81c2-8e8fcb6ac164")
 		)
 		(instances
 			(project "PrincetonReverbUpdate"
