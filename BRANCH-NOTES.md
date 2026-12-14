@@ -10,7 +10,7 @@ Started 2026-12-14 on the NUC with Claude. Branched from `main` at `1777277`.
 
 Decisions made along the way:
 - Grow the board 3.25 mm on each long edge to make room, rather than moving parts.
-- Single wires get a 2-way block with pin 2 left unconnected.
+- Single wires get a 2-way block. Pin 2 was first left unconnected. Later W1, W9 and W18 got a ground there (see below).
 - Dwell: terminals only for the pot top (DwellTop) and bottom (GNDC). The wiper goes straight to the grid off-board. No jumper.
 
 ## What was done (commit fe1c453)
@@ -24,6 +24,20 @@ Decisions made along the way:
   - Stock: fit R6 and wire 2-2 as before.
   - Dwell: omit R6, leave 2-2 unwired, and wire a 1M log pot: top to DwellTop, bottom to DwellGND, wiper to V2 pin 2 through R47. This is also noted on the schematic.
 - **Gerbers and drill files** were replotted. The README has two new lines describing the above.
+
+## Grounds on the spare pins (2026-12-14, later)
+
+Three of the five single-wire blocks now have a ground on pin 2. They changed from `TerminalBlock_1x02_NC_TC` (pin 2 hidden as a no-connect) to `TerminalBlock_1x02_TC`, with unit B placed next to unit A and tied to a ground symbol:
+
+| Block | Pin 1 | Pin 2 |
+|---|---|---|
+| W1 | GNDToCapCan (GNDA) | GNDA |
+| W9 | GNDFromInputJack (Chassis) | Chassis |
+| W18 | 4-2stop | GNDD |
+
+W8 (FETB+) and W16 (ToRevTX, about 350 V DC) keep pin 2 as NC. A ground screw 5.08 mm from a high-voltage pin was judged not worth it. Each pad 2 sits in a pour of its own net, so the zones connect them and there are no new tracks. The silk "NC" labels now give the ground name, and the Function fields match.
+
+Checks after this change: DRC is the same as before (18 hole_clearance, 1 H1 keepout, 0 unconnected, 0 parity). ERC has no new error types. Gerbers and drill files were replotted.
 
 ## Departures from "minimal changes"
 
