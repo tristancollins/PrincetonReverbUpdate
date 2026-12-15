@@ -14,12 +14,9 @@ Branch `layout-review-noise`, 2026-12-15. It starts from `offboard-terminals-dwe
 | — | **Net classes** (see below) and `PrincetonReverbUpdate.kicad_dru` | Clearances now follow the voltages |
 | R2 | **V3A row reordered** to R39, R17, R15, C10 (upright), R19, R18, R22, with C12 at about (290, 148). ToReverb reaches R15 and C10 on B.Cu, with one via at (265.5, 114.75). | The mixer grid (FromReverb) goes from 46 mm to 21 mm, all within about 11 mm of W20.2. It no longer runs under the cathode resistors or near the NFB pad. No terminal block moved. |
 | R3 | **Tone stack** (C4, C5, R10) moved next to W7, over the Chassis pour (done in KiCad) | The stack no longer sits in the reverb section or crosses the ground split |
+| R5 | **6V6 grid pair spread** (done in KiCad). The C21-side track moved 0.6 mm left, to x = 159.75; the C20 side stays at x = 163.0. | The gap between the pair goes from 1.65 to 2.25 mm (edge to edge) over about 29 mm on B.Cu. The C21 side is 2.8 mm from R41 pad 1 (C, 350 V), which needs 2.5 mm, so there's only about 0.3 mm left to go that way. |
 
-## Proposed, not done
-
-| Tag | Proposal |
-|---|---|
-| R5 | The 6V6 grid pair (C20-P1 and C21-P1) runs 34 mm side by side, 1.8 mm apart, on B.Cu. These carry the biggest AC swing on the board. Spread them if there's room. |
+Nothing from the review is left to do.
 
 ## Clearance rules
 
@@ -42,7 +39,10 @@ Based on IPC-2221B table 6-1, B2 (external, uncoated, below 3050 m): 0.6 mm for 
 
 ## Checks
 
-- **DRC with schematic parity** is the same as the baseline: 18 hole_clearance (the JP4/5/6 bridged jumpers), 1 H1 keepout, 24 lib_footprint_mismatch, 0 clearance, 0 unconnected, 0 parity.
-- **Zones were refilled.** Before this, the committed fill was stale and caused 4 false clearance errors at R39. Each pour lost 4% of its area or less, with no new islands.
-- **Gerbers were not replotted.** They still date from 14 Dec and don't include the local changes or this branch. Replot once R2, R3 and R5 are decided.
-- **The schematic is unchanged.**
+On the board as committed in 6584f88:
+
+- **DRC with schematic parity:** 0 errors, 0 unconnected, 0 parity. The 22 lib_footprint_mismatch warnings are the W blocks' custom silk labels. DRC was re-run after R5 with the same result, apart from library warnings because the container can't see the stock footprint libraries.
+- **Zones were refilled.** Before the review, the committed fill was stale and caused 4 false clearance errors at R39.
+- **Gerbers and drill files** were replotted on 2026-12-15 (6584f88). The B.Cu gerber has the R5 track positions.
+- **BOM files** were regenerated on 2026-12-15 (1567206).
+- `pre-align-backup.kicad_pcb` is the board from before the grid alignment, kept on purpose in case something turns out to be broken.

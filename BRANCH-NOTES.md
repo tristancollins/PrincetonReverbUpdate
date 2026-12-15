@@ -53,10 +53,10 @@ Checks after this change: DRC is the same as before (18 hole_clearance, 1 H1 kee
 
 ## Still to do
 
-- [ ] Check the taller board still fits the chassis. The blocks also overhang the board edge by about 1.6 mm at the bottom and 1.85 mm at the top.
-- [ ] Look at the blocks in the KiCad 3D viewer to confirm the wire entries face outwards. The container had no 3D models, so this hasn't been checked.
-- [ ] Regenerate the BOM CSV and XLSX files (they were already out of date on `main`). The DIYLC files haven't been touched either.
-- [ ] Open a PR into `main` when ready. CI then regenerates the schematic PDF and the PCB render.
+- [x] Check the taller board still fits the chassis (Tristan confirmed, 2026-12-15). The blocks also overhang the board edge by about 1.6 mm at the bottom and 1.85 mm at the top.
+- [x] Look at the blocks in the KiCad 3D viewer to confirm the wire entries face outwards (Tristan confirmed, 2026-12-15).
+- [x] Regenerate the BOM CSV and XLSX files (done on `layout-review-noise`, 1567206). The DIYLC files haven't been touched.
+- [ ] Open a PR into `main` when ready (on hold until Tristan asks). CI then regenerates the schematic PDF and the PCB render.
 
 ## Tooling used (on the NUC)
 
