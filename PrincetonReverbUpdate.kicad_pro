@@ -562,37 +562,49 @@
         "HV"
       ],
       "D": [
-        "B+300"
+        "HV"
       ],
       "E": [
-        "B+300"
+        "HV"
       ],
-      "Net-(C11-Pad1)": [
-        "B+300"
-      ],
-      "Net-(C14-Pad2)": [
-        "B+300"
-      ],
-      "Net-(C17-Pad1)": [
-        "B+300"
-      ],
-      "Net-(C19-Pad1)": [
-        "B+300"
-      ],
-      "Net-(C21-Pad2)": [
-        "B+300"
-      ],
-      "Net-(C3-Pad1)": [
-        "B+300"
-      ],
-      "Net-(C4-Pad1)": [
-        "B+300"
-      ],
-      "Net-(C8-Pad1)": [
-        "B+300"
+      "Net-(R37-Pad1)": [
+        "HV"
       ]
     },
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "B+300",
+        "pattern": "Net-(C3-Pad1)"
+      },
+      {
+        "netclass": "B+300",
+        "pattern": "Net-(C4-Pad1)"
+      },
+      {
+        "netclass": "B+300",
+        "pattern": "Net-(C8-Pad1)"
+      },
+      {
+        "netclass": "B+300",
+        "pattern": "Net-(C11-Pad1)"
+      },
+      {
+        "netclass": "B+300",
+        "pattern": "Net-(C14-Pad2)"
+      },
+      {
+        "netclass": "B+300",
+        "pattern": "Net-(C21-Pad2)"
+      },
+      {
+        "netclass": "B+300",
+        "pattern": "Net-(C17-Pad1)"
+      },
+      {
+        "netclass": "B+300",
+        "pattern": "Net-(C19-Pad1)"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {

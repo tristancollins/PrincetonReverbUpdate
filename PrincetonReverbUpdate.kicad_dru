@@ -15,3 +15,8 @@
 (rule "W16 NC pin (floating)"
   (condition "A.NetName == 'unconnected-(W16-Pad2)' || B.NetName == 'unconnected-(W16-Pad2)'")
   (constraint clearance (min 0.4mm)))
+# The schematic flags the AC bias feed (R37 / W10.1, ~70 V peak) as HV.
+# It only needs the 51-100 V spacing.
+(rule "AC bias feed"
+  (condition "A.NetName == 'Net-(R37-Pad1)' || B.NetName == 'Net-(R37-Pad1)'")
+  (constraint clearance (min 0.6mm)))

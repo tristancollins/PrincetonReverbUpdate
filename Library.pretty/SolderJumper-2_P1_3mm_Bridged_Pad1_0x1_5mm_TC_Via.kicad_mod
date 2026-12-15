@@ -3,7 +3,7 @@
 	(generator "pcbnew")
 	(generator_version "10.0")
 	(layer "F.Cu")
-	(descr "SMD Solder Jumper, 1x1.5mm Pads, 0.3mm gap, bridged with 1 copper strip, front and back, with stitching via")
+	(descr "SMD Solder Jumper, 1x1.5mm Pads, 0.3mm gap, bridged with 1 copper strip, front and back (stitching via removed: it duplicated the strips and caused hole_clearance errors)")
 	(tags "net tie solder jumper bridged via")
 	(property "Reference" "REF**"
 		(at 0 -1.8 0)
@@ -58,7 +58,7 @@
 	(attr smd exclude_from_pos_files exclude_from_bom allow_missing_courtyard
 		allow_soldermask_bridges
 	)
-	(net_tie_pad_groups "1, 2, 3")
+	(net_tie_pad_groups "1, 2")
 	(duplicate_pad_numbers_are_jumpers yes)
 	(fp_poly
 		(pts
@@ -217,16 +217,6 @@
 		(clearance 0)
 		(zone_connect 2)
 		(uuid "cfd0bb30-65ef-458f-ae39-3e73a60f5926")
-	)
-	(pad "3" thru_hole circle
-		(at 0 0)
-		(size 0.6 0.6)
-		(drill 0.3)
-		(layers "*.Cu")
-		(remove_unused_layers no)
-		(clearance 0)
-		(zone_connect 2)
-		(uuid "bb7d4b77-1532-42bd-a57f-1dd0e82fe8b2")
 	)
 	(embedded_fonts no)
 )

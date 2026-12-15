@@ -12,13 +12,13 @@ Branch `layout-review-noise`, 2026-12-15. It starts from `offboard-terminals-dwe
 | R4c | 6V6B grid track (C21-P1) moved 0.14 mm right | 2.45 → 2.59 mm from R41 pad 1 (C, 350 V) |
 | R4d | Tone-stack slope track (C4-P1) moved 0.25 mm down | 1.05 → 1.3 mm from C5 pad 2. It still clears C25 pad 2 (Chassis) by 1.27 mm. |
 | — | **Net classes** (see below) and `PrincetonReverbUpdate.kicad_dru` | Clearances now follow the voltages |
+| R2 | **V3A row reordered** to R39, R17, R15, C10 (upright), R19, R18, R22, with C12 at about (290, 148). ToReverb reaches R15 and C10 on B.Cu, with one via at (265.5, 114.75). | The mixer grid (FromReverb) goes from 46 mm to 21 mm, all within about 11 mm of W20.2. It no longer runs under the cathode resistors or near the NFB pad. No terminal block moved. |
+| R3 | **Tone stack** (C4, C5, R10) moved next to W7, over the Chassis pour (done in KiCad) | The stack no longer sits in the reverb section or crosses the ground split |
 
 ## Proposed, not done
 
 | Tag | Proposal |
 |---|---|
-| R2 | The mixer grid (FromReverb: V3A grid with 3.3M and 470k, the highest-impedance audio node) runs 46 mm from R15 to W20 pin 2. If there's room, move R15 and C10 towards W20 so the extra length is on the ToReverb side instead. Nothing aggressive is right next to it now; the nearest is the NFB pad at about 3 mm. |
-| R3 | C4 (bass, 100n, large axial) sits in the reverb (GNDD) section, so the tone-stack nodes run 65 mm and 41 mm on B.Cu and cross the GNDD/Chassis split twice. A smaller 100n/400 V box cap near W7 or C5 would keep the stack over the Chassis pour. |
 | R5 | The 6V6 grid pair (C20-P1 and C21-P1) runs 34 mm side by side, 1.8 mm apart, on B.Cu. These carry the biggest AC swing on the board. Spread them if there's room. |
 
 ## Clearance rules
@@ -32,6 +32,13 @@ Based on IPC-2221B table 6-1, B2 (external, uncoated, below 3050 m): 0.6 mm for 
 | Default | 0.4 mm (unchanged); zones are 0.5 mm | everything else |
 
 `PrincetonReverbUpdate.kicad_dru` relaxes spacing between nets that sit close in voltage: HV to HV 0.6 mm, HV to B+300 1.25 mm, B+300 to B+300 0.6 mm. Net-(R37-Pad1) (the AC bias feed, about 70 V peak) came out of HV. The empty-pattern HV netclass entry was removed.
+
+## Tidy-up (2026-12-15, later)
+
+- **Net classes that survive a schematic sync.** The schematic's net class flags (HV on A, A′, B, C, D, E and the R37 net) rebuild `netclass_assignments` and wiped the hand-added B+300 entries. The plate nets now go into B+300 through `netclass_patterns`, which KiCad doesn't rebuild. D and E stay HV through their flags; that's stricter than needed, but the board passes. A rule in the `.kicad_dru` gives the R37 AC bias feed 0.6 mm.
+- **Jumpers JP4, JP5 and JP6.** The stitching via (pad 3) is removed from the board and from `Library.pretty`. It duplicated the copper strips and caused all 18 hole_clearance errors. The net-tie group is now "1, 2".
+- **H1.** The keepout now allows pads, since the mounting hole is itself a pad. Tracks, vias and pour are still banned. Changed on the board and in `Library.pretty`.
+- **Grid.** The resistor rows are on the 0.25 mm grid at an even 5.5 mm pitch. That covers the V3A row (R39 to R22), the V1 row (R11, R13, R7, R8), R6/R4, R29/R31, and the R14 to R16 row, plus small y-snaps on the 3 W resistors, R5, R33, C23 and R40. Track ends were dragged with the pads, and every diagonal is back at 45°.
 
 ## Checks
 
