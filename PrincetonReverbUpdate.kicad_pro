@@ -518,8 +518,21 @@
         "wire_width": 6
       },
       {
+        "bus_width": 12,
+        "clearance": 1.25,
+        "line_style": 0,
+        "name": "B+300",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 1.0,
+        "tuning_profile": "",
+        "via_diameter": 1.2,
+        "wire_width": 6
+      },
+      {
         "bus_width": 18,
-        "clearance": 2.0,
+        "clearance": 2.5,
         "line_style": 0,
         "name": "HV",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
@@ -549,21 +562,37 @@
         "HV"
       ],
       "D": [
-        "HV"
+        "B+300"
       ],
       "E": [
-        "HV"
+        "B+300"
       ],
-      "Net-(R37-Pad1)": [
-        "HV"
+      "Net-(C11-Pad1)": [
+        "B+300"
+      ],
+      "Net-(C14-Pad2)": [
+        "B+300"
+      ],
+      "Net-(C17-Pad1)": [
+        "B+300"
+      ],
+      "Net-(C19-Pad1)": [
+        "B+300"
+      ],
+      "Net-(C21-Pad2)": [
+        "B+300"
+      ],
+      "Net-(C3-Pad1)": [
+        "B+300"
+      ],
+      "Net-(C4-Pad1)": [
+        "B+300"
+      ],
+      "Net-(C8-Pad1)": [
+        "B+300"
       ]
     },
-    "netclass_patterns": [
-      {
-        "netclass": "HV",
-        "pattern": ""
-      }
-    ]
+    "netclass_patterns": []
   },
   "pcbnew": {
     "last_paths": {
