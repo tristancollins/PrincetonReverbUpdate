@@ -5,7 +5,9 @@ Convert a KiCad .kicad_pcb file to a DIYLC v5 .diy file.
 
 Outputs:
   - A BlankBoard sized to the Edge.Cuts outline
-  - A SolderPad + Label for every W* footprint
+  - A PCBTerminalBlock for every W* screw terminal block, with one Label per pin
+    (text from the footprint's "Function" field, e.g. "1 2-8, 2 2-2")
+  - A SolderPad + Label for any W* footprint that is still a single wire pad
 
 Usage:
     python3 kicad_to_diylc.py PrincetonReverbUpdate.kicad_pcb
@@ -13,10 +15,12 @@ Usage:
 Output file: PrincetonReverbUpdate_wires.diy (same directory as input)
 """
 
+import math
 import re
 import sys
 import uuid
 from pathlib import Path
+from xml.sax.saxutils import escape
 
 # --- Config ---
 MARGIN_IN        = 0.5    # canvas margin around the board (inches)
@@ -24,10 +28,25 @@ GRID_IN          = 0.1    # snap grid (inches)
 PAD_COLOR        = "CC6600"
 LABEL_COLOR      = "000000"
 LABEL_SIZE       = 11     # font pt
-LABEL_OFFSET_IN  = 0.1   # label sits this far above the pad
+LABEL_OFFSET_IN  = 0.1   # label sits this far above a single pad
+BLOCK_WIDTH_MM   = 9.8   # Phoenix MKDS 1,5 body depth, front to back
+BLOCK_LABEL_IN   = 0.25  # block labels start this far inboard of the pin
+BLOCK_COLOR      = "90ab66"
+BLOCK_BORDER     = "647747"
 BOARD_COLOR      = "ccffcc"
 BOARD_BORDER     = "ada47d"
 BOARD_COORD      = "b6b6b6"
+
+
+# KiCad footprint rotation -> (DIYLC orientation, inboard direction x, y).
+# DIYLC blocks run downwards from pin 1 by default; KiCad ones run to the right,
+# with the wire entries facing down.
+BLOCK_ROTATION = {
+    0:   ("_270",    0, -1),
+    90:  ("_180",   -1,  0),
+    180: ("_90",     0,  1),
+    270: ("DEFAULT", 1,  0),
+}
 
 
 def parse_edge_cuts_rect(pcb_text):
@@ -43,24 +62,53 @@ def parse_edge_cuts_rect(pcb_text):
 
 
 def parse_w_footprints(pcb_text):
-    """Return sorted list of (ref, x_mm, y_mm, value) for all W* footprints."""
+    """
+    Return a list of dicts for all W* footprints, sorted by number:
+    ref, x, y (pin 1, mm), rot (degrees), pitch (mm, None for a single pad)
+    and labels (one per pin).
+    """
     results = []
     for fp in pcb_text.split('\n\t(footprint ')[1:]:
         ref_m = re.search(r'\(property "Reference" "(W\d+)"', fp)
-        if not ref_m:
+        at_m  = re.search(r'\n\t\t\(at ([\d.\-]+) ([\d.\-]+)(?: ([\d.\-]+))?\)', fp)
+        if not ref_m or not at_m:
             continue
-        ref   = ref_m.group(1)
-        at_m  = re.search(r'\t\(at ([\d.\-]+) ([\d.\-]+)', fp)
-        val_m = re.search(r'\(property "Value" "([^"]*)"', fp)
-        if not at_m:
-            continue
-        results.append((
-            ref,
-            float(at_m.group(1)),
-            float(at_m.group(2)),
-            val_m.group(1) if val_m else ref,
-        ))
-    results.sort(key=lambda r: int(r[0][1:]))
+        ref = ref_m.group(1)
+        fx, fy = float(at_m.group(1)), float(at_m.group(2))
+        rot = round(float(at_m.group(3) or 0)) % 360
+
+        # Pin number -> position relative to the footprint origin
+        pads = {}
+        for num, px, py in re.findall(
+                r'\n\t\t\(pad "(\d+)" [^\n]*\n\t\t\t\(at ([\d.\-]+) ([\d.\-]+)', fp):
+            pads.setdefault(int(num), (float(px), float(py)))
+
+        item = {'ref': ref, 'x': fx, 'y': fy, 'rot': rot, 'pitch': None}
+        if len(pads) > 1:
+            if sorted(pads) != list(range(1, len(pads) + 1)):
+                sys.exit(f"Error: {ref} has unexpected pin numbers {sorted(pads)}")
+            if rot not in BLOCK_ROTATION:
+                sys.exit(f"Error: {ref} is rotated {rot} degrees; only multiples of 90 work")
+            px, py = pads[1]
+            a = math.radians(rot)
+            item['x'] = fx + px * math.cos(a) + py * math.sin(a)
+            item['y'] = fy - px * math.sin(a) + py * math.cos(a)
+            item['pitch'] = math.dist(pads[1], pads[2])
+
+            func_m = re.search(r'\(property "Function" "([^"]*)"', fp)
+            names = {}
+            for part in (func_m.group(1).split(',') if func_m else []):
+                num, _, name = part.strip().partition(' ')
+                if num.isdigit():
+                    names[int(num)] = name.strip()
+            if set(names) != set(pads):
+                print(f"Warning: {ref} Function field doesn't name every pin")
+            item['labels'] = [f"{names.get(n, '?')} ({ref}.{n})" for n in sorted(pads)]
+        else:
+            val_m = re.search(r'\(property "Value" "([^"]*)"', fp)
+            item['labels'] = [val_m.group(1) if val_m else ref]
+        results.append(item)
+    results.sort(key=lambda r: int(r['ref'][1:]))
     return results
 
 
@@ -75,6 +123,58 @@ def mm_to_in(mm):
 def place(mm_val, origin_mm):
     """Convert KiCad mm coord to snapped DIYLC inches relative to origin."""
     return snap(mm_to_in(mm_val - origin_mm) + MARGIN_IN)
+
+
+def label_xml(name, x, y, text, align="CENTER", orientation="DEFAULT"):
+    return f'''    <diylc.misc.Label>
+      <id>{uuid.uuid4()}</id>
+      <name>{name}</name>
+      <point x="{x}" y="{y}"/>
+      <text>{escape(text)}</text>
+      <font name="Dialog" size="{LABEL_SIZE}" style="0"/>
+      <color hex="{LABEL_COLOR}"/>
+      <horizontalAlignment>{align}</horizontalAlignment>
+      <verticalAlignment>CENTER</verticalAlignment>
+      <orientation>{orientation}</orientation>
+    </diylc.misc.Label>'''
+
+
+def block_xml(fp, px, py):
+    """Terminal block with pin 1 at px, py (inches), plus a label per pin."""
+    orientation, in_x, in_y = BLOCK_ROTATION[fp['rot']]
+    pitch = snap(mm_to_in(fp['pitch']))
+    a = math.radians(fp['rot'])
+    pins = [(round(px + i * pitch * math.cos(a), 4),
+             round(py - i * pitch * math.sin(a), 4))
+            for i in range(len(fp['labels']))]
+    points = '\n'.join(f'        <point x="{x}" y="{y}"/>' for x, y in pins)
+    out = [f'''    <diylc.connectivity.PCBTerminalBlock>
+      <id>{uuid.uuid4()}</id>
+      <name>{fp['ref']}</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <controlPoints>
+{points}
+      </controlPoints>
+      <count>_{len(pins)}</count>
+      <orientation>{orientation}</orientation>
+      <bodyColor hex="{BLOCK_COLOR}"/>
+      <borderColor hex="{BLOCK_BORDER}"/>
+      <pitch value="{pitch}" unit="in"/>
+      <width value="{BLOCK_WIDTH_MM}" unit="mm"/>
+      <screwPosition>Center</screwPosition>
+    </diylc.connectivity.PCBTerminalBlock>''']
+
+    # Labels run inboard; on the long edges that means vertical text
+    align = "LEFT" if in_x + in_y > 0 else "RIGHT"
+    text_dir = "_90" if in_y else "DEFAULT"
+    for n, ((x, y), text) in enumerate(zip(pins, fp['labels']), 1):
+        out.append(label_xml(f"L{fp['ref'][1:]}.{n}",
+                             round(x + in_x * BLOCK_LABEL_IN, 4),
+                             round(y + in_y * BLOCK_LABEL_IN, 4),
+                             text, align, text_dir))
+    return '\n'.join(out)
 
 
 def build_diy(board_rect_mm, footprints, canvas_w, canvas_h):
@@ -115,7 +215,7 @@ def build_diy(board_rect_mm, footprints, canvas_w, canvas_h):
 
         ln('    <diylc.boards.BlankBoard>')
         ln(f'      <id>{uuid.uuid4()}</id>')
-        ln('      <n>PCB</n>')
+        ln('      <name>PCB</name>')
         ln('      <alphaPercent><value>100</value></alphaPercent>')
         ln('      <value></value>')
         ln('      <controlPoints>')
@@ -140,18 +240,23 @@ def build_diy(board_rect_mm, footprints, canvas_w, canvas_h):
         ln('      <type>SQUARE</type>')
         ln('    </diylc.boards.BlankBoard>')
     else:
-        ox_mm = min(f[1] for f in footprints)
-        oy_mm = min(f[2] for f in footprints)
+        ox_mm = min(f['x'] for f in footprints)
+        oy_mm = min(f['y'] for f in footprints)
 
     # --- Wire points ---
-    for ref, kx, ky, val in footprints:
-        px = place(kx, ox_mm)
-        py = place(ky, oy_mm)
+    for fp in footprints:
+        ref = fp['ref']
+        px = place(fp['x'], ox_mm)
+        py = place(fp['y'], oy_mm)
+        if fp['pitch']:
+            ln(block_xml(fp, px, py))
+            continue
+
         ly = round(py - LABEL_OFFSET_IN, 4)
 
         ln(f'    <diylc.connectivity.SolderPad>')
         ln(f'      <id>{uuid.uuid4()}</id>')
-        ln(f'      <n>{ref}</n>')
+        ln(f'      <name>{ref}</name>')
         ln(f'      <alphaPercent><value>100</value></alphaPercent>')
         ln(f'      <size value="0.09" unit="in"/>')
         ln(f'      <color hex="{PAD_COLOR}"/>')
@@ -162,17 +267,7 @@ def build_diy(board_rect_mm, footprints, canvas_w, canvas_h):
         ln(f'      <holeType>NTPH</holeType>')
         ln(f'    </diylc.connectivity.SolderPad>')
 
-        ln(f'    <diylc.misc.Label>')
-        ln(f'      <id>{uuid.uuid4()}</id>')
-        ln(f'      <n>L{ref[1:]}</n>')
-        ln(f'      <point x="{px}" y="{ly}"/>')
-        ln(f'      <text>{val}</text>')
-        ln(f'      <font name="Dialog" size="{LABEL_SIZE}" style="0"/>')
-        ln(f'      <color hex="{LABEL_COLOR}"/>')
-        ln(f'      <horizontalAlignment>CENTER</horizontalAlignment>')
-        ln(f'      <verticalAlignment>CENTER</verticalAlignment>')
-        ln(f'      <orientation>DEFAULT</orientation>')
-        ln(f'    </diylc.misc.Label>')
+        ln(label_xml(f'L{ref[1:]}', px, ly, fp['labels'][0]))
 
     ln('  </components>')
     ln('  <groups/>')
@@ -209,7 +304,9 @@ def main():
     if not footprints:
         print("No W* footprints found.")
         sys.exit(1)
-    print(f"Found {len(footprints)} W* footprints")
+    blocks = [f for f in footprints if f['pitch']]
+    print(f"Found {len(blocks)} terminal blocks ({sum(len(f['labels']) for f in blocks)} pins), "
+          f"{len(footprints) - len(blocks)} single wire pads")
 
     if board_rect:
         x1 = min(board_rect[0], board_rect[2])
@@ -219,8 +316,8 @@ def main():
         canvas_w = round(snap(mm_to_in(x2 - x1) + MARGIN_IN * 2) + 0.2, 1)
         canvas_h = round(snap(mm_to_in(y2 - y1) + MARGIN_IN * 2) + 0.2, 1)
     else:
-        xs = [f[1] for f in footprints]
-        ys = [f[2] for f in footprints]
+        xs = [f['x'] for f in footprints]
+        ys = [f['y'] for f in footprints]
         canvas_w = round(snap(mm_to_in(max(xs) - min(xs)) + MARGIN_IN * 2) + 0.5, 1)
         canvas_h = round(snap(mm_to_in(max(ys) - min(ys)) + MARGIN_IN * 2) + 0.5, 1)
 

@@ -8,22 +8,21 @@
   <title>Princeton Reverb Wire Points</title>
   <author></author>
   <width value="12.0" unit="in"/>
-  <height value="3.4" unit="in"/>
+  <height value="3.6" unit="in"/>
   <gridSpacing value="0.1" unit="in"/>
   <dotSpacing>1</dotSpacing>
   <components>
     <diylc.boards.BlankBoard>
-      <id>67ff9b16-c871-4d95-b53d-b31eabe80f38</id>
-      <alphaPercent>
-        <value>100</value>
-      </alphaPercent>
+      <id>9cc8d5ae-77c8-4fc0-a181-66d254bc0b63</id>
+      <name>PCB</name>
+      <alphaPercent><value>100</value></alphaPercent>
       <value></value>
       <controlPoints>
-        <point x="0.5" y="0.4"/>
-        <point x="11.3" y="2.6"/>
+        <point x="0.5" y="0.5"/>
+        <point x="11.3" y="2.9"/>
       </controlPoints>
-      <firstPoint x="0.5" y="0.4"/>
-      <secondPoint x="11.3" y="2.6"/>
+      <firstPoint x="0.5" y="0.5"/>
+      <secondPoint x="11.3" y="2.9"/>
       <boardColor hex="ccffcc"/>
       <borderColor hex="ada47d"/>
       <coordinateColor hex="b6b6b6"/>
@@ -32,1173 +31,980 @@
       <coordinateDisplay>One_Side</coordinateDisplay>
       <yType>Letters</yType>
       <length value="275.0" unit="mm"/>
-      <width value="55.0" unit="mm"/>
+      <width value="61.5" unit="mm"/>
       <mode>TwoPoints</mode>
       <boardUndersideDisplay>NONE</boardUndersideDisplay>
       <undersideOffset value="0.1" unit="in"/>
       <undersideTransparency>true</undersideTransparency>
       <type>SQUARE</type>
     </diylc.boards.BlankBoard>
-    <diylc.connectivity.SolderPad>
-      <id>7890fa7d-7122-4d5d-94a4-753242b5e900</id>
+    <diylc.connectivity.PCBTerminalBlock>
+      <id>c61467d3-a435-47ed-876d-e5fd15da4c92</id>
+      <name>W1</name>
       <alphaPercent>
         <value>100</value>
       </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="cc6600"/>
-      <point x="10.7" y="0.6"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-    </diylc.connectivity.SolderPad>
+      <controlPoints>
+        <point x="1.4" y="0.6"/>
+        <point x="1.2" y="0.6"/>
+      </controlPoints>
+      <count>_2</count>
+      <orientation>_90</orientation>
+      <bodyColor hex="90ab66"/>
+      <borderColor hex="647747"/>
+      <pitch value="0.2" unit="in"/>
+      <width value="9.8" unit="mm"/>
+      <screwPosition>Center</screwPosition>
+    </diylc.connectivity.PCBTerminalBlock>
     <diylc.misc.Label>
-      <id>3e0e1b4d-3778-4189-bf61-54917da9354b</id>
-      <point x="10.7" y="0.5"/>
-      <text>FETB+</text>
+      <id>794b60d1-bdca-4d58-8fba-488b262f6458</id>
+      <name>L1.1</name>
+      <point x="1.4" y="0.85"/>
+      <text>GNDToCapCan (W1.1)</text>
       <font name="Dialog" size="11" style="0"/>
       <color hex="000000"/>
-      <horizontalAlignment>CENTER</horizontalAlignment>
+      <horizontalAlignment>LEFT</horizontalAlignment>
       <verticalAlignment>CENTER</verticalAlignment>
-      <orientation>DEFAULT</orientation>
+      <orientation>_90</orientation>
     </diylc.misc.Label>
-    <diylc.connectivity.SolderPad>
-      <id>35df0cff-9448-4da4-ad07-e16fbcb7d996</id>
-      <alphaPercent>
-        <value>100</value>
-      </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="cc6600"/>
-      <point x="10.4" y="2.5"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-    </diylc.connectivity.SolderPad>
     <diylc.misc.Label>
-      <id>22917bcf-f92d-4550-a5e9-04cc423f83b1</id>
-      <point x="10.4" y="2.4"/>
-      <text>1-1</text>
+      <id>894fbf5c-d76e-404d-90d3-11fec69ee054</id>
+      <name>L1.2</name>
+      <point x="1.2" y="0.85"/>
+      <text>GNDA (W1.2)</text>
       <font name="Dialog" size="11" style="0"/>
       <color hex="000000"/>
-      <horizontalAlignment>CENTER</horizontalAlignment>
+      <horizontalAlignment>LEFT</horizontalAlignment>
       <verticalAlignment>CENTER</verticalAlignment>
-      <orientation>DEFAULT</orientation>
+      <orientation>_90</orientation>
     </diylc.misc.Label>
-    <diylc.connectivity.SolderPad>
-      <id>3bef00dd-6f45-4c93-a0e0-ff4af021a896</id>
+    <diylc.connectivity.PCBTerminalBlock>
+      <id>6c945fff-691c-411e-aa0d-6651ef72dfbd</id>
+      <name>W2</name>
       <alphaPercent>
         <value>100</value>
       </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="cc6600"/>
-      <point x="10.1" y="0.6"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-    </diylc.connectivity.SolderPad>
+      <controlPoints>
+        <point x="2.0" y="0.6"/>
+        <point x="1.8" y="0.6"/>
+        <point x="1.6" y="0.6"/>
+      </controlPoints>
+      <count>_3</count>
+      <orientation>_90</orientation>
+      <bodyColor hex="90ab66"/>
+      <borderColor hex="647747"/>
+      <pitch value="0.2" unit="in"/>
+      <width value="9.8" unit="mm"/>
+      <screwPosition>Center</screwPosition>
+    </diylc.connectivity.PCBTerminalBlock>
     <diylc.misc.Label>
-      <id>f90e555e-8206-48d3-8107-c9f521bc7b98</id>
-      <point x="10.1" y="0.5"/>
-      <text>TrebTop</text>
+      <id>853e1a2e-dce8-4e3e-afa7-52e97678f3d8</id>
+      <name>L2.1</name>
+      <point x="2.0" y="0.85"/>
+      <text>IntWiper (W2.1)</text>
       <font name="Dialog" size="11" style="0"/>
       <color hex="000000"/>
-      <horizontalAlignment>CENTER</horizontalAlignment>
+      <horizontalAlignment>LEFT</horizontalAlignment>
       <verticalAlignment>CENTER</verticalAlignment>
-      <orientation>DEFAULT</orientation>
+      <orientation>_90</orientation>
     </diylc.misc.Label>
-    <diylc.connectivity.SolderPad>
-      <id>f11da76c-c084-4396-aa87-b0df91f66946</id>
-      <alphaPercent>
-        <value>100</value>
-      </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="cc6600"/>
-      <point x="10.0" y="2.5"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-    </diylc.connectivity.SolderPad>
     <diylc.misc.Label>
-      <id>bd8a2919-1097-4143-85cd-e61c28212e13</id>
-      <point x="10.0" y="2.4"/>
-      <text>1-6</text>
+      <id>e0f455cc-4d05-454c-be00-1b82d8c89671</id>
+      <name>L2.2</name>
+      <point x="1.8" y="0.85"/>
+      <text>IntBot (W2.2)</text>
       <font name="Dialog" size="11" style="0"/>
       <color hex="000000"/>
-      <horizontalAlignment>CENTER</horizontalAlignment>
+      <horizontalAlignment>LEFT</horizontalAlignment>
       <verticalAlignment>CENTER</verticalAlignment>
-      <orientation>DEFAULT</orientation>
+      <orientation>_90</orientation>
     </diylc.misc.Label>
-    <diylc.connectivity.SolderPad>
-      <id>962f0668-7905-4a0c-80db-173b0e2a88b8</id>
-      <alphaPercent>
-        <value>100</value>
-      </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="cc6600"/>
-      <point x="7.9" y="2.5"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-    </diylc.connectivity.SolderPad>
     <diylc.misc.Label>
-      <id>f3c377fb-2fdb-44c1-a23d-d3f7f0fd9e0c</id>
-      <point x="7.9" y="2.4"/>
-      <text>3-1</text>
+      <id>6638fc92-b6c9-4983-a3d2-748ffda39f4e</id>
+      <name>L2.3</name>
+      <point x="1.6" y="0.85"/>
+      <text>IntTop (W2.3)</text>
       <font name="Dialog" size="11" style="0"/>
       <color hex="000000"/>
-      <horizontalAlignment>CENTER</horizontalAlignment>
+      <horizontalAlignment>LEFT</horizontalAlignment>
       <verticalAlignment>CENTER</verticalAlignment>
-      <orientation>DEFAULT</orientation>
+      <orientation>_90</orientation>
     </diylc.misc.Label>
-    <diylc.connectivity.SolderPad>
-      <id>9aa1adfd-94ae-423f-a31c-86e4f869e696</id>
+    <diylc.connectivity.PCBTerminalBlock>
+      <id>cfb5a031-be0f-42b9-8322-6ff3b60a6b78</id>
+      <name>W3</name>
       <alphaPercent>
         <value>100</value>
       </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="cc6600"/>
-      <point x="4.8" y="2.5"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-    </diylc.connectivity.SolderPad>
+      <controlPoints>
+        <point x="3.2" y="0.6"/>
+        <point x="3.0" y="0.6"/>
+      </controlPoints>
+      <count>_2</count>
+      <orientation>_90</orientation>
+      <bodyColor hex="90ab66"/>
+      <borderColor hex="647747"/>
+      <pitch value="0.2" unit="in"/>
+      <width value="9.8" unit="mm"/>
+      <screwPosition>Center</screwPosition>
+    </diylc.connectivity.PCBTerminalBlock>
     <diylc.misc.Label>
-      <id>b8a6f599-48d7-4fd3-a1cf-58bf3668f3b0</id>
-      <point x="4.8" y="2.4"/>
-      <text>4-1</text>
+      <id>ce5ef885-cfbc-4c81-9782-3701ff56dd78</id>
+      <name>L3.1</name>
+      <point x="3.2" y="0.85"/>
+      <text>SpeedPotBot (W3.1)</text>
       <font name="Dialog" size="11" style="0"/>
       <color hex="000000"/>
-      <horizontalAlignment>CENTER</horizontalAlignment>
+      <horizontalAlignment>LEFT</horizontalAlignment>
       <verticalAlignment>CENTER</verticalAlignment>
-      <orientation>DEFAULT</orientation>
+      <orientation>_90</orientation>
     </diylc.misc.Label>
-    <diylc.connectivity.SolderPad>
-      <id>6c0bb55d-2a44-4b60-a0ad-ab5b8e028bf8</id>
-      <alphaPercent>
-        <value>100</value>
-      </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="cc6600"/>
-      <point x="4.1" y="2.5"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-    </diylc.connectivity.SolderPad>
     <diylc.misc.Label>
-      <id>736fe753-9c00-4507-a188-09f87dff1342</id>
-      <point x="4.1" y="2.4"/>
-      <text>6V6A</text>
+      <id>055d4de3-8a48-4ef6-8daf-04c892634596</id>
+      <name>L3.2</name>
+      <point x="3.0" y="0.85"/>
+      <text>SpeedPotTop (W3.2)</text>
       <font name="Dialog" size="11" style="0"/>
       <color hex="000000"/>
-      <horizontalAlignment>CENTER</horizontalAlignment>
+      <horizontalAlignment>LEFT</horizontalAlignment>
       <verticalAlignment>CENTER</verticalAlignment>
-      <orientation>DEFAULT</orientation>
+      <orientation>_90</orientation>
     </diylc.misc.Label>
-    <diylc.connectivity.SolderPad>
-      <id>05767df2-d006-4e06-bf3c-a69a57596d63</id>
+    <diylc.connectivity.PCBTerminalBlock>
+      <id>17f7c4af-6421-4776-ba8f-0992e58ba29a</id>
+      <name>W4</name>
       <alphaPercent>
         <value>100</value>
       </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="cc6600"/>
-      <point x="8.1" y="2.5"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-    </diylc.connectivity.SolderPad>
+      <controlPoints>
+        <point x="4.9" y="0.6"/>
+        <point x="4.7" y="0.6"/>
+      </controlPoints>
+      <count>_2</count>
+      <orientation>_90</orientation>
+      <bodyColor hex="90ab66"/>
+      <borderColor hex="647747"/>
+      <pitch value="0.2" unit="in"/>
+      <width value="9.8" unit="mm"/>
+      <screwPosition>Center</screwPosition>
+    </diylc.connectivity.PCBTerminalBlock>
     <diylc.misc.Label>
-      <id>5199f80f-eb6f-4d0a-883f-ad74df5ae107</id>
-      <point x="8.1" y="2.4"/>
-      <text>3-2</text>
+      <id>7ae83f6a-2cec-4da8-887e-bc1de38929a6</id>
+      <name>L4.1</name>
+      <point x="4.9" y="0.85"/>
+      <text>DwellTop (W4.1)</text>
       <font name="Dialog" size="11" style="0"/>
       <color hex="000000"/>
-      <horizontalAlignment>CENTER</horizontalAlignment>
+      <horizontalAlignment>LEFT</horizontalAlignment>
       <verticalAlignment>CENTER</verticalAlignment>
-      <orientation>DEFAULT</orientation>
+      <orientation>_90</orientation>
     </diylc.misc.Label>
-    <diylc.connectivity.SolderPad>
-      <id>ef530f15-42e6-4565-9d5c-45202a4d11df</id>
-      <alphaPercent>
-        <value>100</value>
-      </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="cc6600"/>
-      <point x="6.8" y="2.5"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-    </diylc.connectivity.SolderPad>
     <diylc.misc.Label>
-      <id>83555b8b-f7ea-4a06-bc5d-df29e8700079</id>
-      <point x="6.8" y="2.4"/>
-      <text>4-2stop</text>
+      <id>24c317e5-7803-47b3-9af4-14302ffc90c3</id>
+      <name>L4.2</name>
+      <point x="4.7" y="0.85"/>
+      <text>DwellGND (W4.2)</text>
       <font name="Dialog" size="11" style="0"/>
       <color hex="000000"/>
-      <horizontalAlignment>CENTER</horizontalAlignment>
+      <horizontalAlignment>LEFT</horizontalAlignment>
       <verticalAlignment>CENTER</verticalAlignment>
-      <orientation>DEFAULT</orientation>
+      <orientation>_90</orientation>
     </diylc.misc.Label>
-    <diylc.connectivity.SolderPad>
-      <id>736807b1-37e6-418f-bec2-9a43832dca98</id>
+    <diylc.connectivity.PCBTerminalBlock>
+      <id>f196771a-5a09-486e-9aba-079ced935997</id>
+      <name>W5</name>
       <alphaPercent>
         <value>100</value>
       </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="cc6600"/>
-      <point x="1.2" y="2.5"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-    </diylc.connectivity.SolderPad>
+      <controlPoints>
+        <point x="5.4" y="0.6"/>
+        <point x="5.2" y="0.6"/>
+      </controlPoints>
+      <count>_2</count>
+      <orientation>_90</orientation>
+      <bodyColor hex="90ab66"/>
+      <borderColor hex="647747"/>
+      <pitch value="0.2" unit="in"/>
+      <width value="9.8" unit="mm"/>
+      <screwPosition>Center</screwPosition>
+    </diylc.connectivity.PCBTerminalBlock>
     <diylc.misc.Label>
-      <id>c5545824-be04-495d-b202-821a0bb2cb0f</id>
-      <point x="1.2" y="2.4"/>
-      <text>6V6Cathode</text>
+      <id>edd408f1-d926-4002-ad30-6807dddb5b74</id>
+      <name>L5.1</name>
+      <point x="5.4" y="0.85"/>
+      <text>2-8 (W5.1)</text>
       <font name="Dialog" size="11" style="0"/>
       <color hex="000000"/>
-      <horizontalAlignment>CENTER</horizontalAlignment>
+      <horizontalAlignment>LEFT</horizontalAlignment>
       <verticalAlignment>CENTER</verticalAlignment>
-      <orientation>DEFAULT</orientation>
+      <orientation>_90</orientation>
     </diylc.misc.Label>
-    <diylc.connectivity.SolderPad>
-      <id>ed8fa07c-3690-4db1-9e31-d8687305d785</id>
-      <alphaPercent>
-        <value>100</value>
-      </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="cc6600"/>
-      <point x="9.9" y="0.6"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-    </diylc.connectivity.SolderPad>
     <diylc.misc.Label>
-      <id>e2cc13ab-9d31-4c6f-a013-7561067b1ed0</id>
-      <point x="9.9" y="0.5"/>
-      <text>BassTop</text>
+      <id>5ba32ecc-286f-443b-86c2-e94c0c6d8863</id>
+      <name>L5.2</name>
+      <point x="5.2" y="0.85"/>
+      <text>2-2 (W5.2)</text>
       <font name="Dialog" size="11" style="0"/>
       <color hex="000000"/>
-      <horizontalAlignment>CENTER</horizontalAlignment>
+      <horizontalAlignment>LEFT</horizontalAlignment>
       <verticalAlignment>CENTER</verticalAlignment>
-      <orientation>DEFAULT</orientation>
+      <orientation>_90</orientation>
     </diylc.misc.Label>
-    <diylc.connectivity.SolderPad>
-      <id>10fca74f-eabc-4414-9e58-daba7129ec1f</id>
+    <diylc.connectivity.PCBTerminalBlock>
+      <id>35d79694-95f8-4ee5-bc15-8230a15d18d8</id>
+      <name>W6</name>
       <alphaPercent>
         <value>100</value>
       </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="cc6600"/>
-      <point x="8.5" y="2.5"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-    </diylc.connectivity.SolderPad>
+      <controlPoints>
+        <point x="7.2" y="0.6"/>
+        <point x="7.0" y="0.6"/>
+        <point x="6.8" y="0.6"/>
+      </controlPoints>
+      <count>_3</count>
+      <orientation>_90</orientation>
+      <bodyColor hex="90ab66"/>
+      <borderColor hex="647747"/>
+      <pitch value="0.2" unit="in"/>
+      <width value="9.8" unit="mm"/>
+      <screwPosition>Center</screwPosition>
+    </diylc.connectivity.PCBTerminalBlock>
     <diylc.misc.Label>
-      <id>02253d7c-fbb6-483e-97f9-9a409e1bb0b9</id>
-      <point x="8.5" y="2.4"/>
-      <text>Spk GND</text>
+      <id>820f7536-9229-4857-a2df-2588692f7e63</id>
+      <name>L6.1</name>
+      <point x="7.2" y="0.85"/>
+      <text>RevPotWiper (W6.1)</text>
       <font name="Dialog" size="11" style="0"/>
       <color hex="000000"/>
-      <horizontalAlignment>CENTER</horizontalAlignment>
+      <horizontalAlignment>LEFT</horizontalAlignment>
       <verticalAlignment>CENTER</verticalAlignment>
-      <orientation>DEFAULT</orientation>
+      <orientation>_90</orientation>
     </diylc.misc.Label>
-    <diylc.connectivity.SolderPad>
-      <id>964eba3b-a281-47a1-85de-aab4b61044c7</id>
-      <alphaPercent>
-        <value>100</value>
-      </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="cc6600"/>
-      <point x="10.6" y="2.5"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-    </diylc.connectivity.SolderPad>
     <diylc.misc.Label>
-      <id>f1c10f96-60c6-40ac-ae0a-e2e6082b5fc0</id>
-      <point x="10.6" y="2.4"/>
-      <text>1-3</text>
+      <id>b78d74d1-b851-4fb6-ae8b-f31943128dee</id>
+      <name>L6.2</name>
+      <point x="7.0" y="0.85"/>
+      <text>RevPotTop (W6.2)</text>
       <font name="Dialog" size="11" style="0"/>
       <color hex="000000"/>
-      <horizontalAlignment>CENTER</horizontalAlignment>
+      <horizontalAlignment>LEFT</horizontalAlignment>
       <verticalAlignment>CENTER</verticalAlignment>
-      <orientation>DEFAULT</orientation>
+      <orientation>_90</orientation>
     </diylc.misc.Label>
-    <diylc.connectivity.SolderPad>
-      <id>f722337a-4aa9-4bfa-a5f9-e27a2fc7166e</id>
-      <alphaPercent>
-        <value>100</value>
-      </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="cc6600"/>
-      <point x="9.7" y="0.6"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-    </diylc.connectivity.SolderPad>
     <diylc.misc.Label>
-      <id>037ded25-16d9-4d28-a7a4-c445a345c2a7</id>
-      <point x="9.7" y="0.5"/>
-      <text>BassBot</text>
+      <id>7e4ce032-d740-4672-b4b8-22a220421768</id>
+      <name>L6.3</name>
+      <point x="6.8" y="0.85"/>
+      <text>RevPotBot (W6.3)</text>
       <font name="Dialog" size="11" style="0"/>
       <color hex="000000"/>
-      <horizontalAlignment>CENTER</horizontalAlignment>
+      <horizontalAlignment>LEFT</horizontalAlignment>
       <verticalAlignment>CENTER</verticalAlignment>
-      <orientation>DEFAULT</orientation>
+      <orientation>_90</orientation>
     </diylc.misc.Label>
-    <diylc.connectivity.SolderPad>
-      <id>bbadbadd-3674-4df4-9299-b6760fc4c035</id>
+    <diylc.connectivity.PCBTerminalBlock>
+      <id>8201d380-e8c3-4eef-8a3f-0d63db5db52f</id>
+      <name>W7</name>
       <alphaPercent>
         <value>100</value>
       </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="cc6600"/>
-      <point x="9.8" y="2.5"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-    </diylc.connectivity.SolderPad>
+      <controlPoints>
+        <point x="9.6" y="0.6"/>
+        <point x="9.4" y="0.6"/>
+        <point x="9.2" y="0.6"/>
+      </controlPoints>
+      <count>_3</count>
+      <orientation>_90</orientation>
+      <bodyColor hex="90ab66"/>
+      <borderColor hex="647747"/>
+      <pitch value="0.2" unit="in"/>
+      <width value="9.8" unit="mm"/>
+      <screwPosition>Center</screwPosition>
+    </diylc.connectivity.PCBTerminalBlock>
     <diylc.misc.Label>
-      <id>60e26d70-fbf0-4f40-bd42-7c7c28b05904</id>
-      <point x="9.8" y="2.4"/>
-      <text>1-8</text>
+      <id>bbbae6bf-3e31-409e-a01f-a3cdc8055231</id>
+      <name>L7.1</name>
+      <point x="9.6" y="0.85"/>
+      <text>TrebTop (W7.1)</text>
       <font name="Dialog" size="11" style="0"/>
       <color hex="000000"/>
-      <horizontalAlignment>CENTER</horizontalAlignment>
+      <horizontalAlignment>LEFT</horizontalAlignment>
       <verticalAlignment>CENTER</verticalAlignment>
-      <orientation>DEFAULT</orientation>
+      <orientation>_90</orientation>
     </diylc.misc.Label>
-    <diylc.connectivity.SolderPad>
-      <id>14c0e742-2250-41d6-bb04-91c929bf9476</id>
-      <alphaPercent>
-        <value>100</value>
-      </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="cc6600"/>
-      <point x="8.3" y="2.5"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-    </diylc.connectivity.SolderPad>
     <diylc.misc.Label>
-      <id>34c80229-6a65-4d10-9786-ece99088e7c0</id>
-      <point x="8.3" y="2.4"/>
-      <text>3-3</text>
+      <id>49f042da-9b84-4cd4-b404-ca52e995b417</id>
+      <name>L7.2</name>
+      <point x="9.4" y="0.85"/>
+      <text>BassBot (W7.2)</text>
       <font name="Dialog" size="11" style="0"/>
       <color hex="000000"/>
-      <horizontalAlignment>CENTER</horizontalAlignment>
+      <horizontalAlignment>LEFT</horizontalAlignment>
       <verticalAlignment>CENTER</verticalAlignment>
-      <orientation>DEFAULT</orientation>
+      <orientation>_90</orientation>
     </diylc.misc.Label>
-    <diylc.connectivity.SolderPad>
-      <id>f237629d-5f20-4293-9f3a-9bd2af920d57</id>
-      <alphaPercent>
-        <value>100</value>
-      </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="cc6600"/>
-      <point x="4.6" y="2.5"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-    </diylc.connectivity.SolderPad>
     <diylc.misc.Label>
-      <id>3f8b1f26-4780-433b-a970-a3b6d780ab98</id>
-      <point x="4.6" y="2.4"/>
-      <text>4-3</text>
+      <id>99e7a50a-8949-4c38-b70f-9b935d842bfe</id>
+      <name>L7.3</name>
+      <point x="9.2" y="0.85"/>
+      <text>BassTop (W7.3)</text>
       <font name="Dialog" size="11" style="0"/>
       <color hex="000000"/>
-      <horizontalAlignment>CENTER</horizontalAlignment>
+      <horizontalAlignment>LEFT</horizontalAlignment>
       <verticalAlignment>CENTER</verticalAlignment>
-      <orientation>DEFAULT</orientation>
+      <orientation>_90</orientation>
     </diylc.misc.Label>
-    <diylc.connectivity.SolderPad>
-      <id>9cba77b0-e3b2-4ff3-ae5a-83d3058e60fc</id>
+    <diylc.connectivity.PCBTerminalBlock>
+      <id>09ec707f-937d-4364-bdb2-46f2b85b7480</id>
+      <name>W9</name>
       <alphaPercent>
         <value>100</value>
       </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="cc6600"/>
-      <point x="4.3" y="2.5"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-    </diylc.connectivity.SolderPad>
+      <controlPoints>
+        <point x="11.1" y="0.6"/>
+        <point x="10.9" y="0.6"/>
+      </controlPoints>
+      <count>_2</count>
+      <orientation>_90</orientation>
+      <bodyColor hex="90ab66"/>
+      <borderColor hex="647747"/>
+      <pitch value="0.2" unit="in"/>
+      <width value="9.8" unit="mm"/>
+      <screwPosition>Center</screwPosition>
+    </diylc.connectivity.PCBTerminalBlock>
     <diylc.misc.Label>
-      <id>a97d093c-19ad-46e9-b1d1-29bb3f367d58</id>
-      <point x="4.3" y="2.4"/>
-      <text>6V6B</text>
+      <id>a040bd3f-47aa-4b80-8d32-374382276fb2</id>
+      <name>L9.1</name>
+      <point x="11.1" y="0.85"/>
+      <text>GNDFromInputJack (W9.1)</text>
       <font name="Dialog" size="11" style="0"/>
       <color hex="000000"/>
-      <horizontalAlignment>CENTER</horizontalAlignment>
+      <horizontalAlignment>LEFT</horizontalAlignment>
       <verticalAlignment>CENTER</verticalAlignment>
-      <orientation>DEFAULT</orientation>
+      <orientation>_90</orientation>
     </diylc.misc.Label>
-    <diylc.connectivity.SolderPad>
-      <id>473396f6-a682-49c7-a8d6-0af7a3f9bcab</id>
-      <alphaPercent>
-        <value>100</value>
-      </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="cc6600"/>
-      <point x="8.7" y="2.5"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-    </diylc.connectivity.SolderPad>
     <diylc.misc.Label>
-      <id>9a8e48de-1b83-49f0-a801-ec45868a77c5</id>
-      <point x="8.7" y="2.4"/>
-      <text>NFBin</text>
+      <id>a0b71dee-8f4e-4ae6-9bed-622156220aa3</id>
+      <name>L9.2</name>
+      <point x="10.9" y="0.85"/>
+      <text>Chassis (W9.2)</text>
       <font name="Dialog" size="11" style="0"/>
       <color hex="000000"/>
-      <horizontalAlignment>CENTER</horizontalAlignment>
+      <horizontalAlignment>LEFT</horizontalAlignment>
       <verticalAlignment>CENTER</verticalAlignment>
-      <orientation>DEFAULT</orientation>
+      <orientation>_90</orientation>
     </diylc.misc.Label>
-    <diylc.connectivity.SolderPad>
-      <id>ee714b5f-8a78-450b-98af-0a85cece2f78</id>
+    <diylc.connectivity.PCBTerminalBlock>
+      <id>21352991-3ed5-4567-98e4-f1170a1ccd69</id>
+      <name>W10</name>
       <alphaPercent>
         <value>100</value>
       </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="cc6600"/>
-      <point x="11.1" y="0.6"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-    </diylc.connectivity.SolderPad>
+      <controlPoints>
+        <point x="0.7" y="2.8"/>
+        <point x="0.9" y="2.8"/>
+      </controlPoints>
+      <count>_2</count>
+      <orientation>_270</orientation>
+      <bodyColor hex="90ab66"/>
+      <borderColor hex="647747"/>
+      <pitch value="0.2" unit="in"/>
+      <width value="9.8" unit="mm"/>
+      <screwPosition>Center</screwPosition>
+    </diylc.connectivity.PCBTerminalBlock>
     <diylc.misc.Label>
-      <id>b76965f2-fa15-4683-9e1a-5747c7c22b24</id>
-      <point x="11.1" y="0.5"/>
-      <text>GNDFromInputJack</text>
+      <id>6d0700fe-49d6-4d29-a98f-d6970ebb1617</id>
+      <name>L10.1</name>
+      <point x="0.7" y="2.55"/>
+      <text>ACBiasIn (W10.1)</text>
       <font name="Dialog" size="11" style="0"/>
       <color hex="000000"/>
-      <horizontalAlignment>CENTER</horizontalAlignment>
+      <horizontalAlignment>RIGHT</horizontalAlignment>
       <verticalAlignment>CENTER</verticalAlignment>
-      <orientation>DEFAULT</orientation>
+      <orientation>_90</orientation>
     </diylc.misc.Label>
-    <diylc.connectivity.SolderPad>
-      <id>83a352ec-5031-4d2c-b459-d4dd48c39315</id>
-      <alphaPercent>
-        <value>100</value>
-      </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="cc6600"/>
-      <point x="5.2" y="2.5"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-    </diylc.connectivity.SolderPad>
     <diylc.misc.Label>
-      <id>4f20c466-86a3-4546-b525-b0ce5e32d7ad</id>
-      <point x="5.2" y="2.4"/>
-      <text>ToRevTX</text>
+      <id>ee1ced7d-2718-473e-b4bd-d55bc7f59219</id>
+      <name>L10.2</name>
+      <point x="0.9" y="2.55"/>
+      <text>6V6Cathode (W10.2)</text>
       <font name="Dialog" size="11" style="0"/>
       <color hex="000000"/>
-      <horizontalAlignment>CENTER</horizontalAlignment>
+      <horizontalAlignment>RIGHT</horizontalAlignment>
       <verticalAlignment>CENTER</verticalAlignment>
-      <orientation>DEFAULT</orientation>
+      <orientation>_90</orientation>
     </diylc.misc.Label>
-    <diylc.connectivity.SolderPad>
-      <id>b0d9f0c3-91a6-4906-9ec4-c28acbc630d6</id>
+    <diylc.connectivity.PCBTerminalBlock>
+      <id>f6d24719-57d3-4d19-b13d-25a5ba828d53</id>
+      <name>W11</name>
       <alphaPercent>
         <value>100</value>
       </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="cc6600"/>
-      <point x="7.5" y="2.5"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-    </diylc.connectivity.SolderPad>
+      <controlPoints>
+        <point x="1.8" y="2.8"/>
+        <point x="2.0" y="2.8"/>
+        <point x="2.2" y="2.8"/>
+      </controlPoints>
+      <count>_3</count>
+      <orientation>_270</orientation>
+      <bodyColor hex="90ab66"/>
+      <borderColor hex="647747"/>
+      <pitch value="0.2" unit="in"/>
+      <width value="9.8" unit="mm"/>
+      <screwPosition>Center</screwPosition>
+    </diylc.connectivity.PCBTerminalBlock>
     <diylc.misc.Label>
-      <id>a779e602-1bfb-4bcb-9250-bfcc87a53a37</id>
-      <point x="7.5" y="2.4"/>
-      <text>RevProtectorGND</text>
+      <id>46ee1631-9df4-458f-93e2-d453acecf30d</id>
+      <name>L11.1</name>
+      <point x="1.8" y="2.55"/>
+      <text>AToCapCanA (W11.1)</text>
       <font name="Dialog" size="11" style="0"/>
       <color hex="000000"/>
-      <horizontalAlignment>CENTER</horizontalAlignment>
+      <horizontalAlignment>RIGHT</horizontalAlignment>
       <verticalAlignment>CENTER</verticalAlignment>
-      <orientation>DEFAULT</orientation>
+      <orientation>_90</orientation>
     </diylc.misc.Label>
-    <diylc.connectivity.SolderPad>
-      <id>70af1df0-4bd8-4c25-99f1-5af8cdd40fae</id>
-      <alphaPercent>
-        <value>100</value>
-      </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="cc6600"/>
-      <point x="2.1" y="0.6"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-    </diylc.connectivity.SolderPad>
     <diylc.misc.Label>
-      <id>b50079a3-2199-43e5-a839-706a2a286ae5</id>
-      <point x="2.1" y="0.5"/>
-      <text>IntWiper</text>
+      <id>1886273d-9964-4aaf-8944-13a8cff8eda6</id>
+      <name>L11.2</name>
+      <point x="2.0" y="2.55"/>
+      <text>A'ToCapCanC (W11.2)</text>
       <font name="Dialog" size="11" style="0"/>
       <color hex="000000"/>
-      <horizontalAlignment>CENTER</horizontalAlignment>
+      <horizontalAlignment>RIGHT</horizontalAlignment>
       <verticalAlignment>CENTER</verticalAlignment>
-      <orientation>DEFAULT</orientation>
+      <orientation>_90</orientation>
     </diylc.misc.Label>
-    <diylc.connectivity.SolderPad>
-      <id>bc6a71f5-7eb1-4895-81ac-a0a90d92dcb9</id>
-      <alphaPercent>
-        <value>100</value>
-      </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="cc6600"/>
-      <point x="6.5" y="2.5"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-    </diylc.connectivity.SolderPad>
     <diylc.misc.Label>
-      <id>53fedbc6-982a-41a3-9fc6-a77b1d901deb</id>
-      <point x="6.5" y="2.4"/>
-      <text>3-6</text>
+      <id>c556e0e0-e7c9-44db-a0d9-6286ba24fe60</id>
+      <name>L11.3</name>
+      <point x="2.2" y="2.55"/>
+      <text>BToCapCanB (W11.3)</text>
       <font name="Dialog" size="11" style="0"/>
       <color hex="000000"/>
-      <horizontalAlignment>CENTER</horizontalAlignment>
+      <horizontalAlignment>RIGHT</horizontalAlignment>
       <verticalAlignment>CENTER</verticalAlignment>
-      <orientation>DEFAULT</orientation>
+      <orientation>_90</orientation>
     </diylc.misc.Label>
-    <diylc.connectivity.SolderPad>
-      <id>fac1f2ee-3d49-4332-8a92-1e2c8315fe13</id>
+    <diylc.connectivity.PCBTerminalBlock>
+      <id>b35c5675-65d4-445a-ac80-33a58e53a488</id>
+      <name>W12</name>
       <alphaPercent>
         <value>100</value>
       </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="cc6600"/>
-      <point x="3.0" y="2.5"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-    </diylc.connectivity.SolderPad>
+      <controlPoints>
+        <point x="3.0" y="2.8"/>
+        <point x="3.2" y="2.8"/>
+        <point x="3.4" y="2.8"/>
+      </controlPoints>
+      <count>_3</count>
+      <orientation>_270</orientation>
+      <bodyColor hex="90ab66"/>
+      <borderColor hex="647747"/>
+      <pitch value="0.2" unit="in"/>
+      <width value="9.8" unit="mm"/>
+      <screwPosition>Center</screwPosition>
+    </diylc.connectivity.PCBTerminalBlock>
     <diylc.misc.Label>
-      <id>215a595d-6671-4cfd-ab3c-ac3cbcda87ad</id>
-      <point x="3.0" y="2.4"/>
-      <text>4-6</text>
+      <id>73eb7c3d-b80a-41a5-90df-11c42105972e</id>
+      <name>L12.1</name>
+      <point x="3.0" y="2.55"/>
+      <text>4-6 (W12.1)</text>
       <font name="Dialog" size="11" style="0"/>
       <color hex="000000"/>
-      <horizontalAlignment>CENTER</horizontalAlignment>
+      <horizontalAlignment>RIGHT</horizontalAlignment>
       <verticalAlignment>CENTER</verticalAlignment>
-      <orientation>DEFAULT</orientation>
+      <orientation>_90</orientation>
     </diylc.misc.Label>
-    <diylc.connectivity.SolderPad>
-      <id>a6b427a3-d603-4c6e-8f6c-90dd1694a37a</id>
-      <alphaPercent>
-        <value>100</value>
-      </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="cc6600"/>
-      <point x="1.5" y="0.6"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-    </diylc.connectivity.SolderPad>
     <diylc.misc.Label>
-      <id>9740e646-8258-40e8-b767-2a31235159d2</id>
-      <point x="1.5" y="0.5"/>
-      <text>IntTop</text>
+      <id>bc30da60-6bfc-42c7-abd8-03518475f71f</id>
+      <name>L12.2</name>
+      <point x="3.2" y="2.55"/>
+      <text>4-7 (W12.2)</text>
       <font name="Dialog" size="11" style="0"/>
       <color hex="000000"/>
-      <horizontalAlignment>CENTER</horizontalAlignment>
+      <horizontalAlignment>RIGHT</horizontalAlignment>
       <verticalAlignment>CENTER</verticalAlignment>
-      <orientation>DEFAULT</orientation>
+      <orientation>_90</orientation>
     </diylc.misc.Label>
-    <diylc.connectivity.SolderPad>
-      <id>1a38db4a-7662-4f30-be0d-ac8b49784a06</id>
-      <alphaPercent>
-        <value>100</value>
-      </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="cc6600"/>
-      <point x="1.8" y="0.6"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-    </diylc.connectivity.SolderPad>
     <diylc.misc.Label>
-      <id>ad7afd5c-6760-4322-87c2-26b9d59f3157</id>
-      <point x="1.8" y="0.5"/>
-      <text>IntBot</text>
+      <id>bcf3d71b-485b-4fbb-82e1-9892df87c433</id>
+      <name>L12.3</name>
+      <point x="3.4" y="2.55"/>
+      <text>4-8 (W12.3)</text>
       <font name="Dialog" size="11" style="0"/>
       <color hex="000000"/>
-      <horizontalAlignment>CENTER</horizontalAlignment>
+      <horizontalAlignment>RIGHT</horizontalAlignment>
       <verticalAlignment>CENTER</verticalAlignment>
-      <orientation>DEFAULT</orientation>
+      <orientation>_90</orientation>
     </diylc.misc.Label>
-    <diylc.connectivity.SolderPad>
-      <id>96393b0f-e537-46b5-aba6-915959e8859f</id>
+    <diylc.connectivity.PCBTerminalBlock>
+      <id>1a88eb5d-7311-4248-89c9-7728628d8b90</id>
+      <name>W13</name>
       <alphaPercent>
         <value>100</value>
       </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="cc6600"/>
-      <point x="5.2" y="0.6"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-    </diylc.connectivity.SolderPad>
+      <controlPoints>
+        <point x="3.7" y="2.8"/>
+        <point x="3.9" y="2.8"/>
+      </controlPoints>
+      <count>_2</count>
+      <orientation>_270</orientation>
+      <bodyColor hex="90ab66"/>
+      <borderColor hex="647747"/>
+      <pitch value="0.2" unit="in"/>
+      <width value="9.8" unit="mm"/>
+      <screwPosition>Center</screwPosition>
+    </diylc.connectivity.PCBTerminalBlock>
     <diylc.misc.Label>
-      <id>da8f0739-cdcd-4627-960b-2b51ab491f5f</id>
-      <point x="5.2" y="0.5"/>
-      <text>2-2</text>
+      <id>9cdacd87-9c77-486c-8b1d-384d83d02418</id>
+      <name>L13.1</name>
+      <point x="3.7" y="2.55"/>
+      <text>VibPedGND (W13.1)</text>
       <font name="Dialog" size="11" style="0"/>
       <color hex="000000"/>
-      <horizontalAlignment>CENTER</horizontalAlignment>
+      <horizontalAlignment>RIGHT</horizontalAlignment>
       <verticalAlignment>CENTER</verticalAlignment>
-      <orientation>DEFAULT</orientation>
+      <orientation>_90</orientation>
     </diylc.misc.Label>
-    <diylc.connectivity.SolderPad>
-      <id>3b50fe7e-60cf-4563-9dbc-04e86b52b8ff</id>
-      <alphaPercent>
-        <value>100</value>
-      </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="cc6600"/>
-      <point x="6.3" y="2.5"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-    </diylc.connectivity.SolderPad>
     <diylc.misc.Label>
-      <id>ac9c68c4-a28d-4d4b-a820-51f4b1f07cc9</id>
-      <point x="6.3" y="2.4"/>
-      <text>3-7</text>
+      <id>a1b952e6-c4fb-485f-ae25-aa22b4a756b9</id>
+      <name>L13.2</name>
+      <point x="3.9" y="2.55"/>
+      <text>VibPedSig (W13.2)</text>
       <font name="Dialog" size="11" style="0"/>
       <color hex="000000"/>
-      <horizontalAlignment>CENTER</horizontalAlignment>
+      <horizontalAlignment>RIGHT</horizontalAlignment>
       <verticalAlignment>CENTER</verticalAlignment>
-      <orientation>DEFAULT</orientation>
+      <orientation>_90</orientation>
     </diylc.misc.Label>
-    <diylc.connectivity.SolderPad>
-      <id>c46ee29e-fc8f-4526-ae01-670a4630ddcd</id>
+    <diylc.connectivity.PCBTerminalBlock>
+      <id>73ccb4da-944e-4ac6-b723-668d9f3f6ef1</id>
+      <name>W14</name>
       <alphaPercent>
         <value>100</value>
       </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="cc6600"/>
-      <point x="7.0" y="0.6"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-    </diylc.connectivity.SolderPad>
+      <controlPoints>
+        <point x="4.1" y="2.8"/>
+        <point x="4.3" y="2.8"/>
+      </controlPoints>
+      <count>_2</count>
+      <orientation>_270</orientation>
+      <bodyColor hex="90ab66"/>
+      <borderColor hex="647747"/>
+      <pitch value="0.2" unit="in"/>
+      <width value="9.8" unit="mm"/>
+      <screwPosition>Center</screwPosition>
+    </diylc.connectivity.PCBTerminalBlock>
     <diylc.misc.Label>
-      <id>5cc6e146-c12a-4e97-a953-faeebe6d6cfe</id>
-      <point x="7.0" y="0.5"/>
-      <text>RevPotTop</text>
+      <id>8efdef93-c31b-48f3-9aec-8cc699f74865</id>
+      <name>L14.1</name>
+      <point x="4.1" y="2.55"/>
+      <text>6V6A (W14.1)</text>
       <font name="Dialog" size="11" style="0"/>
       <color hex="000000"/>
-      <horizontalAlignment>CENTER</horizontalAlignment>
+      <horizontalAlignment>RIGHT</horizontalAlignment>
       <verticalAlignment>CENTER</verticalAlignment>
-      <orientation>DEFAULT</orientation>
+      <orientation>_90</orientation>
     </diylc.misc.Label>
-    <diylc.connectivity.SolderPad>
-      <id>621af32a-e724-488d-bd71-a5ff5ec4c5e5</id>
-      <alphaPercent>
-        <value>100</value>
-      </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="cc6600"/>
-      <point x="3.0" y="0.6"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-    </diylc.connectivity.SolderPad>
     <diylc.misc.Label>
-      <id>eb817cae-562f-4f2e-a772-2dc7d9c9db3a</id>
-      <point x="3.0" y="0.5"/>
-      <text>SpeedPotTop</text>
+      <id>6cb99091-cba1-4afe-a4c1-40ff5f514574</id>
+      <name>L14.2</name>
+      <point x="4.3" y="2.55"/>
+      <text>6V6B (W14.2)</text>
       <font name="Dialog" size="11" style="0"/>
       <color hex="000000"/>
-      <horizontalAlignment>CENTER</horizontalAlignment>
+      <horizontalAlignment>RIGHT</horizontalAlignment>
       <verticalAlignment>CENTER</verticalAlignment>
-      <orientation>DEFAULT</orientation>
+      <orientation>_90</orientation>
     </diylc.misc.Label>
-    <diylc.connectivity.SolderPad>
-      <id>b2ab349e-f100-4680-8836-108ce17923ae</id>
+    <diylc.connectivity.PCBTerminalBlock>
+      <id>f24a3dd8-7972-40fa-9d8d-1542ba6b09ca</id>
+      <name>W15</name>
       <alphaPercent>
         <value>100</value>
       </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="cc6600"/>
-      <point x="3.2" y="2.5"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-    </diylc.connectivity.SolderPad>
+      <controlPoints>
+        <point x="4.6" y="2.8"/>
+        <point x="4.8" y="2.8"/>
+      </controlPoints>
+      <count>_2</count>
+      <orientation>_270</orientation>
+      <bodyColor hex="90ab66"/>
+      <borderColor hex="647747"/>
+      <pitch value="0.2" unit="in"/>
+      <width value="9.8" unit="mm"/>
+      <screwPosition>Center</screwPosition>
+    </diylc.connectivity.PCBTerminalBlock>
     <diylc.misc.Label>
-      <id>0ced2498-50ef-4010-a4a0-0380beb1798a</id>
-      <point x="3.2" y="2.4"/>
-      <text>4-7</text>
+      <id>81a3e963-e59e-4bb3-bd14-587c0797cda6</id>
+      <name>L15.1</name>
+      <point x="4.6" y="2.55"/>
+      <text>4-3 (W15.1)</text>
       <font name="Dialog" size="11" style="0"/>
       <color hex="000000"/>
-      <horizontalAlignment>CENTER</horizontalAlignment>
+      <horizontalAlignment>RIGHT</horizontalAlignment>
       <verticalAlignment>CENTER</verticalAlignment>
-      <orientation>DEFAULT</orientation>
+      <orientation>_90</orientation>
     </diylc.misc.Label>
-    <diylc.connectivity.SolderPad>
-      <id>7ec26100-4a74-42aa-80c8-c2a2e85848c3</id>
-      <alphaPercent>
-        <value>100</value>
-      </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="cc6600"/>
-      <point x="7.3" y="0.6"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-    </diylc.connectivity.SolderPad>
     <diylc.misc.Label>
-      <id>c2d9d3a5-66c5-479d-aead-07d746c8868a</id>
-      <point x="7.3" y="0.5"/>
-      <text>RevPotWiper</text>
+      <id>694ea236-5bce-43b2-b225-711dfd877209</id>
+      <name>L15.2</name>
+      <point x="4.8" y="2.55"/>
+      <text>4-1 (W15.2)</text>
       <font name="Dialog" size="11" style="0"/>
       <color hex="000000"/>
-      <horizontalAlignment>CENTER</horizontalAlignment>
+      <horizontalAlignment>RIGHT</horizontalAlignment>
       <verticalAlignment>CENTER</verticalAlignment>
-      <orientation>DEFAULT</orientation>
+      <orientation>_90</orientation>
     </diylc.misc.Label>
-    <diylc.connectivity.SolderPad>
-      <id>ece12f49-42b5-455b-9dab-0e8eff9a3911</id>
+    <diylc.connectivity.PCBTerminalBlock>
+      <id>6d1547a1-59ac-4ecd-8c98-f3d154a76e83</id>
+      <name>W16</name>
       <alphaPercent>
         <value>100</value>
       </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="cc6600"/>
-      <point x="5.4" y="0.6"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-    </diylc.connectivity.SolderPad>
+      <controlPoints>
+        <point x="5.2" y="2.8"/>
+        <point x="5.4" y="2.8"/>
+      </controlPoints>
+      <count>_2</count>
+      <orientation>_270</orientation>
+      <bodyColor hex="90ab66"/>
+      <borderColor hex="647747"/>
+      <pitch value="0.2" unit="in"/>
+      <width value="9.8" unit="mm"/>
+      <screwPosition>Center</screwPosition>
+    </diylc.connectivity.PCBTerminalBlock>
     <diylc.misc.Label>
-      <id>02099706-f97b-4df1-9b53-055904d96f60</id>
-      <point x="5.4" y="0.5"/>
-      <text>2-8</text>
+      <id>09d60a42-c1d5-46a7-bd3f-4b0dff3d04bd</id>
+      <name>L16.1</name>
+      <point x="5.2" y="2.55"/>
+      <text>ToRevTX (W16.1)</text>
       <font name="Dialog" size="11" style="0"/>
       <color hex="000000"/>
-      <horizontalAlignment>CENTER</horizontalAlignment>
+      <horizontalAlignment>RIGHT</horizontalAlignment>
       <verticalAlignment>CENTER</verticalAlignment>
-      <orientation>DEFAULT</orientation>
+      <orientation>_90</orientation>
     </diylc.misc.Label>
-    <diylc.connectivity.SolderPad>
-      <id>7b37bc1b-1fbf-41c1-b9d1-9a7a8e966663</id>
-      <alphaPercent>
-        <value>100</value>
-      </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="cc6600"/>
-      <point x="6.1" y="2.5"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-    </diylc.connectivity.SolderPad>
     <diylc.misc.Label>
-      <id>71201389-bb42-432f-9533-21b6fa54ddf9</id>
-      <point x="6.1" y="2.4"/>
-      <text>3-8</text>
+      <id>81d6506a-6476-4909-a17c-b94760ed019b</id>
+      <name>L16.2</name>
+      <point x="5.4" y="2.55"/>
+      <text>NC (W16.2)</text>
       <font name="Dialog" size="11" style="0"/>
       <color hex="000000"/>
-      <horizontalAlignment>CENTER</horizontalAlignment>
+      <horizontalAlignment>RIGHT</horizontalAlignment>
       <verticalAlignment>CENTER</verticalAlignment>
-      <orientation>DEFAULT</orientation>
+      <orientation>_90</orientation>
     </diylc.misc.Label>
-    <diylc.connectivity.SolderPad>
-      <id>230fab08-e662-444b-92d5-3a1e7fec05c0</id>
+    <diylc.connectivity.PCBTerminalBlock>
+      <id>08bb5602-16f0-4833-827a-00de7427c687</id>
+      <name>W17</name>
       <alphaPercent>
         <value>100</value>
       </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="cc6600"/>
-      <point x="6.8" y="0.6"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-    </diylc.connectivity.SolderPad>
+      <controlPoints>
+        <point x="6.1" y="2.8"/>
+        <point x="6.3" y="2.8"/>
+        <point x="6.5" y="2.8"/>
+      </controlPoints>
+      <count>_3</count>
+      <orientation>_270</orientation>
+      <bodyColor hex="90ab66"/>
+      <borderColor hex="647747"/>
+      <pitch value="0.2" unit="in"/>
+      <width value="9.8" unit="mm"/>
+      <screwPosition>Center</screwPosition>
+    </diylc.connectivity.PCBTerminalBlock>
     <diylc.misc.Label>
-      <id>f5ddb2eb-8b08-4528-be05-be726f1e6aa7</id>
-      <point x="6.8" y="0.5"/>
-      <text>RevPotBot</text>
+      <id>8eb9867b-4f41-483a-b10a-63f5142cb90b</id>
+      <name>L17.1</name>
+      <point x="6.1" y="2.55"/>
+      <text>3-8 (W17.1)</text>
       <font name="Dialog" size="11" style="0"/>
       <color hex="000000"/>
-      <horizontalAlignment>CENTER</horizontalAlignment>
+      <horizontalAlignment>RIGHT</horizontalAlignment>
       <verticalAlignment>CENTER</verticalAlignment>
-      <orientation>DEFAULT</orientation>
+      <orientation>_90</orientation>
     </diylc.misc.Label>
-    <diylc.connectivity.SolderPad>
-      <id>e89c0913-28d7-4e66-8fed-6589c5772d5a</id>
-      <alphaPercent>
-        <value>100</value>
-      </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="cc6600"/>
-      <point x="3.3" y="0.6"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-    </diylc.connectivity.SolderPad>
     <diylc.misc.Label>
-      <id>8add4b86-3d0f-490e-bc76-8e0aaf8fdfdd</id>
-      <point x="3.3" y="0.5"/>
-      <text>SpeedPotBot</text>
+      <id>e07f8745-cd7d-44a2-b218-7c648e04f9bf</id>
+      <name>L17.2</name>
+      <point x="6.3" y="2.55"/>
+      <text>3-7 (W17.2)</text>
       <font name="Dialog" size="11" style="0"/>
       <color hex="000000"/>
-      <horizontalAlignment>CENTER</horizontalAlignment>
+      <horizontalAlignment>RIGHT</horizontalAlignment>
       <verticalAlignment>CENTER</verticalAlignment>
-      <orientation>DEFAULT</orientation>
+      <orientation>_90</orientation>
     </diylc.misc.Label>
-    <diylc.connectivity.SolderPad>
-      <id>211c7d54-e293-4416-ae60-f00cf78110d3</id>
-      <alphaPercent>
-        <value>100</value>
-      </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="cc6600"/>
-      <point x="3.5" y="2.5"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-    </diylc.connectivity.SolderPad>
     <diylc.misc.Label>
-      <id>60fa66db-3572-4e84-8bc6-ce322e8690e3</id>
-      <point x="3.5" y="2.4"/>
-      <text>4-8</text>
+      <id>1d375cdb-10ab-40d3-a611-e19c12486178</id>
+      <name>L17.3</name>
+      <point x="6.5" y="2.55"/>
+      <text>3-6 (W17.3)</text>
       <font name="Dialog" size="11" style="0"/>
       <color hex="000000"/>
-      <horizontalAlignment>CENTER</horizontalAlignment>
+      <horizontalAlignment>RIGHT</horizontalAlignment>
       <verticalAlignment>CENTER</verticalAlignment>
-      <orientation>DEFAULT</orientation>
+      <orientation>_90</orientation>
     </diylc.misc.Label>
-    <diylc.connectivity.SolderPad>
-      <id>8aa4c1e4-8cba-4b8d-9dc9-ca1bc3cd7eab</id>
+    <diylc.connectivity.PCBTerminalBlock>
+      <id>244eeee0-4585-4afb-9068-778c254ad3f6</id>
+      <name>W18</name>
       <alphaPercent>
         <value>100</value>
       </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="cc6600"/>
-      <point x="0.7" y="2.5"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-    </diylc.connectivity.SolderPad>
+      <controlPoints>
+        <point x="6.8" y="2.8"/>
+        <point x="7.0" y="2.8"/>
+      </controlPoints>
+      <count>_2</count>
+      <orientation>_270</orientation>
+      <bodyColor hex="90ab66"/>
+      <borderColor hex="647747"/>
+      <pitch value="0.2" unit="in"/>
+      <width value="9.8" unit="mm"/>
+      <screwPosition>Center</screwPosition>
+    </diylc.connectivity.PCBTerminalBlock>
     <diylc.misc.Label>
-      <id>f9917143-5229-4d7d-a049-aa14210b4b10</id>
-      <point x="0.7" y="2.4"/>
-      <text>ACBiasIn</text>
+      <id>51bbc061-78d5-472f-814d-a5dd529a21ff</id>
+      <name>L18.1</name>
+      <point x="6.8" y="2.55"/>
+      <text>4-2stop (W18.1)</text>
       <font name="Dialog" size="11" style="0"/>
       <color hex="000000"/>
-      <horizontalAlignment>CENTER</horizontalAlignment>
+      <horizontalAlignment>RIGHT</horizontalAlignment>
       <verticalAlignment>CENTER</verticalAlignment>
-      <orientation>DEFAULT</orientation>
+      <orientation>_90</orientation>
     </diylc.misc.Label>
-    <diylc.connectivity.SolderPad>
-      <id>27b2c7a4-f497-42ef-b988-822ced4a3b94</id>
-      <alphaPercent>
-        <value>100</value>
-      </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="cc6600"/>
-      <point x="2.4" y="2.5"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-    </diylc.connectivity.SolderPad>
     <diylc.misc.Label>
-      <id>e4ca2b31-4840-426a-998d-8fdb8484028f</id>
-      <point x="2.4" y="2.4"/>
-      <text>BToCapCan</text>
+      <id>f6cfb693-0353-4bba-b880-99935585efb3</id>
+      <name>L18.2</name>
+      <point x="7.0" y="2.55"/>
+      <text>GNDD (W18.2)</text>
       <font name="Dialog" size="11" style="0"/>
       <color hex="000000"/>
-      <horizontalAlignment>CENTER</horizontalAlignment>
+      <horizontalAlignment>RIGHT</horizontalAlignment>
       <verticalAlignment>CENTER</verticalAlignment>
-      <orientation>DEFAULT</orientation>
+      <orientation>_90</orientation>
     </diylc.misc.Label>
-    <diylc.connectivity.SolderPad>
-      <id>4ab17811-f493-45a5-b703-38e5ac349dd7</id>
+    <diylc.connectivity.PCBTerminalBlock>
+      <id>4e3dcffb-0ee8-45e3-b955-118fbd3050d3</id>
+      <name>W19</name>
       <alphaPercent>
         <value>100</value>
       </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="cc6600"/>
-      <point x="1.5" y="2.5"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-    </diylc.connectivity.SolderPad>
+      <controlPoints>
+        <point x="7.2" y="2.8"/>
+        <point x="7.4" y="2.8"/>
+      </controlPoints>
+      <count>_2</count>
+      <orientation>_270</orientation>
+      <bodyColor hex="90ab66"/>
+      <borderColor hex="647747"/>
+      <pitch value="0.2" unit="in"/>
+      <width value="9.8" unit="mm"/>
+      <screwPosition>Center</screwPosition>
+    </diylc.connectivity.PCBTerminalBlock>
     <diylc.misc.Label>
-      <id>d331b8ea-55ad-4071-811c-d6f941cd3110</id>
-      <point x="1.5" y="2.4"/>
-      <text>AToCapCan</text>
+      <id>e972716d-6cfb-4091-9207-6f40eca2894d</id>
+      <name>L19.1</name>
+      <point x="7.2" y="2.55"/>
+      <text>RevPedalGND (W19.1)</text>
       <font name="Dialog" size="11" style="0"/>
       <color hex="000000"/>
-      <horizontalAlignment>CENTER</horizontalAlignment>
+      <horizontalAlignment>RIGHT</horizontalAlignment>
       <verticalAlignment>CENTER</verticalAlignment>
-      <orientation>DEFAULT</orientation>
+      <orientation>_90</orientation>
     </diylc.misc.Label>
-    <diylc.connectivity.SolderPad>
-      <id>0220c5ef-1763-4aa6-aaec-e5c705fee9e3</id>
-      <alphaPercent>
-        <value>100</value>
-      </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="cc6600"/>
-      <point x="3.7" y="2.5"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-    </diylc.connectivity.SolderPad>
     <diylc.misc.Label>
-      <id>0bbe379a-6a80-454e-b507-4ec20dbddf4a</id>
-      <point x="3.7" y="2.4"/>
-      <text>VibPedGND</text>
+      <id>0122dd65-97d0-43c6-97a2-95e737d47144</id>
+      <name>L19.2</name>
+      <point x="7.4" y="2.55"/>
+      <text>RevProtectorGND (W19.2)</text>
       <font name="Dialog" size="11" style="0"/>
       <color hex="000000"/>
-      <horizontalAlignment>CENTER</horizontalAlignment>
+      <horizontalAlignment>RIGHT</horizontalAlignment>
       <verticalAlignment>CENTER</verticalAlignment>
-      <orientation>DEFAULT</orientation>
+      <orientation>_90</orientation>
     </diylc.misc.Label>
-    <diylc.connectivity.SolderPad>
-      <id>ed20e76e-ac5b-43a9-b7db-56768dacccef</id>
+    <diylc.connectivity.PCBTerminalBlock>
+      <id>51f2f79d-02bd-4366-a972-ba601cfce17b</id>
+      <name>W20</name>
       <alphaPercent>
         <value>100</value>
       </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="cc6600"/>
-      <point x="7.1" y="2.5"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-    </diylc.connectivity.SolderPad>
+      <controlPoints>
+        <point x="7.9" y="2.8"/>
+        <point x="8.1" y="2.8"/>
+        <point x="8.3" y="2.8"/>
+      </controlPoints>
+      <count>_3</count>
+      <orientation>_270</orientation>
+      <bodyColor hex="90ab66"/>
+      <borderColor hex="647747"/>
+      <pitch value="0.2" unit="in"/>
+      <width value="9.8" unit="mm"/>
+      <screwPosition>Center</screwPosition>
+    </diylc.connectivity.PCBTerminalBlock>
     <diylc.misc.Label>
-      <id>f3213866-8859-45c9-a167-9b8ba95fa6d1</id>
-      <point x="7.1" y="2.4"/>
-      <text>RevPedalGND</text>
+      <id>6384ad8d-42df-4555-a09a-13dfa7da005e</id>
+      <name>L20.1</name>
+      <point x="7.9" y="2.55"/>
+      <text>3-1 (W20.1)</text>
       <font name="Dialog" size="11" style="0"/>
       <color hex="000000"/>
-      <horizontalAlignment>CENTER</horizontalAlignment>
+      <horizontalAlignment>RIGHT</horizontalAlignment>
       <verticalAlignment>CENTER</verticalAlignment>
-      <orientation>DEFAULT</orientation>
+      <orientation>_90</orientation>
     </diylc.misc.Label>
-    <diylc.connectivity.SolderPad>
-      <id>e05cbc9e-dd0f-4f98-9dc1-d01e5ff7fadf</id>
-      <alphaPercent>
-        <value>100</value>
-      </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="cc6600"/>
-      <point x="0.7" y="0.6"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-    </diylc.connectivity.SolderPad>
     <diylc.misc.Label>
-      <id>e1364534-95b2-4407-b1f8-820672fbeccb</id>
-      <point x="0.7" y="0.5"/>
-      <text>GNDToCapCan</text>
+      <id>bd848c41-99a7-47d0-97e3-19a08327a078</id>
+      <name>L20.2</name>
+      <point x="8.1" y="2.55"/>
+      <text>3-2 (W20.2)</text>
       <font name="Dialog" size="11" style="0"/>
       <color hex="000000"/>
-      <horizontalAlignment>CENTER</horizontalAlignment>
+      <horizontalAlignment>RIGHT</horizontalAlignment>
       <verticalAlignment>CENTER</verticalAlignment>
-      <orientation>DEFAULT</orientation>
+      <orientation>_90</orientation>
     </diylc.misc.Label>
-    <diylc.connectivity.SolderPad>
-      <id>dfadbd42-0e0d-41c1-9057-367659f510b9</id>
-      <alphaPercent>
-        <value>100</value>
-      </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="cc6600"/>
-      <point x="1.9" y="2.5"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-    </diylc.connectivity.SolderPad>
     <diylc.misc.Label>
-      <id>5b29d3d4-3c4f-4734-aaae-da115e8c55d3</id>
-      <point x="1.9" y="2.4"/>
-      <text>CToCapCan</text>
+      <id>d8389151-fe25-40c4-8709-cd202f5d69d1</id>
+      <name>L20.3</name>
+      <point x="8.3" y="2.55"/>
+      <text>3-3 (W20.3)</text>
       <font name="Dialog" size="11" style="0"/>
       <color hex="000000"/>
-      <horizontalAlignment>CENTER</horizontalAlignment>
+      <horizontalAlignment>RIGHT</horizontalAlignment>
       <verticalAlignment>CENTER</verticalAlignment>
-      <orientation>DEFAULT</orientation>
+      <orientation>_90</orientation>
     </diylc.misc.Label>
-    <diylc.connectivity.SolderPad>
-      <id>07af66e9-2d69-408d-8814-53f5e4f44706</id>
+    <diylc.connectivity.PCBTerminalBlock>
+      <id>b0835cd1-7c6d-470b-a3d7-634e238f455a</id>
+      <name>W21</name>
       <alphaPercent>
         <value>100</value>
       </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="cc6600"/>
-      <point x="3.9" y="2.5"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-    </diylc.connectivity.SolderPad>
+      <controlPoints>
+        <point x="8.5" y="2.8"/>
+        <point x="8.7" y="2.8"/>
+      </controlPoints>
+      <count>_2</count>
+      <orientation>_270</orientation>
+      <bodyColor hex="90ab66"/>
+      <borderColor hex="647747"/>
+      <pitch value="0.2" unit="in"/>
+      <width value="9.8" unit="mm"/>
+      <screwPosition>Center</screwPosition>
+    </diylc.connectivity.PCBTerminalBlock>
     <diylc.misc.Label>
-      <id>29470141-ee1a-4de2-9b4c-3f5c03a4762b</id>
-      <point x="3.9" y="2.4"/>
-      <text>VibPedSig</text>
+      <id>6e0e4ef5-6372-42e5-b325-d573739eb340</id>
+      <name>L21.1</name>
+      <point x="8.5" y="2.55"/>
+      <text>Spk GND (W21.1)</text>
       <font name="Dialog" size="11" style="0"/>
       <color hex="000000"/>
-      <horizontalAlignment>CENTER</horizontalAlignment>
+      <horizontalAlignment>RIGHT</horizontalAlignment>
       <verticalAlignment>CENTER</verticalAlignment>
-      <orientation>DEFAULT</orientation>
+      <orientation>_90</orientation>
+    </diylc.misc.Label>
+    <diylc.misc.Label>
+      <id>cc25a646-4471-4e92-851c-217aeb3a54ce</id>
+      <name>L21.2</name>
+      <point x="8.7" y="2.55"/>
+      <text>NFBin (W21.2)</text>
+      <font name="Dialog" size="11" style="0"/>
+      <color hex="000000"/>
+      <horizontalAlignment>RIGHT</horizontalAlignment>
+      <verticalAlignment>CENTER</verticalAlignment>
+      <orientation>_90</orientation>
+    </diylc.misc.Label>
+    <diylc.connectivity.PCBTerminalBlock>
+      <id>c63bbd14-2d21-4c2d-9ef9-10aa4758ee80</id>
+      <name>W22</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <controlPoints>
+        <point x="9.8" y="2.8"/>
+        <point x="10.0" y="2.8"/>
+      </controlPoints>
+      <count>_2</count>
+      <orientation>_270</orientation>
+      <bodyColor hex="90ab66"/>
+      <borderColor hex="647747"/>
+      <pitch value="0.2" unit="in"/>
+      <width value="9.8" unit="mm"/>
+      <screwPosition>Center</screwPosition>
+    </diylc.connectivity.PCBTerminalBlock>
+    <diylc.misc.Label>
+      <id>760d0356-1611-4a10-bcf9-9f8bb1d321de</id>
+      <name>L22.1</name>
+      <point x="9.8" y="2.55"/>
+      <text>1-8 (W22.1)</text>
+      <font name="Dialog" size="11" style="0"/>
+      <color hex="000000"/>
+      <horizontalAlignment>RIGHT</horizontalAlignment>
+      <verticalAlignment>CENTER</verticalAlignment>
+      <orientation>_90</orientation>
+    </diylc.misc.Label>
+    <diylc.misc.Label>
+      <id>43c92a4e-d162-4a0b-a976-ed3224af5aa9</id>
+      <name>L22.2</name>
+      <point x="10.0" y="2.55"/>
+      <text>1-6 (W22.2)</text>
+      <font name="Dialog" size="11" style="0"/>
+      <color hex="000000"/>
+      <horizontalAlignment>RIGHT</horizontalAlignment>
+      <verticalAlignment>CENTER</verticalAlignment>
+      <orientation>_90</orientation>
+    </diylc.misc.Label>
+    <diylc.connectivity.PCBTerminalBlock>
+      <id>381029e0-9615-42dd-93dc-9ee1bd6bc3e6</id>
+      <name>W23</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <controlPoints>
+        <point x="10.4" y="2.8"/>
+        <point x="10.6" y="2.8"/>
+      </controlPoints>
+      <count>_2</count>
+      <orientation>_270</orientation>
+      <bodyColor hex="90ab66"/>
+      <borderColor hex="647747"/>
+      <pitch value="0.2" unit="in"/>
+      <width value="9.8" unit="mm"/>
+      <screwPosition>Center</screwPosition>
+    </diylc.connectivity.PCBTerminalBlock>
+    <diylc.misc.Label>
+      <id>3816d29b-6a68-454b-a9ca-cfaf8f4bc756</id>
+      <name>L23.1</name>
+      <point x="10.4" y="2.55"/>
+      <text>1-1 (W23.1)</text>
+      <font name="Dialog" size="11" style="0"/>
+      <color hex="000000"/>
+      <horizontalAlignment>RIGHT</horizontalAlignment>
+      <verticalAlignment>CENTER</verticalAlignment>
+      <orientation>_90</orientation>
+    </diylc.misc.Label>
+    <diylc.misc.Label>
+      <id>6c34c0d2-dc54-414d-a345-de8d240ac27e</id>
+      <name>L23.2</name>
+      <point x="10.6" y="2.55"/>
+      <text>1-3 (W23.2)</text>
+      <font name="Dialog" size="11" style="0"/>
+      <color hex="000000"/>
+      <horizontalAlignment>RIGHT</horizontalAlignment>
+      <verticalAlignment>CENTER</verticalAlignment>
+      <orientation>_90</orientation>
     </diylc.misc.Label>
   </components>
   <groups/>
-  <groupsEx>
-    <group>
-      <componentIds>
-        <uuid>14c0e742-2250-41d6-bb04-91c929bf9476</uuid>
-        <uuid>83a352ec-5031-4d2c-b459-d4dd48c39315</uuid>
-        <uuid>a97d093c-19ad-46e9-b1d1-29bb3f367d58</uuid>
-        <uuid>736807b1-37e6-418f-bec2-9a43832dca98</uuid>
-        <uuid>35df0cff-9448-4da4-ad07-e16fbcb7d996</uuid>
-        <uuid>22917bcf-f92d-4550-a5e9-04cc423f83b1</uuid>
-        <uuid>f11da76c-c084-4396-aa87-b0df91f66946</uuid>
-        <uuid>ed8fa07c-3690-4db1-9e31-d8687305d785</uuid>
-        <uuid>c5545824-be04-495d-b202-821a0bb2cb0f</uuid>
-        <uuid>e4ca2b31-4840-426a-998d-8fdb8484028f</uuid>
-        <uuid>7b37bc1b-1fbf-41c1-b9d1-9a7a8e966663</uuid>
-        <uuid>da8f0739-cdcd-4627-960b-2b51ab491f5f</uuid>
-        <uuid>0ced2498-50ef-4010-a4a0-0380beb1798a</uuid>
-        <uuid>4ab17811-f493-45a5-b703-38e5ac349dd7</uuid>
-        <uuid>b8a6f599-48d7-4fd3-a1cf-58bf3668f3b0</uuid>
-        <uuid>5cc6e146-c12a-4e97-a953-faeebe6d6cfe</uuid>
-        <uuid>27b2c7a4-f497-42ef-b988-822ced4a3b94</uuid>
-        <uuid>bc6a71f5-7eb1-4895-81ac-a0a90d92dcb9</uuid>
-        <uuid>05767df2-d006-4e06-bf3c-a69a57596d63</uuid>
-        <uuid>f3c377fb-2fdb-44c1-a23d-d3f7f0fd9e0c</uuid>
-        <uuid>c2d9d3a5-66c5-479d-aead-07d746c8868a</uuid>
-        <uuid>3e0e1b4d-3778-4189-bf61-54917da9354b</uuid>
-        <uuid>f722337a-4aa9-4bfa-a5f9-e27a2fc7166e</uuid>
-        <uuid>e05cbc9e-dd0f-4f98-9dc1-d01e5ff7fadf</uuid>
-        <uuid>bd8a2919-1097-4143-85cd-e61c28212e13</uuid>
-        <uuid>a6b427a3-d603-4c6e-8f6c-90dd1694a37a</uuid>
-        <uuid>9a8e48de-1b83-49f0-a801-ec45868a77c5</uuid>
-        <uuid>60e26d70-fbf0-4f40-bd42-7c7c28b05904</uuid>
-        <uuid>037ded25-16d9-4d28-a7a4-c445a345c2a7</uuid>
-        <uuid>ef530f15-42e6-4565-9d5c-45202a4d11df</uuid>
-        <uuid>c46ee29e-fc8f-4526-ae01-670a4630ddcd</uuid>
-        <uuid>9cba77b0-e3b2-4ff3-ae5a-83d3058e60fc</uuid>
-        <uuid>7890fa7d-7122-4d5d-94a4-753242b5e900</uuid>
-        <uuid>07af66e9-2d69-408d-8814-53f5e4f44706</uuid>
-        <uuid>34c80229-6a65-4d10-9786-ece99088e7c0</uuid>
-        <uuid>f237629d-5f20-4293-9f3a-9bd2af920d57</uuid>
-        <uuid>f3213866-8859-45c9-a167-9b8ba95fa6d1</uuid>
-        <uuid>621af32a-e724-488d-bd71-a5ff5ec4c5e5</uuid>
-        <uuid>b76965f2-fa15-4683-9e1a-5747c7c22b24</uuid>
-        <uuid>02099706-f97b-4df1-9b53-055904d96f60</uuid>
-        <uuid>f1c10f96-60c6-40ac-ae0a-e2e6082b5fc0</uuid>
-        <uuid>96393b0f-e537-46b5-aba6-915959e8859f</uuid>
-        <uuid>962f0668-7905-4a0c-80db-173b0e2a88b8</uuid>
-        <uuid>0220c5ef-1763-4aa6-aaec-e5c705fee9e3</uuid>
-        <uuid>d331b8ea-55ad-4071-811c-d6f941cd3110</uuid>
-        <uuid>f9917143-5229-4d7d-a049-aa14210b4b10</uuid>
-        <uuid>b50079a3-2199-43e5-a839-706a2a286ae5</uuid>
-        <uuid>ee714b5f-8a78-450b-98af-0a85cece2f78</uuid>
-        <uuid>8aa4c1e4-8cba-4b8d-9dc9-ca1bc3cd7eab</uuid>
-        <uuid>a779e602-1bfb-4bcb-9250-bfcc87a53a37</uuid>
-        <uuid>60fa66db-3572-4e84-8bc6-ce322e8690e3</uuid>
-        <uuid>3f8b1f26-4780-433b-a970-a3b6d780ab98</uuid>
-        <uuid>230fab08-e662-444b-92d5-3a1e7fec05c0</uuid>
-        <uuid>02253d7c-fbb6-483e-97f9-9a409e1bb0b9</uuid>
-        <uuid>9aa1adfd-94ae-423f-a31c-86e4f869e696</uuid>
-        <uuid>dfadbd42-0e0d-41c1-9057-367659f510b9</uuid>
-        <uuid>10fca74f-eabc-4414-9e58-daba7129ec1f</uuid>
-        <uuid>83555b8b-f7ea-4a06-bc5d-df29e8700079</uuid>
-        <uuid>70af1df0-4bd8-4c25-99f1-5af8cdd40fae</uuid>
-        <uuid>ed20e76e-ac5b-43a9-b7db-56768dacccef</uuid>
-        <uuid>f90e555e-8206-48d3-8107-c9f521bc7b98</uuid>
-        <uuid>ad7afd5c-6760-4322-87c2-26b9d59f3157</uuid>
-        <uuid>4f20c466-86a3-4546-b525-b0ce5e32d7ad</uuid>
-        <uuid>1a38db4a-7662-4f30-be0d-ac8b49784a06</uuid>
-        <uuid>f5ddb2eb-8b08-4528-be05-be726f1e6aa7</uuid>
-        <uuid>0bbe379a-6a80-454e-b507-4ec20dbddf4a</uuid>
-        <uuid>b2ab349e-f100-4680-8836-108ce17923ae</uuid>
-        <uuid>e2cc13ab-9d31-4c6f-a013-7561067b1ed0</uuid>
-        <uuid>29470141-ee1a-4de2-9b4c-3f5c03a4762b</uuid>
-        <uuid>9740e646-8258-40e8-b767-2a31235159d2</uuid>
-        <uuid>b0d9f0c3-91a6-4906-9ec4-c28acbc630d6</uuid>
-        <uuid>5199f80f-eb6f-4d0a-883f-ad74df5ae107</uuid>
-        <uuid>5b29d3d4-3c4f-4734-aaae-da115e8c55d3</uuid>
-        <uuid>964eba3b-a281-47a1-85de-aab4b61044c7</uuid>
-        <uuid>ece12f49-42b5-455b-9dab-0e8eff9a3911</uuid>
-        <uuid>eb817cae-562f-4f2e-a772-2dc7d9c9db3a</uuid>
-        <uuid>fac1f2ee-3d49-4332-8a92-1e2c8315fe13</uuid>
-        <uuid>71201389-bb42-432f-9533-21b6fa54ddf9</uuid>
-        <uuid>7ec26100-4a74-42aa-80c8-c2a2e85848c3</uuid>
-        <uuid>bbadbadd-3674-4df4-9299-b6760fc4c035</uuid>
-        <uuid>211c7d54-e293-4416-ae60-f00cf78110d3</uuid>
-        <uuid>473396f6-a682-49c7-a8d6-0af7a3f9bcab</uuid>
-        <uuid>ac9c68c4-a28d-4d4b-a820-51f4b1f07cc9</uuid>
-        <uuid>8add4b86-3d0f-490e-bc76-8e0aaf8fdfdd</uuid>
-        <uuid>736fe753-9c00-4507-a188-09f87dff1342</uuid>
-        <uuid>53fedbc6-982a-41a3-9fc6-a77b1d901deb</uuid>
-        <uuid>e89c0913-28d7-4e66-8fed-6589c5772d5a</uuid>
-        <uuid>3bef00dd-6f45-4c93-a0e0-ff4af021a896</uuid>
-        <uuid>e1364534-95b2-4407-b1f8-820672fbeccb</uuid>
-        <uuid>3b50fe7e-60cf-4563-9dbc-04e86b52b8ff</uuid>
-        <uuid>215a595d-6671-4cfd-ab3c-ac3cbcda87ad</uuid>
-        <uuid>67ff9b16-c871-4d95-b53d-b31eabe80f38</uuid>
-        <uuid>6c0bb55d-2a44-4b60-a0ad-ab5b8e028bf8</uuid>
-      </componentIds>
-      <name>PCB</name>
-    </group>
-  </groupsEx>
+  <groupsEx/>
   <lockedLayers/>
   <lockedComponents/>
   <hiddenLayers/>
