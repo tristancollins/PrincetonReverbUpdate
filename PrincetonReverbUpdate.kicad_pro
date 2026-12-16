@@ -518,8 +518,21 @@
         "wire_width": 6
       },
       {
+        "bus_width": 12,
+        "clearance": 1.25,
+        "line_style": 0,
+        "name": "B+300",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 1.0,
+        "tuning_profile": "",
+        "via_diameter": 1.2,
+        "wire_width": 6
+      },
+      {
         "bus_width": 18,
-        "clearance": 2.0,
+        "clearance": 2.5,
         "line_style": 0,
         "name": "HV",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
@@ -560,8 +573,36 @@
     },
     "netclass_patterns": [
       {
-        "netclass": "HV",
-        "pattern": ""
+        "netclass": "B+300",
+        "pattern": "Net-(C3-Pad1)"
+      },
+      {
+        "netclass": "B+300",
+        "pattern": "Net-(C4-Pad1)"
+      },
+      {
+        "netclass": "B+300",
+        "pattern": "Net-(C8-Pad1)"
+      },
+      {
+        "netclass": "B+300",
+        "pattern": "Net-(C11-Pad1)"
+      },
+      {
+        "netclass": "B+300",
+        "pattern": "Net-(C14-Pad2)"
+      },
+      {
+        "netclass": "B+300",
+        "pattern": "Net-(C21-Pad2)"
+      },
+      {
+        "netclass": "B+300",
+        "pattern": "Net-(C17-Pad1)"
+      },
+      {
+        "netclass": "B+300",
+        "pattern": "Net-(C19-Pad1)"
       }
     ]
   },
@@ -735,7 +776,7 @@
         "uuid": "c97fe961-eaac-4315-a6d8-42e040059404"
       }
     ],
-    "used_designators": "D5,R47,R49,W45-46",
+    "used_designators": "D5,R47,R49,W24,W45-46",
     "variants": []
   },
   "sheets": [

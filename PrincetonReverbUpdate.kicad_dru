@@ -1,0 +1,22 @@
+(version 1)
+# Clearance by voltage difference (IPC-2221B table 6-1, B2: external, uncoated)
+#   31-150 V: 0.6 mm   151-300 V: 1.25 mm   301-500 V: 2.5 mm
+# Netclasses carry the worst case (to ground/bias). These relax it where two
+# nets sit close in voltage. Later rules win.
+(rule "HV supply to HV supply"
+  (condition "A.hasNetclass('HV') && B.hasNetclass('HV')")
+  (constraint clearance (min 0.6mm)))
+(rule "HV supply to B+300"
+  (condition "A.hasNetclass('HV') && B.hasNetclass('B+300')")
+  (constraint clearance (min 1.25mm)))
+(rule "B+300 to B+300"
+  (condition "A.hasNetclass('B+300') && B.hasNetclass('B+300')")
+  (constraint clearance (min 0.6mm)))
+(rule "W16 NC pin (floating)"
+  (condition "A.NetName == 'unconnected-(W16-Pad2)' || B.NetName == 'unconnected-(W16-Pad2)'")
+  (constraint clearance (min 0.4mm)))
+# The schematic flags the AC bias feed (R37 / W10.1, ~70 V peak) as HV.
+# It only needs the 51-100 V spacing.
+(rule "AC bias feed"
+  (condition "A.NetName == 'Net-(R37-Pad1)' || B.NetName == 'Net-(R37-Pad1)'")
+  (constraint clearance (min 0.6mm)))
