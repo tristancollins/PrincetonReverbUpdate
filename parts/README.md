@@ -3,6 +3,7 @@
 Written 2026-12-16. Use it to check your own stock before ordering. Nothing has been ordered or put in a basket.
 
 - [princeton-mouser-order.csv](princeton-mouser-order.csv): 27 lines, £59.73 including spares. Stock and prices were checked on 2026-12-15.
+- [princeton-farnell-order.csv](princeton-farnell-order.csv): UK-stock alternative to the Mouser order, 21 lines, £46.67 ex VAT including spares. It leaves out the parts already in stock (ticked below). Stock and prices were checked on 2026-12-16, counting Farnell's UK warehouse only. C6 isn't in it either, because Farnell doesn't hold it in the UK. Use this or the Mouser file, not both.
 - [princeton-modulus-order.csv](princeton-modulus-order.csv): 10 lines, about £16.18 at the "from" prices on the Modulus website.
 
 Together they cover all 91 fitted parts on the board, once each. Off-board parts are listed at the end but aren't in either order. "Need" is the number the board takes. The Mouser file orders a few more of the cheap parts.
@@ -62,12 +63,12 @@ Using what you have:
 |---|---|---|---|---|
 |  | 3 | 22u 450V 105C 12000h electrolytic 12.5x25 | C18 C23 C25 | 647-UCY2W220MHD |
 |  | 7 | 22u 63V 105C electrolytic | C1 C2 C7 C9 C12 C24 C29 | 232-63YXJ22M5X11 |
-|  | 2 | UF4007 | D1 D5 | 512-UF4007 |
-|  | 1 | Red 5mm LED | D2 | 604-WP7113ID |
+| ✓ | 2 | UF4007 | D1 D5 | 512-UF4007 |
+| ✓ | 1 | Red 5mm LED | D2 | 604-WP7113ID |
 |  | 1 | 20k 25-turn trimmer | RV7 | 652-3296W-1-203LF |
-|  | 1 | Test point red | TP1 | 534-5005 |
-|  | 1 | Test point black | TP2 | 534-5006 |
-|  | 15 | 2-way 5.08mm terminal block | W1 W3 W4 W5 W9 W10 W13 W14 W15 W16 W18 W19 W21 W22 W23 | 651-1715721 |
+| ✓ | 1 | Test point red | TP1 | 534-5005 |
+| ✓ | 1 | Test point black | TP2 | 534-5006 |
+| ✓ | 15 | 2-way 5.08mm terminal block | W1 W3 W4 W5 W9 W10 W13 W14 W15 W16 W18 W19 W21 W22 W23 | 651-1715721 |
 |  | 7 | 3-way 5.08mm terminal block | W2 W6 W7 W11 W12 W17 W20 | 651-1715734 |
 
 - **C18, C23, C25:** 450 V, 12.5 mm diameter, 5 mm lead pitch. 450 V is acceptable because the rectifier is a slow-warming GZ34.
