@@ -75,7 +75,7 @@ Using what you have:
 - **RV7:** 20k, not 25k. With R37 at 82k, 25k could put about 62 V on C24 at high mains.
 - **Terminal blocks:** the number depends on the wiring choice below.
 
-The schematic and KiCad BOM still say 22u 50V and 22k for RV7.
+The schematic, board and KiCad BOM say 22u 63V and 20k for RV7 (changed 2026-12-16).
 
 ## Off-board parts (not in either order)
 
@@ -121,5 +121,5 @@ Soldering the first five saves two 2-way and three 3-way blocks, about £5.60.
 - [ ] Measure C4's diameter
 - [ ] Measure the voltage on C24 in the current amp, and fit 63 V if it's much above 45 V
 - [ ] Decide which terminals to solder
-- [ ] Update the schematic, board and BOM to 63 V and 20k, if agreed
+- [x] Update the schematic, board and BOM to 63 V and 20k
 - [ ] Fill the Mouser basket once Mouser authorises the Cart key, checking stock again first

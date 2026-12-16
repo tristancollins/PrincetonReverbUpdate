@@ -20632,7 +20632,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22u 50V"
+		(property "Value" "22u 63V"
 			(at 59.944 122.936 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22115,7 +22115,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22u 50V"
+		(property "Value" "22u 63V"
 			(at 150.241 58.1577 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22535,7 +22535,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "22u 50V"
+		(property "Value" "22u 63V"
 			(at 258.064 105.537 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24661,7 +24661,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22u 50V"
+		(property "Value" "22u 63V"
 			(at 96.012 55.372 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26239,7 +26239,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22u 50V"
+		(property "Value" "22u 63V"
 			(at 49.022 55.372 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28017,7 +28017,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "22k Lin"
+		(property "Value" "20k Lin"
 			(at 246.888 96.7823 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35025,7 +35025,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22u 50V"
+		(property "Value" "22u 63V"
 			(at 113.411 122.9277 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35111,7 +35111,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "22u 50V"
+		(property "Value" "22u 63V"
 			(at 236.22 113.919 0)
 			(show_name no)
 			(do_not_autoplace no)

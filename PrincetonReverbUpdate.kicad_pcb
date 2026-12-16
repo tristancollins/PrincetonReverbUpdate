@@ -879,7 +879,7 @@
 				)
 			)
 		)
-		(property "Value" "22u 50V"
+		(property "Value" "22u 63V"
 			(at 1 -3.75 90)
 			(layer "F.Fab")
 			(uuid "632d4cd1-b0e9-41fa-9196-95dedbb66d99")
@@ -6928,7 +6928,7 @@
 				)
 			)
 		)
-		(property "Value" "22u 50V"
+		(property "Value" "22u 63V"
 			(at 1 3.75 270)
 			(layer "F.Fab")
 			(uuid "3a3edbc6-8544-4561-959b-262a96186919")
@@ -10825,7 +10825,7 @@
 				)
 			)
 		)
-		(property "Value" "22u 50V"
+		(property "Value" "22u 63V"
 			(at 1 3.75 90)
 			(layer "F.Fab")
 			(uuid "7efd248e-d474-431c-834a-c41a41357a20")
@@ -12354,7 +12354,7 @@
 				)
 			)
 		)
-		(property "Value" "22u 50V"
+		(property "Value" "22u 63V"
 			(at 1 3.75 270)
 			(layer "F.Fab")
 			(uuid "3f63fab1-e8ec-42b2-a008-3338b2f0ee39")
@@ -20897,7 +20897,7 @@
 				)
 			)
 		)
-		(property "Value" "22k Lin"
+		(property "Value" "20k Lin"
 			(at -2.54 3.67 90)
 			(layer "F.Fab")
 			(uuid "87bc65ad-933b-405b-97af-729c2ba85c63")
@@ -22163,7 +22163,7 @@
 				)
 			)
 		)
-		(property "Value" "22u 50V"
+		(property "Value" "22u 63V"
 			(at 1 3.75 0)
 			(layer "F.Fab")
 			(uuid "1eba33c4-0bf7-42be-9166-36b022b71c77")
@@ -28379,7 +28379,7 @@
 				)
 			)
 		)
-		(property "Value" "22u 50V"
+		(property "Value" "22u 63V"
 			(at 1 3.75 0)
 			(layer "F.Fab")
 			(uuid "a5000357-6612-4426-bed9-742217456d5a")
@@ -29908,7 +29908,7 @@
 				)
 			)
 		)
-		(property "Value" "22u 50V"
+		(property "Value" "22u 63V"
 			(at 1 3.75 90)
 			(layer "F.Fab")
 			(uuid "b14df235-c42e-4c13-b976-19549acf887d")
