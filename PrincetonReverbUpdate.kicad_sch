@@ -25804,7 +25804,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Library:C_Axial_L17.0mm_D6.5mm_P20.00mm_Horizontal_TC"
+		(property "Footprint" "Library:C_Axial_L19.0mm_D7.5mm_P25.00mm_Horizontal_TC"
 			(at 77.47 54.3052 0)
 			(hide yes)
 			(show_name no)
