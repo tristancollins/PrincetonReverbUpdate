@@ -4,7 +4,9 @@ I started off with a Modulus Amplification Princetown Reverb kit. That should ha
 
 Initially, I thought I could get away with altering the supplied turret board. Alas, that was just taking up too much thinking time. It was far easier to just draw up a PCB.
 
-![The current PCB](./gerbers/PrincetonReverbUpdate-Layup.svg)
+![The current PCB, populated](./pcb/PrincetonReverbUpdate-render.png)
+
+![The bare PCB](./pcb/PrincetonReverbUpdate-render-bare.png)
 
 Things I've done:
 
