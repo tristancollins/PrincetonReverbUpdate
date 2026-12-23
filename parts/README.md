@@ -8,6 +8,8 @@ Written 2026-12-16. Use it to check your own stock before ordering. Nothing has 
 
 Together they cover all 91 fitted parts on the board, once each. Off-board parts are listed at the end but aren't in either order. "Need" is the number the board takes. The Mouser file orders a few more of the cheap parts.
 
+For assembly, use the [build checklist](BUILD-CHECKLIST.md) ([printable PDF](BUILD-CHECKLIST.pdf)), which lists the parts from shortest to tallest.
+
 ## Stock check: resistors
 
 | Have | Need | Part | Refs | Order |
