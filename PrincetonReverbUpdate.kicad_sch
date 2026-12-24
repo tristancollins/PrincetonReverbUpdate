@@ -21231,7 +21231,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "UF4007"
+		(property "Value" "SF1600"
 			(at 254 147.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32412,7 +32412,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "UF4007"
+		(property "Value" "SF1600"
 			(at 254 143.51 0)
 			(show_name no)
 			(do_not_autoplace no)

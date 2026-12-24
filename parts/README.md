@@ -82,7 +82,7 @@ The schematic, board and KiCad BOM say 22u 63V and 20k for RV7 (changed 2026-12-
 
 ## Off-board parts (not in either order)
 
-R2, R47, R49 10k; R3, R45 1M; R25, R32 100k; R36, R38 470R 3 W; R43 1k 3 W; R44 680R 5 W; C16 100p 2 kV; D3, D4 UF4007; CN1 JJ can capacitor; RV1, RV5 250k log; RV2 1M log; RV3 100k log; RV4 250k linear; RV6 3M reverse log; U5, U6 6V6. The optional dwell control needs another 1M log pot.
+R2, R47, R49 10k; R3, R45 1M; R25, R32 100k; R36, R38 470R 3 W; R43 1k 3 W; R44 680R 5 W; C16 100p 2 kV; D3, D4 SF1600 (SF1600-TR, 1 A 1600 V, SOD-57; GZ34 anode protection); CN1 JJ can capacitor; RV1, RV5 250k log; RV2 1M log; RV3 100k log; RV4 250k linear; RV6 3M reverse log; U5, U6 6V6. The optional dwell control needs another 1M log pot.
 
 ## PCB price (2026-12-15, three boards, 275 x 61.5 mm)
 

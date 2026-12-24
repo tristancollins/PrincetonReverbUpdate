@@ -16,7 +16,7 @@
 "R27,R30","2","56k","Library:R_Axial_DIN0414_L11.9mm_D4.5mm_P15.24mm_Horizontal_TC"
 "R25,R32","2","100k",""
 "R3,R45","2","1Meg",""
-"D3,D4","2","UF4007",""
+"D3,D4","2","SF1600",""
 "D1,D5","2","UF4007","Diode_THT:D_DO-41_SOD81_P7.62mm_Horizontal"
 "C5,C20,C21","3","47n 630V","Library:C_Axial_L19.0mm_D7.5mm_P25.00mm_Horizontal_TC"
 "C15,C17","2","22n 630V","Library:C_Rect_L11.0mm_W5.1mm_P10.00mm_MKT_TC"
